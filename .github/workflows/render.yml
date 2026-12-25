@@ -5,7 +5,7 @@ on:
     inputs:
       frames:
         description: Frames to render
-        default: '1969 2737 3143'
+        default: '1969 2737'
       scale:
         description: Percent of 4K
         default: '25'
@@ -30,7 +30,7 @@ jobs:
         env:
           GH_TOKEN: ${{ github.token }}
         run: |
-          gh release download v1.0.0 -D studio/Stages -p Catch.blend -p Mask.blend -p Strain.blend -p Snarl.blend
+          gh release download v1.0.0 -D studio/Stages -p Catch.blend -p Mask.blend -p Strain.blend
           gh release download v1.0.0 -D audio -p '*_print.wav'
       - name: Render stills
         run: blender -b --factory-startup -P render.py -- --frames ${{ inputs.frames }} --scale ${{ inputs.scale }} --device cpu
