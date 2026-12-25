@@ -2,6 +2,7 @@
 
   python3 get_files.py                    everything (about 3 GB)
   python3 get_files.py --shots 40         only the stage that shot 40 needs
+  python3 get_files.py --frames 1969      the stage behind a frame
   python3 get_files.py --stages Mask End  by stage name
   python3 get_files.py --sound            only the two sound stems
 """
@@ -47,9 +48,11 @@ def main():
     p = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     p.add_argument('--stages', nargs='+', default=[])
     p.add_argument('--shots', nargs='+', type=int, default=[])
+    p.add_argument('--frames', nargs='+', type=int, default=[])
     p.add_argument('--sound', action='store_true')
     a = p.parse_args()
-    names = set(a.stages) | {s['stage'] for s in FILM['shots'] if s['shot'] in a.shots}
+    names = set(a.stages) | {s['stage'] for s in FILM['shots']
+                             if s['shot'] in a.shots or any(s['first'] <= f <= s['last'] for f in a.frames)}
     unknown = names - {s['stage'] for s in FILM['shots']}
     if unknown:
         raise SystemExit('Unknown stage: ' + ', '.join(sorted(unknown)))

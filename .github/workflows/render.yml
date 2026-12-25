@@ -5,18 +5,25 @@ on:
     inputs:
       frames:
         description: Frames to render
-        default: '1969 2737'
+        default: '1969 2737 3143'
       scale:
         description: Percent of 4K
         default: '25'
+      shot:
+        description: One shot to finish as a movie with sound (empty for none)
+        default: '21'
 
 permissions:
-  contents: write
+  contents: read
 
 jobs:
   render:
     runs-on: ubuntu-latest
     timeout-minutes: 120
+    env:
+      FRAMES: ${{ inputs.frames }}
+      SCALE: ${{ inputs.scale }}
+      SHOT: ${{ inputs.shot }}
     steps:
       - uses: actions/checkout@v4
       - name: Get Blender 4.5.9
@@ -26,21 +33,20 @@ jobs:
           curl -fsSL https://download.blender.org/release/Blender4.5/blender-4.5.9-linux-x64.tar.xz | tar xJ -C "$RUNNER_TEMP"
           echo "$RUNNER_TEMP/blender-4.5.9-linux-x64" >> "$GITHUB_PATH"
           pip install -q -r requirements.txt
-      - name: Get one short shot, the stills' stages and the sound
-        env:
-          GH_TOKEN: ${{ github.token }}
+      - name: Render and grade stills
         run: |
-          gh release download v1.0.0 -D studio/Stages -p Catch.blend -p Mask.blend -p Strain.blend
-          gh release download v1.0.0 -D audio -p '*_print.wav'
-      - name: Render stills
-        run: blender -b --factory-startup -P render.py -- --frames ${{ inputs.frames }} --scale ${{ inputs.scale }} --device cpu
-      - name: Grade stills
-        run: python3 finish.py --stills out/stills
-      - name: Render and finish shot 21 as a movie with sound
+          python3 get_files.py --frames $FRAMES
+          blender -b --factory-startup -P render.py -- --frames $FRAMES --scale $SCALE --device cpu
+          python3 finish.py --stills out/stills
+      - name: Render one shot as a movie with sound
+        if: inputs.shot != ''
         run: |
-          blender -b --factory-startup -P render.py -- --shots 21 --scale 15 --device cpu
-          python3 finish.py --shots 21 --out out/shot21.mp4
+          python3 get_files.py --shots $SHOT
+          python3 get_files.py --sound
+          blender -b --factory-startup -P render.py -- --shots $SHOT --scale 15 --device cpu --out shot
+          python3 finish.py --frames shot --shots $SHOT --out out/shot$SHOT.mp4
       - uses: actions/upload-artifact@v4
+        if: always()
         with:
           name: render
           path: out
