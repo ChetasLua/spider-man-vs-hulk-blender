@@ -119,7 +119,7 @@ def main():
                 '-t', '%.6f' % ((len(jobs) + tail) * 1001 / 24000)]
     else:
         print('No sound files in audio/, the movie will be silent. Run: python3 get_files.py --sound')
-    cmd += ['-vf', 'scale=out_color_matrix=bt709:out_range=tv,format=yuv420p', '-c:v', 'libx264', '-preset', 'medium', '-crf', str(a.crf),
+    cmd += ['-vf', 'scale=out_color_matrix=bt709:out_range=tv,format=yuv420p,setparams=color_primaries=bt709:color_trc=bt709:colorspace=bt709', '-c:v', 'libx264', '-preset', 'medium', '-crf', str(a.crf),
             '-color_primaries', 'bt709', '-color_trc', 'bt709', '-colorspace', 'bt709', '-color_range', 'tv', '-movflags', '+faststart', a.out]
     Path(a.out).parent.mkdir(parents=True, exist_ok=True)
     enc = subprocess.Popen(cmd, stdin=subprocess.PIPE)
