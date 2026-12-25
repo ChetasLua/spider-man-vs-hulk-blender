@@ -1,0 +1,1121 @@
+{
+ "stages": {
+  "Window": {
+   "bytes": 96907879,
+   "sha256": "46cf05d34d85c0fcb780a02b2cc4a8c35e9d47abe93d99ced22b210967794a73",
+   "filename": "studio/Stages/Window.blend",
+   "scene": "S01   |   Standoff in the penthouse"
+  },
+  "FirstStrike": {
+   "bytes": 94069673,
+   "sha256": "b787c2003f13392adc4a4d4bb0a13b8d40cf1a12cf3d860834a05c65732f2477",
+   "filename": "studio/Stages/FirstStrike.blend",
+   "scene": "First strike    /    The atrium"
+  },
+  "Recovery": {
+   "bytes": 105393737,
+   "sha256": "47f209a7efd4b3a00e9d4495be6ea27d533881f3d968afb01dc45e55206d0d49",
+   "filename": "studio/Stages/Recovery.blend",
+   "scene": "RECOVERY   /   S07 \u00b7 S08 \u00b7 S09"
+  },
+  "Burst": {
+   "bytes": 91503696,
+   "sha256": "c29eb9a73b355660e0a237268d53e7c4d679d501baefe8552c31e160ee32a3a0",
+   "filename": "studio/Stages/Burst.blend",
+   "scene": "10\u201311   /   Burst"
+  },
+  "Corridor": {
+   "bytes": 155212700,
+   "sha256": "78f3ccafb05ce58562ddd9fcf185482bf660a152233c3b00f9eaf5fcb546de6a",
+   "filename": "studio/Stages/Corridor.blend",
+   "scene": "12\u201314   /   Corridor"
+  },
+  "Glance": {
+   "bytes": 25321581,
+   "sha256": "525bedabef8c1c83b5f1ef50fe32a72fca62910d91b9df9da2086a3dc35e8cb9",
+   "filename": "studio/Stages/Glance.blend",
+   "scene": "15   /   Looking back"
+  },
+  "Clap": {
+   "bytes": 89673853,
+   "sha256": "1854b702e3d5eb1bbe8ec809c143edb9d50839b250698dcfb28da78978e2449d",
+   "filename": "studio/Stages/Clap.blend",
+   "scene": "16   /   The clap"
+  },
+  "Regency": {
+   "bytes": 30010411,
+   "sha256": "1fc1b276c483fb2ecc55e224fd2cf1022713e97110e6746f2f76cbec552eaeec",
+   "filename": "studio/Stages/Regency.blend",
+   "scene": "17 + 18   /   Regency"
+  },
+  "Detect": {
+   "bytes": 53663352,
+   "sha256": "ae2e04b866d6fcd5a0bc62ada53c357651e10bf5df176ae7ff7795da2ba7d954",
+   "filename": "studio/Stages/Detect.blend",
+   "scene": "DETECT   /   S19a"
+  },
+  "Gauntlet": {
+   "bytes": 30986745,
+   "sha256": "6416a1e9b9426a70a7f2119497d2c922c830343560957de1d99c5e924a0af468",
+   "filename": "studio/Stages/Gauntlet.blend",
+   "scene": "01 | INSERT   \u2022   S19\u201320"
+  },
+  "Catch": {
+   "bytes": 24189501,
+   "sha256": "b027a30036b5062ed6da8de7846e08b481d2e4e3fcc0ae9d2cd81a752b2c7f55",
+   "filename": "studio/Stages/Catch.blend",
+   "scene": "CATCH   /   S21"
+  },
+  "Breakout": {
+   "bytes": 120806857,
+   "sha256": "2598afcdb4b31e626795b65057ad9c6e4c2b2cbdc4879de4ae96b506b88715a1",
+   "filename": "studio/Stages/Breakout.blend",
+   "scene": "Breakout     /     High wire"
+  },
+  "Inversion": {
+   "bytes": 113223207,
+   "sha256": "7dd28033c12229d17e61e0b086db5c684fd3a42ac62e306410f220c0843b7f6e",
+   "filename": "studio/Stages/Inversion.blend",
+   "scene": "Inversion     /     High wire"
+  },
+  "Lattice": {
+   "bytes": 196632892,
+   "sha256": "9372d2f82fc51d0260ac86ee43151ba88ae5d128dd73b4d20183d93866455827",
+   "filename": "studio/Stages/Lattice.blend",
+   "scene": "Lattice     /     High wire"
+  },
+  "Arrival": {
+   "bytes": 135569239,
+   "sha256": "72ff85bd87e714ab8e79d40ad2ee651ec37e439185a179af11f2a472942d8818",
+   "filename": "studio/Stages/Arrival.blend",
+   "scene": "Arrival   /   Wall unit"
+  },
+  "Relay": {
+   "bytes": 14425079,
+   "sha256": "340efdc5d85fe35cf84685e54590cbd2c7f44acdff8c376960be1f47a86ea760",
+   "filename": "studio/Stages/Relay.blend",
+   "scene": "RELAY   /   S39"
+  },
+  "Mask": {
+   "bytes": 23350515,
+   "sha256": "f09af0dc4f1ed72c5964b218dde3a6ef7eba7f9515dbb729a0272e1ea460372f",
+   "filename": "studio/Stages/Mask.blend",
+   "scene": "40   /   Over the reservoir"
+  },
+  "Reseat": {
+   "bytes": 14453369,
+   "sha256": "e9678340a4c6625bcdd53229fa5277e9a4aa01d6dd796da77ae8488a5aad9866",
+   "filename": "studio/Stages/Reseat.blend",
+   "scene": "RESEAT   /   S41"
+  },
+  "Collapse": {
+   "bytes": 112749567,
+   "sha256": "89747a3a3e9e72fb2449211bc1c8b0fc709e7fda1341c3136aff3bdc1a0314c3",
+   "filename": "studio/Stages/Collapse.blend",
+   "scene": "Collapse   /   Wall unit"
+  },
+  "Gravity": {
+   "bytes": 126929286,
+   "sha256": "ca3e95c2934f77b857fd938abf2bff6b5dd803e477bab4da2d9d319fc28b5b84",
+   "filename": "studio/Stages/Gravity.blend",
+   "scene": "45 \u2013 48   /   Gravity"
+  },
+  "Collision": {
+   "bytes": 110067576,
+   "sha256": "0e049bc5ab4a0808f3319cee7062dc9895ddd2a06b240dab18a55ecc6bf1cf16",
+   "filename": "studio/Stages/Collision.blend",
+   "scene": "Collision    /    The west rooms"
+  },
+  "Tether": {
+   "bytes": 68036920,
+   "sha256": "1d0c7d5296f9d5617f2e4b7c706a46fadb11530123d614412e84f908d75ce29d",
+   "filename": "studio/Stages/Tether.blend",
+   "scene": "Tether   /   Wall unit"
+  },
+  "Rush": {
+   "bytes": 107758848,
+   "sha256": "c6a044a6ab04340d6204215bbea20b187a04b055aeab182692c3c5f98cc0e80e",
+   "filename": "studio/Stages/Rush.blend",
+   "scene": "Rush    /    The west rooms"
+  },
+  "Breach": {
+   "bytes": 99040133,
+   "sha256": "40efd524244f199578f1333230e481a89dfb900e2476fbb927a30f4bd014091b",
+   "filename": "studio/Stages/Breach.blend",
+   "scene": "55   /   Breach"
+  },
+  "Strain": {
+   "bytes": 49111887,
+   "sha256": "71533bcfc6659764c4f5b880b9199a0d38fa321d3bc7e54165cc842305305b6f",
+   "filename": "studio/Stages/Strain.blend",
+   "scene": "STRAIN   /   S56"
+  },
+  "Crush": {
+   "bytes": 142772457,
+   "sha256": "cdeb3ead024639e1b886b7146cddb45d73b754641d9530584691281ff34aa335",
+   "filename": "studio/Stages/Crush.blend",
+   "scene": "PRESSURE   /   S57\u201358"
+  },
+  "Aftershock": {
+   "bytes": 95505379,
+   "sha256": "30f89e9b1628bd0e87369d0ed711738a46495b23382d5fac5fdbba6778aefa47",
+   "filename": "studio/Stages/Aftershock.blend",
+   "scene": "59 + 61   /   Impact"
+  },
+  "Slab": {
+   "bytes": 101498398,
+   "sha256": "229f370ec7349e125281d8a3b91e3d56d2004e07aaeb0c7251abc328591f2ae6",
+   "filename": "studio/Stages/Slab.blend",
+   "scene": "SLAB   /   S60"
+  },
+  "Hammer": {
+   "bytes": 101603416,
+   "sha256": "8194b0e74e623258e7dfd4f7c0643a548c77146d9efff777a1b022fb9d420883",
+   "filename": "studio/Stages/Hammer.blend",
+   "scene": "62   /   Hammer \u2022 Storm window"
+  },
+  "Pressure": {
+   "bytes": 114297771,
+   "sha256": "abdd1d2d94172f597e18f00c1d4933a6e6ad54b9cb9e2993d55473836e14594c",
+   "filename": "studio/Stages/Pressure.blend",
+   "scene": "62 \u2013 65   /   Pin"
+  },
+  "Snarl": {
+   "bytes": 133256244,
+   "sha256": "6b30ab43ebc65c36bcd674d069631ba4212da2396cb10cba004897f84fca2f63",
+   "filename": "studio/Stages/Snarl.blend",
+   "scene": "SNARL   /   S66"
+  },
+  "Reflection": {
+   "bytes": 3659581,
+   "sha256": "2df0579b398aaa8f931154036cb79f587acbd73d3f7564bcd88f2e536c4add3a",
+   "filename": "studio/Stages/Reflection.blend",
+   "scene": "67   |   The human eye \u2022 physical"
+  },
+  "Resolve": {
+   "bytes": 130602565,
+   "sha256": "1af0a32b66a224178db03bea6d3dc912eafa5d13c598337443c1658eae2dd707",
+   "filename": "studio/Stages/Resolve.blend",
+   "scene": "RESOLVE   /   S68"
+  },
+  "End": {
+   "bytes": 84810809,
+   "sha256": "112606e5083ce54a0d2bafd2b6c3420a6790c834ead1d8675efe74e5391c9b18",
+   "filename": "studio/Stages/End.blend",
+   "scene": "69   |   In the glass \u2022 physical"
+  }
+ },
+ "active_frames": 3453,
+ "segments": [
+  {
+   "take": "Window",
+   "shot": 1,
+   "first": 1,
+   "last": 131,
+   "sigma": 0.75,
+   "grain": 0.573,
+   "carried": false,
+   "prints": [
+    "work/prints/Window_1_131R1"
+   ],
+   "sha256": "6d4eb260f82e5b6a258373f252e4ce671016195618b4e0fa542220241f8e2434"
+  },
+  {
+   "take": "FirstStrike",
+   "shot": 2,
+   "first": 132,
+   "last": 194,
+   "sigma": 0.25,
+   "grain": 0.312,
+   "carried": true,
+   "prints": [
+    "work/prints/FirstStrike_132_455R1"
+   ],
+   "sha256": "3d5ca8a8cdc2163ce5c46d7359a4d141888af1e3dfa761ffc1e1562073f3dd83"
+  },
+  {
+   "take": "FirstStrike",
+   "shot": 3,
+   "first": 195,
+   "last": 269,
+   "sigma": 0.0,
+   "grain": 0.0,
+   "carried": false,
+   "prints": [
+    "work/prints/FirstStrike_195_269C1"
+   ],
+   "sha256": "3cd6933388d1cff14bff662a03007eab7d1bb3c289cda63332c5fa20809c2dbc"
+  },
+  {
+   "take": "FirstStrike",
+   "shot": 4,
+   "first": 270,
+   "last": 285,
+   "sigma": 0.25,
+   "grain": 0.0,
+   "carried": true,
+   "prints": [
+    "work/prints/FirstStrike_132_455R1"
+   ],
+   "sha256": "f299c0c6957cf8b43c8746041f6d45f24910ec1ee577e3135d98e4ac3fb516b0"
+  },
+  {
+   "take": "FirstStrike",
+   "shot": 5,
+   "first": 286,
+   "last": 410,
+   "sigma": 0.35,
+   "grain": 0.426,
+   "carried": false,
+   "prints": [
+    "work/prints/FirstStrike_286_455C1"
+   ],
+   "sha256": "d24cbaa8a66007fdf72b7e934f8c6b9de8d6ab1093e5badbfd7bc2b50594421b"
+  },
+  {
+   "take": "FirstStrike",
+   "shot": 6,
+   "first": 411,
+   "last": 455,
+   "sigma": 0.25,
+   "grain": 0.0,
+   "carried": false,
+   "prints": [
+    "work/prints/FirstStrike_286_455C1"
+   ],
+   "sha256": "dc0ca3a02d3cd065c2130827c7c145e24cc9f8b297f1b0f3f2560d55fe2c0c14"
+  },
+  {
+   "take": "Recovery",
+   "shot": 7,
+   "first": 456,
+   "last": 471,
+   "sigma": 0.0,
+   "grain": 0.602,
+   "carried": false,
+   "prints": [
+    "work/prints/Recovery_456_519C1"
+   ],
+   "sha256": "480b90190ec22cdc3811397d0d77b6396dc09a114a28e959d58281314c3b8ee4"
+  },
+  {
+   "take": "Recovery",
+   "shot": 8,
+   "first": 472,
+   "last": 480,
+   "sigma": 0.55,
+   "grain": 0.384,
+   "carried": false,
+   "prints": [
+    "work/prints/Recovery_456_519C1"
+   ],
+   "sha256": "bdc17b817635974cdad10e2bb6836245f6d6b4d2870959cfb4fa9abbb4932065"
+  },
+  {
+   "take": "Recovery",
+   "shot": 9,
+   "first": 481,
+   "last": 519,
+   "sigma": 0.0,
+   "grain": 0.0,
+   "carried": false,
+   "prints": [
+    "work/prints/Recovery_456_519C1"
+   ],
+   "sha256": "a12bb6f8bc71b401ebe11bb67a94460da8661035481eab36a73dc71a2eaa5913"
+  },
+  {
+   "take": "Burst",
+   "shot": 10,
+   "first": 520,
+   "last": 570,
+   "sigma": 0.65,
+   "grain": 0.367,
+   "carried": false,
+   "prints": [
+    "work/prints/Burst_520_622"
+   ],
+   "sha256": "ac8716637c1d1d1cb61bc9b613518a03e244c1b861de779b5fc4fa29e3f80d34"
+  },
+  {
+   "take": "Burst",
+   "shot": 11,
+   "first": 571,
+   "last": 622,
+   "sigma": 0.3,
+   "grain": 0.106,
+   "carried": true,
+   "prints": [
+    "work/prints/Burst_520_622W"
+   ],
+   "sha256": "fe469dd4e571369a252482ac59a10a22f1b510033b3173c3d16ba96838be092c"
+  },
+  {
+   "take": "Corridor",
+   "shot": 12,
+   "first": 623,
+   "last": 710,
+   "sigma": 0.0,
+   "grain": 0.232,
+   "carried": false,
+   "prints": [
+    "work/prints/Corridor_623_764C1"
+   ],
+   "sha256": "6baa03b11cd9ec4e7a48001529e070daafb45d54e0054bc9a2df2912016c70b9"
+  },
+  {
+   "take": "Corridor",
+   "shot": 13,
+   "first": 711,
+   "last": 764,
+   "sigma": 0.6,
+   "grain": 0.264,
+   "carried": false,
+   "prints": [
+    "work/prints/Corridor_623_764C1"
+   ],
+   "sha256": "9f03b837c4e039977f73cfa9f95abc814437d7c4cdc32e4efd9f73b7cf065024"
+  },
+  {
+   "take": "Corridor",
+   "shot": 14,
+   "first": 765,
+   "last": 839,
+   "sigma": 0.95,
+   "grain": 0.426,
+   "carried": true,
+   "prints": [
+    "work/prints/Corridor_765_839R1"
+   ],
+   "sha256": "d14ab8802476bdf109c2985ee648aead5df20f9beccd628b487c37fa27b3855f"
+  },
+  {
+   "take": "Glance",
+   "shot": 15,
+   "first": 840,
+   "last": 874,
+   "sigma": 0.0,
+   "grain": 0.321,
+   "carried": false,
+   "prints": [
+    "work/prints/Glance_840_874"
+   ],
+   "sha256": "437c6787ac7fdac512f15314072019bfc2c98cd030c1575e393ce4c01c13d117"
+  },
+  {
+   "take": "Clap",
+   "shot": 16,
+   "first": 875,
+   "last": 924,
+   "sigma": 0.95,
+   "grain": 0.48,
+   "carried": false,
+   "prints": [
+    "work/prints/Clap_875_924"
+   ],
+   "sha256": "453e90f9082edad29dc6ef632fedf97a875462ab1d106c2737b5869ed5a9b482"
+  },
+  {
+   "take": "Regency",
+   "shot": 17,
+   "first": 925,
+   "last": 975,
+   "sigma": 0.35,
+   "grain": 0.331,
+   "carried": false,
+   "prints": [
+    "work/prints/Regency_925_1034"
+   ],
+   "sha256": "85c4cda23c099fc0ec849cfa58232c5a89ab78bf89760cf44c03e87724cf8cc1"
+  },
+  {
+   "take": "Regency",
+   "shot": 18,
+   "first": 976,
+   "last": 1034,
+   "sigma": 0.0,
+   "grain": 0.025,
+   "carried": false,
+   "prints": [
+    "work/prints/Regency_925_1034"
+   ],
+   "sha256": "9543e005714df19aba41dd8132571f9d22cdead185564c70d5bec493e7c4de07"
+  },
+  {
+   "take": "Detect",
+   "shot": 19,
+   "first": 1035,
+   "last": 1074,
+   "sigma": 0.8,
+   "grain": 0.592,
+   "carried": false,
+   "prints": [
+    "work/prints/Detect_1035_1074"
+   ],
+   "sha256": "dbcd10be3410a9b48794d670f278ee9bb11e96f9c0516ed30e28d7876364ae28"
+  },
+  {
+   "take": "Gauntlet",
+   "shot": 19,
+   "first": 1075,
+   "last": 1119,
+   "sigma": 0.75,
+   "grain": 0.864,
+   "carried": false,
+   "prints": [
+    "work/prints/Gauntlet_1075_1150"
+   ],
+   "sha256": "922f91cf4955afe0911702b7c6166e4d963d494cf4097512f87bc3b5dac52609"
+  },
+  {
+   "take": "Gauntlet",
+   "shot": 20,
+   "first": 1120,
+   "last": 1150,
+   "sigma": 0.45,
+   "grain": 0.538,
+   "carried": false,
+   "prints": [
+    "work/prints/Gauntlet_1075_1150"
+   ],
+   "sha256": "391b08efe0f658a672e1918dcdd980022464ea2792d46613dfc09c11b9ce36c4"
+  },
+  {
+   "take": "Catch",
+   "shot": 21,
+   "first": 1151,
+   "last": 1167,
+   "sigma": 0.9,
+   "grain": 0.383,
+   "carried": false,
+   "prints": [
+    "work/prints/Catch_1151_1167"
+   ],
+   "sha256": "b3a13e351bacdbe569281d2e91fa93990d0dc732bd3417fc40298d22066f3a24"
+  },
+  {
+   "take": "Breakout",
+   "shot": 22,
+   "first": 1168,
+   "last": 1293,
+   "sigma": 0.45,
+   "grain": 0.433,
+   "carried": true,
+   "prints": [
+    "work/prints/Breakout_1168_1391C1"
+   ],
+   "sha256": "6b9cc33b67c9496be8f5545f5bfc30497634511292823ad274a9303542319d91"
+  },
+  {
+   "take": "Breakout",
+   "shot": 23,
+   "first": 1294,
+   "last": 1338,
+   "sigma": 0.0,
+   "grain": 0.0,
+   "carried": false,
+   "prints": [
+    "work/prints/Breakout_1294_1391C2"
+   ],
+   "sha256": "40af09a4549e6c31f2dc6eaeb4de06f5c898ae41aafc4f32fe39298e0cb21083"
+  },
+  {
+   "take": "Breakout",
+   "shot": 24,
+   "first": 1339,
+   "last": 1374,
+   "sigma": 0.3,
+   "grain": 0.0,
+   "carried": false,
+   "prints": [
+    "work/prints/Breakout_1294_1391C2"
+   ],
+   "sha256": "61964fc96026c1cdf5f9a4d8651574a5f83603ae01b54382b37e93e0943a3d03"
+  },
+  {
+   "take": "Breakout",
+   "shot": 25,
+   "first": 1375,
+   "last": 1391,
+   "sigma": 0.65,
+   "grain": 0.413,
+   "carried": false,
+   "prints": [
+    "work/prints/Breakout_1294_1391C2"
+   ],
+   "sha256": "b3a67b0aaa2a9c2802320f123a39c78d36750c297198aa1d6f73f5b64fcbf104"
+  },
+  {
+   "take": "Inversion",
+   "shot": 26,
+   "first": 1392,
+   "last": 1516,
+   "sigma": 0.85,
+   "grain": 0.495,
+   "carried": false,
+   "prints": [
+    "work/prints/Inversion_1392_1600C1"
+   ],
+   "sha256": "bfb10cf3593c18ff0444531beb585ed8eb1138bb1924b6478ddfb59b074d01a0"
+  },
+  {
+   "take": "Inversion",
+   "shot": 27,
+   "first": 1517,
+   "last": 1563,
+   "sigma": 0.6,
+   "grain": 0.568,
+   "carried": false,
+   "prints": [
+    "work/prints/Inversion_1392_1600C1"
+   ],
+   "sha256": "6cd59aee68c3b2264913bc15fccd6a9dde6623386d55f2f3f8f6f73568db64ec"
+  },
+  {
+   "take": "Inversion",
+   "shot": 28,
+   "first": 1564,
+   "last": 1600,
+   "sigma": 0.0,
+   "grain": 0.566,
+   "carried": false,
+   "prints": [
+    "work/prints/Inversion_1392_1600C1"
+   ],
+   "sha256": "fc640ffcc9ad57185d076198f24b37e374871a7a1ab696a78bde8f929212fb3a"
+  },
+  {
+   "take": "Lattice",
+   "shot": 29,
+   "first": 1601,
+   "last": 1616,
+   "sigma": 0.1,
+   "grain": 0.0,
+   "carried": false,
+   "prints": [
+    "work/prints/Lattice_1601_1894C1"
+   ],
+   "sha256": "1bc2e4aae40681ac19fd4a87db73c07437554f87ab7c9b3aa0bc1063f6976fe3"
+  },
+  {
+   "take": "Lattice",
+   "shot": 30,
+   "first": 1617,
+   "last": 1660,
+   "sigma": 0.5,
+   "grain": 0.416,
+   "carried": false,
+   "prints": [
+    "work/prints/Lattice_1601_1894C1"
+   ],
+   "sha256": "574072921866fcc9d5dfd2332a9d24cb90b63b0dd1144c25b93777c6fd78b6fd"
+  },
+  {
+   "take": "Lattice",
+   "shot": 31,
+   "first": 1661,
+   "last": 1695,
+   "sigma": 0.35,
+   "grain": 0.413,
+   "carried": false,
+   "prints": [
+    "work/prints/Lattice_1601_1894C1"
+   ],
+   "sha256": "27c54c4f93c917e8f5d3de7181f8a6703ccf28c38fb68562f69ebeb839678151"
+  },
+  {
+   "take": "Lattice",
+   "shot": 32,
+   "first": 1696,
+   "last": 1718,
+   "sigma": 0.7,
+   "grain": 0.547,
+   "carried": false,
+   "prints": [
+    "work/prints/Lattice_1601_1894C1"
+   ],
+   "sha256": "ce1f4b770c4228f6eef568c85740b8709a653f6c3845872c2e20af246323de6d"
+  },
+  {
+   "take": "Lattice",
+   "shot": 33,
+   "first": 1719,
+   "last": 1790,
+   "sigma": 0.2,
+   "grain": 0.0,
+   "carried": false,
+   "prints": [
+    "work/prints/Lattice_1601_1894C1"
+   ],
+   "sha256": "71d9c8069a58e76ad990a266b654191df12529d0a10ed8c82e2dada46eb5d2f9"
+  },
+  {
+   "take": "Lattice",
+   "shot": 34,
+   "first": 1791,
+   "last": 1816,
+   "sigma": 1.05,
+   "grain": 0.804,
+   "carried": false,
+   "prints": [
+    "work/prints/Lattice_1601_1894C1"
+   ],
+   "sha256": "b332c15b329c76d25af982d966e5ba6cec592a0c922ba811ae82d61ad5d0b1dd"
+  },
+  {
+   "take": "Lattice",
+   "shot": 35,
+   "first": 1817,
+   "last": 1844,
+   "sigma": 0.7,
+   "grain": 0.605,
+   "carried": false,
+   "prints": [
+    "work/prints/Lattice_1601_1894C1"
+   ],
+   "sha256": "66d866dd56baa17c5be4a2020d09c3ee9d8705b3a7c480ec2111605dbf3a090a"
+  },
+  {
+   "take": "Lattice",
+   "shot": 36,
+   "first": 1845,
+   "last": 1873,
+   "sigma": 1.15,
+   "grain": 0.591,
+   "carried": false,
+   "prints": [
+    "work/prints/Lattice_1601_1894C1"
+   ],
+   "sha256": "317c28105fac636aed00155666fb8e8a301df8e39b8279a8a32c33bd907ea65b"
+  },
+  {
+   "take": "Lattice",
+   "shot": 37,
+   "first": 1874,
+   "last": 1894,
+   "sigma": 0.0,
+   "grain": 0.395,
+   "carried": false,
+   "prints": [
+    "work/prints/Lattice_1601_1894C1"
+   ],
+   "sha256": "2e68c747915b8f98c4484b78f51c9295944f09d2716bce0ff853fe238c2336d5"
+  },
+  {
+   "take": "Arrival",
+   "shot": 38,
+   "first": 1895,
+   "last": 1923,
+   "sigma": 0.55,
+   "grain": 0.616,
+   "carried": false,
+   "prints": [
+    "work/prints/Arrival_1895_1923C1"
+   ],
+   "sha256": "78effabf42769325741f99c736c0677e5febcea9e1ee39452413434dd5ce5782"
+  },
+  {
+   "take": "Relay",
+   "shot": 39,
+   "first": 1924,
+   "last": 1958,
+   "sigma": 0.9,
+   "grain": 0.45,
+   "carried": false,
+   "prints": [
+    "work/prints/Relay_1924_1958R1"
+   ],
+   "sha256": "0cfa8e6c965f0f516f342b5e943c8cfe978a40e8cb4e44c39c6e97d487764ef9"
+  },
+  {
+   "take": "Mask",
+   "shot": 40,
+   "first": 1959,
+   "last": 1984,
+   "sigma": 1.0,
+   "grain": 0.457,
+   "carried": false,
+   "prints": [
+    "work/prints/Mask_1959_1984R1"
+   ],
+   "sha256": "d3b5672f8d40e990d9bfbde3c4cab096d45ebf00580ad65f33d612bf3aea5ed9"
+  },
+  {
+   "take": "Reseat",
+   "shot": 41,
+   "first": 1985,
+   "last": 2027,
+   "sigma": 0.95,
+   "grain": 0.556,
+   "carried": false,
+   "prints": [
+    "work/prints/Reseat_1985_2027R1"
+   ],
+   "sha256": "1e9dce26285d4e205ff08c14f91aa330a3d0e1a98c9091c19c600e1c1d24f194"
+  },
+  {
+   "take": "Collapse",
+   "shot": 42,
+   "first": 2028,
+   "last": 2066,
+   "sigma": 0.85,
+   "grain": 0.641,
+   "carried": false,
+   "prints": [
+    "work/prints/Collapse_2028_2187C1"
+   ],
+   "sha256": "1940d28a8220f68bb31600ff111236152f4bbced29b79a9f1b2d4c48d444d331"
+  },
+  {
+   "take": "Collapse",
+   "shot": 43,
+   "first": 2067,
+   "last": 2123,
+   "sigma": 1.15,
+   "grain": 0.59,
+   "carried": false,
+   "prints": [
+    "work/prints/Collapse_2028_2187C1"
+   ],
+   "sha256": "728a03d40c94180b5215c5266248faf00b0954e1e41728a73a2836909eb8367e"
+  },
+  {
+   "take": "Collapse",
+   "shot": 44,
+   "first": 2124,
+   "last": 2187,
+   "sigma": 0.9,
+   "grain": 0.685,
+   "carried": false,
+   "prints": [
+    "work/prints/Collapse_2028_2187C1"
+   ],
+   "sha256": "948afed82f19d396e1458dea3158aa97e4c347cb0c74e7827f8c0c4bfa96fcf6"
+  },
+  {
+   "take": "Gravity",
+   "shot": 45,
+   "first": 2188,
+   "last": 2227,
+   "sigma": 0.75,
+   "grain": 0.653,
+   "carried": false,
+   "prints": [
+    "work/prints/Gravity_2188_2341C1"
+   ],
+   "sha256": "80b4d3842f5c18b6fb5a606480ff713a59e4316f0715c016c42c054eada14227"
+  },
+  {
+   "take": "Gravity",
+   "shot": 46,
+   "first": 2228,
+   "last": 2291,
+   "sigma": 0.45,
+   "grain": 0.544,
+   "carried": false,
+   "prints": [
+    "work/prints/Gravity_2188_2341C1"
+   ],
+   "sha256": "32b24c16b9e0c03585267a4980ccfeeee76fa006854da4d5aac049831069ea58"
+  },
+  {
+   "take": "Gravity",
+   "shot": 47,
+   "first": 2292,
+   "last": 2310,
+   "sigma": 0.0,
+   "grain": 0.0,
+   "carried": false,
+   "prints": [
+    "work/prints/Gravity_2188_2341C1"
+   ],
+   "sha256": "50cb21d0b592cfd9109e1a003d013794aefda5d9b763119234e1e9a7267b5214"
+  },
+  {
+   "take": "Gravity",
+   "shot": 48,
+   "first": 2311,
+   "last": 2341,
+   "sigma": 1.05,
+   "grain": 0.42,
+   "carried": false,
+   "prints": [
+    "work/prints/Gravity_2188_2341C1"
+   ],
+   "sha256": "b6b7901eb5a95f3d3e180a87aea8abd61a8ee320d7b2bc6a26c5f1bab562d624"
+  },
+  {
+   "take": "Collision",
+   "shot": 49,
+   "first": 2342,
+   "last": 2389,
+   "sigma": 0.75,
+   "grain": 0.429,
+   "carried": false,
+   "prints": [
+    "work/prints/Collision_2342_2517R1"
+   ],
+   "sha256": "7614671105a91576cf16645e0dd146b5ccec79fc432f64f7f2e3fa787e9994dc"
+  },
+  {
+   "take": "Collision",
+   "shot": 50,
+   "first": 2390,
+   "last": 2467,
+   "sigma": 0.95,
+   "grain": 0.428,
+   "carried": false,
+   "prints": [
+    "work/prints/Collision_2342_2517R1"
+   ],
+   "sha256": "3acfdaad73f83f004e88d57a4628de35b247f64a5ee38a724d99912adb835f32"
+  },
+  {
+   "take": "Collision",
+   "shot": 51,
+   "first": 2468,
+   "last": 2517,
+   "sigma": 0.65,
+   "grain": 0.385,
+   "carried": false,
+   "prints": [
+    "work/prints/Collision_2342_2517R1"
+   ],
+   "sha256": "64cea1c2e27021146500d6affa729d1974e589c3ca2a88f6ec5c1fb89e6974f9"
+  },
+  {
+   "take": "Tether",
+   "shot": 52,
+   "first": 2518,
+   "last": 2566,
+   "sigma": 0.35,
+   "grain": 0.0,
+   "carried": false,
+   "prints": [
+    "work/prints/Tether_2518_2566"
+   ],
+   "sha256": "cae088dcc40a82602b0bb07576669de25793adf3d99c9ba567d88d7c8111d37a"
+  },
+  {
+   "take": "Rush",
+   "shot": 53,
+   "first": 2567,
+   "last": 2605,
+   "sigma": 0.7,
+   "grain": 0.442,
+   "carried": true,
+   "prints": [
+    "work/prints/Rush_2567_2666"
+   ],
+   "sha256": "9899a8db7bd5440c889d86e4bf089fcf60c1e21a4bcc67d6025427c3fe173a4b"
+  },
+  {
+   "take": "Rush",
+   "shot": 54,
+   "first": 2606,
+   "last": 2666,
+   "sigma": 0.55,
+   "grain": 0.502,
+   "carried": false,
+   "prints": [
+    "work/prints/Rush_2606_2666C1"
+   ],
+   "sha256": "85a4b5727363f9a6a05cbe7bcbee56ba88646bf2853706708dad2c3a3c461e2d"
+  },
+  {
+   "take": "Breach",
+   "shot": 55,
+   "first": 2667,
+   "last": 2701,
+   "sigma": 0.65,
+   "grain": 0.71,
+   "carried": false,
+   "prints": [
+    "work/prints/Breach_2667_2701R1"
+   ],
+   "sha256": "61440c5cf453a909594ff708c20956255683112f6a00ab0381f2bd7784f6a74a"
+  },
+  {
+   "take": "Strain",
+   "shot": 56,
+   "first": 2702,
+   "last": 2746,
+   "sigma": 0.75,
+   "grain": 0.397,
+   "carried": false,
+   "prints": [
+    "work/prints/Strain_2702_2746R1"
+   ],
+   "sha256": "c3e6f57bc3c998df8767c57c6ae5b4c90c520c1b97faaa545537d1c00681d7bc"
+  },
+  {
+   "take": "Crush",
+   "shot": 57,
+   "first": 2747,
+   "last": 2778,
+   "sigma": 0.2,
+   "grain": 0.0,
+   "carried": false,
+   "prints": [
+    "work/prints/Crush_2747_2805C1"
+   ],
+   "sha256": "5c397f06ce9fdbe3c39c6b5458f7e5eac0abb26d3ac2665a9120aa7f733a4348"
+  },
+  {
+   "take": "Crush",
+   "shot": 58,
+   "first": 2779,
+   "last": 2805,
+   "sigma": 0.95,
+   "grain": 0.49,
+   "carried": false,
+   "prints": [
+    "work/prints/Crush_2747_2805C1"
+   ],
+   "sha256": "93deb28ade016d3547b1b8f5ae4eeb492208db31b3218b0866a0e18bb823b2cb"
+  },
+  {
+   "take": "Aftershock",
+   "shot": 59,
+   "first": 2806,
+   "last": 2828,
+   "sigma": 0.0,
+   "grain": 0.353,
+   "carried": false,
+   "prints": [
+    "work/prints/Aftershock_2806_2918R1"
+   ],
+   "sha256": "d95dcc24b707fac4a82fa86baca33086c274d0fd5786502f738cbc121eaa615a"
+  },
+  {
+   "take": "Slab",
+   "shot": 60,
+   "first": 2829,
+   "last": 2848,
+   "sigma": 0.9,
+   "grain": 0.414,
+   "carried": false,
+   "prints": [
+    "work/prints/Slab_2829_2848"
+   ],
+   "sha256": "7b4439ce14ec8e72378a47da5d56df7de798267ca855c1360069d1e9f416442f"
+  },
+  {
+   "take": "Aftershock",
+   "shot": 61,
+   "first": 2849,
+   "last": 2918,
+   "sigma": 0.65,
+   "grain": 0.322,
+   "carried": false,
+   "prints": [
+    "work/prints/Aftershock_2806_2918R1"
+   ],
+   "sha256": "a66ee7f9722871304abca391220c5bd5d931db2ccfe1180641e3f921039acc8c"
+  },
+  {
+   "take": "Hammer",
+   "shot": 62,
+   "first": 2919,
+   "last": 2954,
+   "sigma": 0.85,
+   "grain": 0.415,
+   "carried": false,
+   "prints": [
+    "work/prints/Hammer_2919_2954C1"
+   ],
+   "sha256": "ba06879639e792d7e413a14e2b12dd49fbb7f0a10249c182d05f178cd4ef72fb"
+  },
+  {
+   "take": "Pressure",
+   "shot": 63,
+   "first": 2955,
+   "last": 3012,
+   "sigma": 0.55,
+   "grain": 0.437,
+   "carried": false,
+   "prints": [
+    "work/prints/Pressure_2955_3131C1"
+   ],
+   "sha256": "ae8c8192548c89ba1736c00b422d7ce025d000c9eac95e30ffadfbea8669942b"
+  },
+  {
+   "take": "Pressure",
+   "shot": 64,
+   "first": 3013,
+   "last": 3059,
+   "sigma": 0.65,
+   "grain": 0.58,
+   "carried": false,
+   "prints": [
+    "work/prints/Pressure_2955_3131C1"
+   ],
+   "sha256": "8dd7a05c1b7676480b64efd74545438997f01529c0a47aca8c222478b017ac13"
+  },
+  {
+   "take": "Pressure",
+   "shot": 65,
+   "first": 3060,
+   "last": 3131,
+   "sigma": 0.0,
+   "grain": 0.0,
+   "carried": false,
+   "prints": [
+    "work/prints/Pressure_2955_3131C1"
+   ],
+   "sha256": "af3b5a88e8c365fe1693ce2c14b93275e3790801180d52875180f1b720824665"
+  },
+  {
+   "take": "Snarl",
+   "shot": 66,
+   "first": 3132,
+   "last": 3187,
+   "sigma": 0.3,
+   "grain": 0.386,
+   "carried": false,
+   "prints": [
+    "work/prints/Snarl_3132_3187C1"
+   ],
+   "sha256": "07bbc08f35ce312c680b77870eb94782b2052379c39300e78d7d9e1fe29a0ad3"
+  },
+  {
+   "take": "Reflection",
+   "shot": 67,
+   "first": 3188,
+   "last": 3268,
+   "sigma": 0.0,
+   "grain": 0.39,
+   "carried": false,
+   "prints": [
+    "work/prints/Reflection_3188_3268R1"
+   ],
+   "sha256": "4be0b8eeeced450177422da1501e425c78c5ef2c2ef186190fb6c08a3575db9d"
+  },
+  {
+   "take": "Resolve",
+   "shot": 68,
+   "first": 3269,
+   "last": 3347,
+   "sigma": 0.2,
+   "grain": 0.104,
+   "carried": false,
+   "prints": [
+    "work/prints/Resolve_3269_3347C1"
+   ],
+   "sha256": "90c41aebcd442384ec6556b13893e8ac958e6145f95ec91602975af4044572e6"
+  },
+  {
+   "take": "End",
+   "shot": 69,
+   "first": 3348,
+   "last": 3453,
+   "sigma": 0.0,
+   "grain": 0.399,
+   "carried": false,
+   "prints": [
+    "work/prints/End_3348_3453"
+   ],
+   "sha256": "a8ac2fda0823a8e6ed4fbf0625efe39c730dab89dd1d4681626308a0b708264d"
+  }
+ ]
+}

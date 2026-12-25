@@ -1,0 +1,22 @@
+{
+ "note": "Read from the reopened master: every image, texture, movie or projection found in the 34 stages. Empty means none.",
+ "blender": "4.5.9 LTS",
+ "found": {
+  "raster_nodes": [],
+  "images": [],
+  "movie_clips": 0,
+  "unexpected_sounds": 0,
+  "unexpected_strips": [],
+  "uv_projection": []
+ },
+ "stats": {
+  "objects": 16906,
+  "cameras": 87,
+  "meshes": 11729,
+  "vertices": 41963348,
+  "rigs": 50,
+  "bones": 2326,
+  "lights": 1213,
+  "actions": 13666
+ }
+}

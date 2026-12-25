@@ -1,0 +1,383 @@
+{
+  "Window": {
+    "take": "Window",
+    "project": "studio/Window/Assembly.blend",
+    "start": 1,
+    "end": 131,
+    "clips": [
+      "WindowGPU"
+    ],
+    "selection": "",
+    "gate": 2160
+  },
+  "FirstStrike": {
+    "take": "FirstStrike",
+    "project": "studio/FirstStrike/FirstStrike.blend",
+    "start": 132,
+    "end": 455,
+    "clips": [
+      "LookUp",
+      "Slam",
+      "Ride"
+    ],
+    "selection": "",
+    "gate": 1608
+  },
+  "Recovery": {
+    "take": "Recovery",
+    "project": "studio/Recovery/Recovery.blend",
+    "start": 456,
+    "end": 519,
+    "clips": [
+      "Recovery"
+    ],
+    "selection": "",
+    "gate": 2160
+  },
+  "Burst": {
+    "take": "Burst",
+    "project": "studio/Burst/Burst.blend",
+    "start": 520,
+    "end": 622,
+    "clips": [
+      "Burst_A",
+      "Burst_B"
+    ],
+    "selection": "",
+    "gate": 2160
+  },
+  "Corridor": {
+    "take": "Corridor",
+    "project": "studio/Corridor/Corridor_Entry.blend",
+    "start": 623,
+    "end": 839,
+    "clips": [
+      "Corridor_A",
+      "Corridor_B",
+      "Corridor_C",
+      "Corridor_D"
+    ],
+    "selection": "",
+    "gate": 2160
+  },
+  "Glance": {
+    "take": "Glance",
+    "project": "studio/Glance/Glance.blend",
+    "start": 840,
+    "end": 874,
+    "clips": [
+      "Glance"
+    ],
+    "selection": "",
+    "gate": 2160
+  },
+  "Clap": {
+    "take": "Clap",
+    "project": "studio/Regency/Clap.blend",
+    "start": 875,
+    "end": 924,
+    "clips": [
+      "Clap"
+    ],
+    "selection": "",
+    "gate": 2160
+  },
+  "Regency": {
+    "take": "Regency",
+    "project": "studio/Regency/Regency.blend",
+    "start": 925,
+    "end": 1034,
+    "clips": [
+      "Regency"
+    ],
+    "selection": "",
+    "gate": 2160
+  },
+  "Detect": {
+    "take": "Detect",
+    "project": "studio/Detect/Detect.blend",
+    "start": 1035,
+    "end": 1074,
+    "clips": [
+      "Detect"
+    ],
+    "selection": "",
+    "gate": 2160
+  },
+  "Gauntlet": {
+    "take": "Gauntlet",
+    "project": "studio/Gauntlet/Gauntlet.blend",
+    "start": 1075,
+    "end": 1150,
+    "clips": [
+      "Gauntlet"
+    ],
+    "selection": "01",
+    "gate": 2160
+  },
+  "Catch": {
+    "take": "Catch",
+    "project": "studio/Detect/Catch.blend",
+    "start": 1151,
+    "end": 1167,
+    "clips": [
+      "Catch"
+    ],
+    "selection": "",
+    "gate": 2160
+  },
+  "Breakout": {
+    "take": "Breakout",
+    "project": "studio/Orbit/Breakout.blend",
+    "start": 1168,
+    "end": 1391,
+    "clips": [
+      "Breakout"
+    ],
+    "selection": "",
+    "gate": 1608
+  },
+  "Inversion": {
+    "take": "Inversion",
+    "project": "studio/Orbit/Inversion.blend",
+    "start": 1392,
+    "end": 1600,
+    "clips": [
+      "Inversion"
+    ],
+    "selection": "",
+    "gate": 1608
+  },
+  "Lattice": {
+    "take": "Lattice",
+    "project": "studio/Orbit/Lattice.blend",
+    "start": 1601,
+    "end": 1894,
+    "clips": [
+      "Lattice"
+    ],
+    "selection": "",
+    "gate": 1608
+  },
+  "Arrival": {
+    "take": "Arrival",
+    "project": "studio/Collapse/Arrival.blend",
+    "start": 1895,
+    "end": 1923,
+    "clips": [
+      "Arrival"
+    ],
+    "selection": "",
+    "gate": 2160
+  },
+  "Relay": {
+    "take": "Relay",
+    "project": "studio/Relay/Relay.blend",
+    "start": 1924,
+    "end": 1958,
+    "clips": [
+      "Relay"
+    ],
+    "selection": "",
+    "gate": 2160
+  },
+  "Mask": {
+    "take": "Mask",
+    "project": "studio/Mask/Physical.blend",
+    "start": 1959,
+    "end": 1984,
+    "clips": [
+      "Mask"
+    ],
+    "selection": "",
+    "gate": 2160
+  },
+  "Reseat": {
+    "take": "Reseat",
+    "project": "studio/Relay/Reseat.blend",
+    "start": 1985,
+    "end": 2027,
+    "clips": [
+      "Reseat"
+    ],
+    "selection": "",
+    "gate": 2160
+  },
+  "Collapse": {
+    "take": "Collapse",
+    "project": "studio/Collapse/Collapse.blend",
+    "start": 2028,
+    "end": 2187,
+    "clips": [
+      "Collapse"
+    ],
+    "selection": "",
+    "gate": 2160
+  },
+  "Gravity": {
+    "take": "Gravity",
+    "project": "studio/Gravity/Gravity.blend",
+    "start": 2188,
+    "end": 2341,
+    "clips": [
+      "Gravity"
+    ],
+    "selection": "",
+    "gate": 2160
+  },
+  "Collision": {
+    "take": "Collision",
+    "project": "studio/Rush/Collision.blend",
+    "start": 2342,
+    "end": 2517,
+    "clips": [
+      "Collision"
+    ],
+    "selection": "",
+    "gate": 1608
+  },
+  "Tether": {
+    "take": "Tether",
+    "project": "studio/Collapse/Tether.blend",
+    "start": 2518,
+    "end": 2566,
+    "clips": [
+      "Tether"
+    ],
+    "selection": "",
+    "gate": 2160
+  },
+  "Rush": {
+    "take": "Rush",
+    "project": "studio/Rush/Rush.blend",
+    "start": 2567,
+    "end": 2666,
+    "clips": [
+      "Rush"
+    ],
+    "selection": "",
+    "gate": 1608
+  },
+  "Breach": {
+    "take": "Breach",
+    "project": "studio/Breach/Assembly.blend",
+    "start": 2667,
+    "end": 2701,
+    "clips": [
+      "Breach"
+    ],
+    "selection": "",
+    "gate": 1608
+  },
+  "Strain": {
+    "take": "Strain",
+    "project": "studio/Strain/Strain.blend",
+    "start": 2702,
+    "end": 2746,
+    "clips": [
+      "Strain"
+    ],
+    "selection": "",
+    "gate": 2160
+  },
+  "Crush": {
+    "take": "Crush",
+    "project": "studio/Crush/Crush.blend",
+    "start": 2747,
+    "end": 2805,
+    "clips": [
+      "Crush"
+    ],
+    "selection": "",
+    "gate": 2160
+  },
+  "Aftershock": {
+    "take": "Aftershock",
+    "project": "studio/Rubble/Aftershock.blend",
+    "start": 2806,
+    "end": 2918,
+    "clips": [
+      "Cornered",
+      "Counter"
+    ],
+    "selection": "",
+    "gate": 2160
+  },
+  "Slab": {
+    "take": "Slab",
+    "project": "studio/Slab/Slab.blend",
+    "start": 2829,
+    "end": 2848,
+    "clips": [
+      "Slab"
+    ],
+    "selection": "",
+    "gate": 2160
+  },
+  "Hammer": {
+    "take": "Hammer",
+    "project": "studio/Remaster/Pressure.blend",
+    "start": 2919,
+    "end": 2954,
+    "clips": [
+      "Hammer"
+    ],
+    "selection": "",
+    "gate": 2160
+  },
+  "Pressure": {
+    "take": "Pressure",
+    "project": "studio/Rubble/Pressure.blend",
+    "start": 2955,
+    "end": 3131,
+    "clips": [
+      "Pressure"
+    ],
+    "selection": "",
+    "gate": 2160
+  },
+  "Snarl": {
+    "take": "Snarl",
+    "project": "studio/Snarl/Snarl.blend",
+    "start": 3132,
+    "end": 3187,
+    "clips": [
+      "Snarl"
+    ],
+    "selection": "",
+    "gate": 2160
+  },
+  "Reflection": {
+    "take": "Reflection",
+    "project": "studio/Reflection/Physical.blend",
+    "start": 3188,
+    "end": 3268,
+    "clips": [
+      "Reflection"
+    ],
+    "selection": "67",
+    "gate": 2160
+  },
+  "Resolve": {
+    "take": "Resolve",
+    "project": "studio/Resolve/Resolve.blend",
+    "start": 3269,
+    "end": 3347,
+    "clips": [
+      "Resolve"
+    ],
+    "selection": "",
+    "gate": 2160
+  },
+  "End": {
+    "take": "End",
+    "project": "studio/Reflection/Physical.blend",
+    "start": 3348,
+    "end": 3453,
+    "clips": [
+      "End"
+    ],
+    "selection": "69",
+    "gate": 2160
+  }
+}

@@ -1,0 +1,949 @@
+{
+ "scene": "67   |   The human eye • physical",
+ "frames": [
+  [
+   67,
+   3188,
+   3268,
+   3220
+  ]
+ ],
+ "counts": {
+  "EMPTY": 16,
+  "CAMERA": 3,
+  "LIGHT": 5,
+  "MESH": 18
+ },
+ "exposure": -1.3799999952316284,
+ "transform": "AgX",
+ "look": "AgX - Medium High Contrast",
+ "shutter": [
+  true,
+  0.3499999940395355
+ ],
+ "gate": 2160,
+ "lamps": [
+  [
+   "67   |   Cloud",
+   "AREA",
+   0.165,
+   [
+    0.53,
+    0.916,
+    1.0
+   ],
+   [
+    0.13,
+    -0.31,
+    0.17
+   ],
+   0.163,
+   false
+  ],
+  [
+   "67   |   Flag edge",
+   "AREA",
+   1.248,
+   [
+    0.801,
+    0.844,
+    1.0
+   ],
+   [
+    -0.15,
+    -0.27,
+    0.09
+   ],
+   0.126,
+   false
+  ],
+  [
+   "67   |   Cape return",
+   "AREA",
+   0.384,
+   [
+    0.779,
+    0.694,
+    0.429
+   ],
+   [
+    -0.15,
+    -0.22,
+    -0.09
+   ],
+   0.123,
+   false
+  ],
+  [
+   "67   |   Back light",
+   "AREA",
+   0.428,
+   [
+    0.524,
+    0.841,
+    1.0
+   ],
+   [
+    0.19,
+    0.12,
+    0.15
+   ],
+   0.196,
+   false
+  ],
+  [
+   "67   |   Glint",
+   "AREA",
+   0.044,
+   [
+    0.63,
+    0.99,
+    1.0
+   ],
+   [
+    0.12,
+    -0.25,
+    0.07
+   ],
+   0.052,
+   false
+  ]
+ ],
+ "lightgroups": [],
+ "effects": [
+  [
+   "COMPOSITE",
+   "Composite",
+   ""
+  ],
+  [
+   "R_LAYERS",
+   "Render Layers",
+   ""
+  ],
+  [
+   "REROUTE",
+   "Reroute",
+   ""
+  ],
+  [
+   "VIEWER",
+   "Viewer",
+   ""
+  ],
+  [
+   "MIX_RGB",
+   "R2 | White balance",
+   "White point / RGB gain"
+  ],
+  [
+   "EXPOSURE",
+   "R2 | Iris trim",
+   "Exposure / stops"
+  ],
+  [
+   "GAMMA",
+   "R2 | Toe",
+   "Toe / 18% pivot"
+  ],
+  [
+   "BLUR",
+   "R3 | Low diffusion",
+   "1/8 pearlescent • lens scattering"
+  ],
+  [
+   "MIX_RGB",
+   "R3 | Diffusion fraction",
+   "Retain a sharp optical core"
+  ]
+ ],
+ "world": [
+  [
+   "BACKGROUND",
+   "Background"
+  ],
+  [
+   "OUTPUT_WORLD",
+   "World Output"
+  ]
+ ],
+ "collections": [
+  [
+   "12  /  The practical unit • solids and light",
+   0
+  ],
+  [
+   "13  /  Optical bench • AC marks",
+   0
+  ],
+  [
+   "67   •   00   /   Artist controls",
+   7
+  ],
+  [
+   "67   •   10   /   Scarlet • shell and raised web",
+   3
+  ],
+  [
+   "67   •   11   /   Graphite • nested vanes",
+   2
+  ],
+  [
+   "67   •   12   /   Diffusers • separate shells",
+   2
+  ],
+  [
+   "67   •   13   /   Human eye • behind the grille",
+   7
+  ],
+  [
+   "67   •   20   /   The grip • thumb and palm",
+   4
+  ],
+  [
+   "67   •   90   /   Registration",
+   9
+  ],
+  [
+   "67   •   91   /   Cameras",
+   3
+  ],
+  [
+   "67   •   92   /   Workshop lights",
+   5
+  ]
+ ],
+ "mats": [
+  "67   /   Catchlight",
+  "67   /   Corner",
+  "67   /   Crease",
+  "67   /   Dorsum",
+  "67   /   Duct",
+  "67   /   Eye shield",
+  "67   /   Eyebrow",
+  "67   /   Fold",
+  "67   /   Gasket",
+  "67   /   Iris • amber",
+  "67   /   Iris • dark",
+  "67   /   Iris • olive",
+  "67   /   Lash",
+  "67   /   Limbal ring",
+  "67   /   Palm",
+  "67   /   Pressure vein",
+  "67   /   Pupil",
+  "67   /   Sclera",
+  "R2 · 67   /   Diffuser",
+  "R2 · 67   /   Revealing mesh",
+  "R2 · 67   /   Scarlet knit",
+  "R2 · S / Elastomer",
+  "R2 · S / Nested vanes",
+  "R2 · S / Pewter web"
+ ],
+ "rigs": {},
+ "mesh": [
+  [
+   "67   CTRL   |   Stage",
+   "67   •   00   /   Artist controls",
+   -1,
+   [
+    0.0,
+    0.0,
+    0.0
+   ],
+   [
+    0.0,
+    0.0,
+    0.0
+   ],
+   [],
+   false
+  ],
+  [
+   "67   CTRL   |   Cowl",
+   "67   •   00   /   Artist controls",
+   -1,
+   [
+    -0.001,
+    -0.006,
+    -0.003
+   ],
+   [
+    0.0,
+    0.0,
+    0.0
+   ],
+   [],
+   false
+  ],
+  [
+   "67   CTRL   |   Jaw",
+   "67   •   00   /   Artist controls",
+   -1,
+   [
+    -0.039,
+    -0.02,
+    -0.018
+   ],
+   [
+    0.0,
+    0.0,
+    0.0
+   ],
+   [],
+   false
+  ],
+  [
+   "67   CTRL   |   Far eyepiece",
+   "67   •   00   /   Artist controls",
+   -1,
+   [
+    -0.063,
+    -0.038,
+    0.016
+   ],
+   [
+    0.0,
+    0.0,
+    0.0
+   ],
+   [],
+   false
+  ],
+  [
+   "67   CTRL   |   Near eyepiece",
+   "67   •   00   /   Artist controls",
+   -1,
+   [
+    0.013,
+    -0.081,
+    0.003
+   ],
+   [
+    0.0,
+    0.0,
+    0.0
+   ],
+   [],
+   false
+  ],
+  [
+   "67   CTRL   |   Gaze trim",
+   "67   •   00   /   Artist controls",
+   -1,
+   [
+    0.006,
+    -0.068,
+    0.004
+   ],
+   [
+    0.0,
+    0.0,
+    0.0
+   ],
+   [],
+   false
+  ],
+  [
+   "67   CTRL   |   Pressure",
+   "67   •   00   /   Artist controls",
+   -1,
+   [
+    -0.056,
+    -0.108,
+    0.008
+   ],
+   [
+    0.0,
+    0.0,
+    0.0
+   ],
+   [],
+   false
+  ],
+  [
+   "67   Sensor   |   Active aperture",
+   "67   •   90   /   Registration",
+   -1,
+   [
+    0.001,
+    0.0,
+    0.0
+   ],
+   [
+    0.0,
+    0.0,
+    0.0
+   ],
+   [],
+   false
+  ],
+  [
+   "67   /   Measured iris window",
+   "67   •   90   /   Registration",
+   -1,
+   [
+    0.006,
+    -0.068,
+    0.004
+   ],
+   [
+    0.0,
+    0.0,
+    0.0
+   ],
+   [],
+   false
+  ],
+  [
+   "67   Pivot   |   Cowl",
+   "67   •   90   /   Registration",
+   -1,
+   [
+    0.0,
+    0.0,
+    0.0
+   ],
+   [
+    0.0,
+    0.0,
+    0.0
+   ],
+   [],
+   false
+  ],
+  [
+   "67   Pivot   |   Far eyepiece",
+   "67   •   90   /   Registration",
+   -1,
+   [
+    0.0,
+    0.0,
+    0.0
+   ],
+   [
+    0.0,
+    0.0,
+    0.0
+   ],
+   [],
+   false
+  ],
+  [
+   "67   Pivot   |   Near eyepiece",
+   "67   •   90   /   Registration",
+   -1,
+   [
+    0.0,
+    0.0,
+    0.0
+   ],
+   [
+    0.0,
+    0.0,
+    0.0
+   ],
+   [],
+   false
+  ],
+  [
+   "67   Pivot   |   Gaze trim",
+   "67   •   90   /   Registration",
+   -1,
+   [
+    0.0,
+    0.0,
+    0.0
+   ],
+   [
+    0.0,
+    0.0,
+    0.0
+   ],
+   [],
+   false
+  ],
+  [
+   "67   /   Tracked micro-saccades",
+   "67   •   90   /   Registration",
+   -1,
+   [
+    0.006,
+    -0.068,
+    0.004
+   ],
+   [
+    0.0,
+    0.0,
+    0.0
+   ],
+   [],
+   false
+  ],
+  [
+   "67   /   Globe center",
+   "67   •   90   /   Registration",
+   -1,
+   [
+    -0.001,
+    -0.0,
+    0.001
+   ],
+   [
+    0.0,
+    0.0,
+    0.0
+   ],
+   [],
+   false
+  ],
+  [
+   "67   Pivot   |   Pressure",
+   "67   •   90   /   Registration",
+   -1,
+   [
+    0.0,
+    0.0,
+    0.0
+   ],
+   [
+    0.0,
+    0.0,
+    0.0
+   ],
+   [],
+   false
+  ],
+  [
+   "67   |   Mask • measured quad shell",
+   "67   •   10   /   Scarlet • shell and raised web",
+   13004,
+   [
+    0.0,
+    0.0,
+    0.0
+   ],
+   [
+    0.167,
+    0.196,
+    0.211
+   ],
+   [
+    "R2 · 67   /   Scarlet knit"
+   ],
+   false
+  ],
+  [
+   "67   |   Web • bridge and crown",
+   "67   •   10   /   Scarlet • shell and raised web",
+   17328,
+   [
+    0.0,
+    0.0,
+    0.0
+   ],
+   [
+    0.162,
+    0.196,
+    0.207
+   ],
+   [
+    "R2 · S / Pewter web"
+   ],
+   false
+  ],
+  [
+   "67   |   Web • temporal return",
+   "67   •   10   /   Scarlet • shell and raised web",
+   15984,
+   [
+    0.0,
+    0.0,
+    0.0
+   ],
+   [
+    0.166,
+    0.174,
+    0.194
+   ],
+   [
+    "R2 · S / Pewter web"
+   ],
+   false
+  ],
+  [
+   "67   |   Far ring • nested vanes",
+   "67   •   11   /   Graphite • nested vanes",
+   3500,
+   [
+    0.0,
+    0.0,
+    0.0
+   ],
+   [
+    0.022,
+    0.082,
+    0.073
+   ],
+   [
+    "R2 · S / Nested vanes",
+    "R2 · S / Elastomer"
+   ],
+   false
+  ],
+  [
+   "67   |   Near ring • nested vanes",
+   "67   •   11   /   Graphite • nested vanes",
+   3500,
+   [
+    0.0,
+    0.0,
+    0.0
+   ],
+   [
+    0.084,
+    0.035,
+    0.063
+   ],
+   [
+    "R2 · S / Nested vanes",
+    "R2 · S / Elastomer"
+   ],
+   false
+  ],
+  [
+   "67   |   Far diffuser",
+   "67   •   12   /   Diffusers • separate shells",
+   2376,
+   [
+    0.0,
+    0.0,
+    0.0
+   ],
+   [
+    0.015,
+    0.054,
+    0.035
+   ],
+   [
+    "R2 · 67   /   Diffuser"
+   ],
+   false
+  ],
+  [
+   "67   |   Near diffuser",
+   "67   •   12   /   Diffusers • separate shells",
+   2376,
+   [
+    0.0,
+    0.0,
+    0.0
+   ],
+   [
+    0.058,
+    0.016,
+    0.03
+   ],
+   [
+    "R2 · 67   /   Revealing mesh"
+   ],
+   false
+  ],
+  [
+   "67   |   Globe • vascular sclera",
+   "67   •   13   /   Human eye • behind the grille",
+   6048,
+   [
+    -0.001,
+    -0.0,
+    0.001
+   ],
+   [
+    0.023,
+    0.023,
+    0.023
+   ],
+   [
+    "67   /   Sclera"
+   ],
+   false
+  ],
+  [
+   "67   |   Iris • radial stroma and limbus",
+   "67   •   13   /   Human eye • behind the grille",
+   5460,
+   [
+    -0.001,
+    -0.0,
+    0.001
+   ],
+   [
+    0.012,
+    0.002,
+    0.012
+   ],
+   [
+    "67   /   Limbal ring",
+    "67   /   Iris • dark",
+    "67   /   Iris • amber",
+    "67   /   Iris • olive"
+   ],
+   false
+  ],
+  [
+   "67   |   Pupil • recessed and wet",
+   "67   •   13   /   Human eye • behind the grille",
+   2548,
+   [
+    -0.001,
+    -0.0,
+    0.001
+   ],
+   [
+    0.004,
+    0.0,
+    0.004
+   ],
+   [
+    "67   /   Pupil"
+   ],
+   false
+  ],
+  [
+   "67   |   Corneal glint",
+   "67   •   13   /   Human eye • behind the grille",
+   624,
+   [
+    -0.001,
+    -0.0,
+    0.001
+   ],
+   [
+    0.001,
+    0.0,
+    0.0
+   ],
+   [
+    "67   /   Catchlight"
+   ],
+   false
+  ],
+  [
+   "67   |   Orbit • upper and lower eyelid forms",
+   "67   •   13   /   Human eye • behind the grille",
+   6318,
+   [
+    0.0,
+    0.0,
+    0.0
+   ],
+   [
+    0.05,
+    0.017,
+    0.038
+   ],
+   [
+    "67   /   Duct",
+    "67   /   Eye shield"
+   ],
+   false
+  ],
+  [
+   "67   |   Lash line and wet rims",
+   "67   •   13   /   Human eye • behind the grille",
+   13635,
+   [
+    0.0,
+    0.0,
+    0.0
+   ],
+   [
+    0.028,
+    0.006,
+    0.019
+   ],
+   [
+    "67   /   Duct",
+    "67   /   Lash",
+    "67   /   Fold",
+    "67   /   Eyebrow"
+   ],
+   false
+  ],
+  [
+   "67   |   Eyepiece • compliant gasket",
+   "67   •   13   /   Human eye • behind the grille",
+   700,
+   [
+    0.0,
+    0.0,
+    0.0
+   ],
+   [
+    0.06,
+    0.016,
+    0.031
+   ],
+   [
+    "67   /   Gasket"
+   ],
+   false
+  ],
+  [
+   "67   |   Thumb • layered pressure pad",
+   "67   •   20   /   The grip • thumb and palm",
+   3520,
+   [
+    0.0,
+    0.0,
+    0.0
+   ],
+   [
+    0.068,
+    0.05,
+    0.112
+   ],
+   [
+    "67   /   Palm"
+   ],
+   false
+  ],
+  [
+   "67   |   Dermal folds and raised vessels",
+   "67   •   20   /   The grip • thumb and palm",
+   3075,
+   [
+    0.0,
+    0.0,
+    0.0
+   ],
+   [
+    0.031,
+    0.005,
+    0.082
+   ],
+   [
+    "67   /   Crease",
+    "67   /   Pressure vein"
+   ],
+   false
+  ],
+  [
+   "67   |   Receding knuckle behind the mask",
+   "67   •   20   /   The grip • thumb and palm",
+   1584,
+   [
+    0.0,
+    0.0,
+    0.0
+   ],
+   [
+    0.08,
+    0.078,
+    0.144
+   ],
+   [
+    "67   /   Dorsum"
+   ],
+   false
+  ],
+  [
+   "67   |   Corner • torn surface behind the temple",
+   "67   •   20   /   The grip • thumb and palm",
+   8,
+   [
+    0.0,
+    0.0,
+    0.0
+   ],
+   [
+    0.09,
+    0.048,
+    0.123
+   ],
+   [
+    "67   /   Corner"
+   ],
+   false
+  ]
+ ],
+ "camera": [
+  [
+   3198,
+   "67   A   |   Matched 4K",
+   [
+    0.012,
+    -0.5,
+    0.006
+   ],
+   [
+    1.571,
+    0.01,
+    -0.0
+   ],
+   50.0,
+   [
+    0.0,
+    0.0
+   ],
+   true,
+   47.2,
+   0.419,
+   null,
+   -1.38,
+   0.35,
+   {}
+  ],
+  [
+   3220,
+   "67   A   |   Matched 4K",
+   [
+    0.001,
+    -0.5,
+    0.0
+   ],
+   [
+    1.571,
+    0.001,
+    0.0
+   ],
+   50.0,
+   [
+    0.0,
+    0.0
+   ],
+   true,
+   47.2,
+   0.419,
+   null,
+   -1.38,
+   0.35,
+   {}
+  ],
+  [
+   3254,
+   "67   A   |   Matched 4K",
+   [
+    0.006,
+    -0.5,
+    -0.0
+   ],
+   [
+    1.571,
+    -0.006,
+    -0.0
+   ],
+   50.0,
+   [
+    0.0,
+    0.0
+   ],
+   true,
+   47.2,
+   0.419,
+   null,
+   -1.38,
+   0.35,
+   {}
+  ]
+ ]
+}

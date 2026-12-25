@@ -1,0 +1,29 @@
+{
+  "sample_peak": -1.948,
+  "LUFS_I": -15.788,
+  "true_peak_x4": -1.522,
+  "samples": 7161154,
+  "channels": 2,
+  "sample_rate": 48000,
+  "frames": 3577,
+  "active": 3453,
+  "seconds": 149.19070833333333,
+  "samples_per_frame": 2002,
+  "fx_edits": 465,
+  "affected_frames": 441,
+  "source_count": 10,
+  "score_LU_raw": -15.804146493409599,
+  "max_limit_db": 4.19,
+  "score": {
+    "sample_peak": -5.133,
+    "LUFS_I": -17.448
+  },
+  "effects": {
+    "sample_peak": -0.257,
+    "LUFS_I": -18.259
+  },
+  "wav_sha256": "114d49281f91cdbc022add658f6dca2689a4d9643e8bad5bfed233abf9536830",
+  "stems_reconstruct_db": -132.45319809215172,
+  "mp3_samples": 7161154,
+  "mp3_sample_peak": -1.557
+}

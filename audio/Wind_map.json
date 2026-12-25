@@ -1,0 +1,504 @@
+{
+  "Score": {
+    "path": "audio/source/music-149.2s-b4bb9611bd1f.wav",
+    "bytes": 28646444,
+    "seconds": 149.2,
+    "sections": [
+      {
+        "start": 0,
+        "end": 11.9,
+        "label": "Standoff",
+        "description": "Very quiet with a menacing sustained bowed bass, tremulous violas and distant low brass, leaving room around isolated breaths. A gathering inhale."
+      },
+      {
+        "start": 11.9,
+        "end": 24.1,
+        "label": "First slam",
+        "description": "An abrupt orchestral attack, uneven syncopated bow strokes and muscular brass answers, then a short breath as a device skates across the floor."
+      },
+      {
+        "start": 24.1,
+        "end": 39.1,
+        "label": "Breach",
+        "description": "Violent acceleration through a dark corridor. Low drum accents and tightly played strings build to a great orchestral snap, then break away."
+      },
+      {
+        "start": 39.1,
+        "end": 48.7,
+        "label": "Last chance",
+        "description": "Pull back. A delicate metallic ticking pulse below airy string harmonics builds anticipation. Sudden upward pickup."
+      },
+      {
+        "start": 48.7,
+        "end": 67.4,
+        "label": "Through the glass",
+        "description": "The room opens out into vast space, sweeping high strings, sweeping brass and a sense of weightlessness. Strong rhythmic movement then a brief suspended fall."
+      },
+      {
+        "start": 67.4,
+        "end": 84.6,
+        "label": "Countdown",
+        "description": "Close interlocking low strings, spare ticking percussion. Dissonant uneasy swells and increasingly urgent short figures."
+      },
+      {
+        "start": 84.6,
+        "end": 97.7,
+        "label": "Collapse and dive",
+        "description": "Rhythmic unison orchestra breaks loose, brass climbing above fast strings. A suspended beat then a tremendous sweeping arrival near 96 seconds."
+      },
+      {
+        "start": 97.7,
+        "end": 108.7,
+        "label": "Aftershock",
+        "description": "Intensity drops into a heavy stumbling pulse, bass clarinet and low cellos. Tension coils again, percussion held back."
+      },
+      {
+        "start": 108.7,
+        "end": 118.2,
+        "label": "Counterattack",
+        "description": "The agile theme charges back, faster and brighter; huge orchestral crest, then abruptly lose the high strings."
+      },
+      {
+        "start": 118.2,
+        "end": 130.6,
+        "label": "Pinned",
+        "description": "Stalking low brass and widely separated drum accents impose terrifying weight, slowing nearly to a heartbeat. Stop percussion cleanly at the end."
+      },
+      {
+        "start": 130.6,
+        "end": 143.7,
+        "label": "Hesitation",
+        "description": "Unexpectedly vulnerable, thin high strings over a solo cello lament. The question in the theme returns slowly and hangs unresolved."
+      },
+      {
+        "start": 143.7,
+        "end": 149.2,
+        "label": "Black",
+        "description": "One hushed dark orchestral release with a natural decaying tail, disappearing completely into silence by the end."
+      }
+    ]
+  },
+  "Force": {
+    "path": "audio/source/music-15s-e1cc9f478bca.wav",
+    "bytes": 2880044,
+    "seconds": 15,
+    "sections": [
+      {
+        "label": "Weight and blows 1",
+        "start": 0,
+        "end": 2,
+        "description": "One huge weighted bare foot stomps hard on rough stone, gravel jumps."
+      },
+      {
+        "label": "Weight and blows 2",
+        "start": 2,
+        "end": 4,
+        "description": "A second footfall, low scuff into a deep thud."
+      },
+      {
+        "label": "Weight and blows 3",
+        "start": 4,
+        "end": 6,
+        "description": "A dense gloved punch into padded leather."
+      },
+      {
+        "label": "Weight and blows 4",
+        "start": 6,
+        "end": 8,
+        "description": "A fast sharp palm smack layered with a meaty punch."
+      },
+      {
+        "label": "Weight and blows 5",
+        "start": 8,
+        "end": 10,
+        "description": "A heavy sack drops hard from a height onto a wood floor."
+      },
+      {
+        "label": "Weight and blows 6",
+        "start": 10,
+        "end": 12,
+        "description": "A lunging tackle with a double body-weight thump."
+      },
+      {
+        "label": "Weight and blows 7",
+        "start": 12,
+        "end": 15,
+        "description": "A monstrous closed fist hits a stone slab point blank. Thick bass transient and a couple of bouncing stone chips."
+      }
+    ]
+  },
+  "Debris": {
+    "path": "audio/source/music-21s-ae95e54eec8e.wav",
+    "bytes": 4032044,
+    "seconds": 21,
+    "sections": [
+      {
+        "label": "Destruction 1",
+        "start": 0,
+        "end": 3.1,
+        "description": "Plate glass window shatters outward in a single spectacular burst; small shards rain down."
+      },
+      {
+        "label": "Destruction 2",
+        "start": 3.1,
+        "end": 6.6,
+        "description": "One tremendous masonry wall impact with a dry initial crack, concrete blocks crash and bounce in dust."
+      },
+      {
+        "label": "Destruction 3",
+        "start": 6.6,
+        "end": 9.2,
+        "description": "Metal girder shrieks as it buckles and hits a floor."
+      },
+      {
+        "label": "Destruction 4",
+        "start": 9.2,
+        "end": 11.9,
+        "description": "Ceiling plaster fractures with a gravelly crunch and trickling fragments."
+      },
+      {
+        "label": "Destruction 5",
+        "start": 11.9,
+        "end": 15.9,
+        "description": "Extremely heavy slab tears loose with snapping rebar and a deep rolling crumbling roar."
+      },
+      {
+        "label": "Destruction 6",
+        "start": 15.9,
+        "end": 21,
+        "description": "A huge section of a stone building collapses, enormous delayed bass concussion, sustained falling rubble, gritty tail."
+      }
+    ]
+  },
+  "Silk": {
+    "path": "audio/source/music-16.5s-e1d93928b7a0.wav",
+    "bytes": 3168044,
+    "seconds": 16.5,
+    "sections": [
+      {
+        "label": "Silk and air 1",
+        "start": 0,
+        "end": 1.5,
+        "description": "Sharp air-valve puff into a single whistling line whipping out at high speed."
+      },
+      {
+        "label": "Silk and air 2",
+        "start": 1.5,
+        "end": 3,
+        "description": "A second tight wet pneumatic zip with sticky snapping tail."
+      },
+      {
+        "label": "Silk and air 3",
+        "start": 3,
+        "end": 4.5,
+        "description": "Sticky splat on a rough wall, soft slap."
+      },
+      {
+        "label": "Silk and air 4",
+        "start": 4.5,
+        "end": 6.5,
+        "description": "Straining braided cable, tight fibrous creak climbing in pitch."
+      },
+      {
+        "label": "Silk and air 5",
+        "start": 6.5,
+        "end": 8,
+        "description": "Multiple tensioned strands break with a whipping snap."
+      },
+      {
+        "label": "Silk and air 6",
+        "start": 8,
+        "end": 9.5,
+        "description": "A short close fabric punch swish across the microphone."
+      },
+      {
+        "label": "Silk and air 7",
+        "start": 9.5,
+        "end": 11,
+        "description": "Longer much heavier air swing past the microphone."
+      },
+      {
+        "label": "Silk and air 8",
+        "start": 11,
+        "end": 13,
+        "description": "Quick Doppler rush of someone passing the lens at tremendous speed."
+      },
+      {
+        "label": "Silk and air 9",
+        "start": 13,
+        "end": 16.5,
+        "description": "Diving wind swells to a deep fast flyby and recedes abruptly."
+      }
+    ]
+  },
+  "Relay": {
+    "path": "audio/source/music-16s-2fce3904ebfe.wav",
+    "bytes": 3072044,
+    "seconds": 16,
+    "sections": [
+      {
+        "label": "Device foley 1",
+        "start": 0,
+        "end": 2.5,
+        "description": "A palm-sized mechanical device clinks down and skitters over grit."
+      },
+      {
+        "label": "Device foley 2",
+        "start": 2.5,
+        "end": 4.5,
+        "description": "A weighted metal component snaps into a heavy glove, steel double clack, ratchet locks."
+      },
+      {
+        "label": "Device foley 3",
+        "start": 4.5,
+        "end": 6.5,
+        "description": "Several miniature servos whir then click shut."
+      },
+      {
+        "label": "Device foley 4",
+        "start": 6.5,
+        "end": 8,
+        "description": "Very short single electronic scanner chirp."
+      },
+      {
+        "label": "Device foley 5",
+        "start": 8,
+        "end": 9.5,
+        "description": "Short double error warning, harsh and insistent."
+      },
+      {
+        "label": "Device foley 6",
+        "start": 9.5,
+        "end": 11,
+        "description": "Small magnetic clamp snaps to a surface."
+      },
+      {
+        "label": "Device foley 7",
+        "start": 11,
+        "end": 13,
+        "description": "Tight rubber and heavy leather glove creak under pressure."
+      },
+      {
+        "label": "Device foley 8",
+        "start": 13,
+        "end": 16,
+        "description": "Steel gears grind, buckle and pop from a sudden crushing force."
+      }
+    ]
+  },
+  "Plasma": {
+    "path": "audio/source/music-20.5s-89207d5ed452.wav",
+    "bytes": 3936044,
+    "seconds": 20.5,
+    "sections": [
+      {
+        "label": "Power surge 1",
+        "start": 0,
+        "end": 2.2,
+        "description": "Quick arc snaps across a gap, loud spark with a hot sputtering tail."
+      },
+      {
+        "label": "Power surge 2",
+        "start": 2.2,
+        "end": 5.7,
+        "description": "Energy core winds up. Low electrical rumble builds, pitch rises to a piercing whine."
+      },
+      {
+        "label": "Power surge 3",
+        "start": 5.7,
+        "end": 8.3,
+        "description": "Violent ball of electricity, dense chaotic sizzling branches, snapping arcs."
+      },
+      {
+        "label": "Power surge 4",
+        "start": 8.3,
+        "end": 12.5,
+        "description": "Single massive charged blast, hard transient, concussive low boom rolling into long sparks and a wide tail."
+      },
+      {
+        "label": "Power surge 5",
+        "start": 12.5,
+        "end": 15.8,
+        "description": "Failing power source splutters, drops in pitch and clicks out."
+      },
+      {
+        "label": "Power surge 6",
+        "start": 15.8,
+        "end": 20.5,
+        "description": "A tremendous pressure clap like thunder inside a tunnel. Fast double air impact, loud rumble decaying into air."
+      }
+    ]
+  },
+  "Beast": {
+    "path": "audio/source/music-20.5s-cfdca5de99ea.wav",
+    "bytes": 3936044,
+    "seconds": 20.5,
+    "sections": [
+      {
+        "label": "Creature effort 1",
+        "start": 0,
+        "end": 2.5,
+        "description": "Weighty slow nasal inhale and agitated exhale."
+      },
+      {
+        "label": "Creature effort 2",
+        "start": 2.5,
+        "end": 4.5,
+        "description": "Short deep guttural exertion grunt."
+      },
+      {
+        "label": "Creature effort 3",
+        "start": 4.5,
+        "end": 6.5,
+        "description": "Another forceful explosive effort, slightly longer bark."
+      },
+      {
+        "label": "Creature effort 4",
+        "start": 6.5,
+        "end": 8.9,
+        "description": "A fierce pained growl through clenched teeth."
+      },
+      {
+        "label": "Creature effort 5",
+        "start": 8.9,
+        "end": 12.6,
+        "description": "Mighty sustained open-jawed roaring bellow into a ragged tail."
+      },
+      {
+        "label": "Creature effort 6",
+        "start": 12.6,
+        "end": 16.2,
+        "description": "A quiet threatening snarl in two long huffs, very close to the listener."
+      },
+      {
+        "label": "Creature effort 7",
+        "start": 16.2,
+        "end": 20.5,
+        "description": "Slow chest heave and a soft exhausted sigh."
+      }
+    ]
+  },
+  "Cloth": {
+    "path": "audio/source/music-16.8s-74e9eea05b10.wav",
+    "bytes": 3225644,
+    "seconds": 16.8,
+    "sections": [
+      {
+        "label": "Acrobat foley 1",
+        "start": 0,
+        "end": 2.2,
+        "description": "Soft rubber sole lands, skids and grips concrete."
+      },
+      {
+        "label": "Acrobat foley 2",
+        "start": 2.2,
+        "end": 4.2,
+        "description": "Two fast running footfalls from a lightweight runner."
+      },
+      {
+        "label": "Acrobat foley 3",
+        "start": 4.2,
+        "end": 6,
+        "description": "Fabric flex and leather glove tightening as fingers close."
+      },
+      {
+        "label": "Acrobat foley 4",
+        "start": 6,
+        "end": 8,
+        "description": "Sharp cloth flap and scrape against a stone wall."
+      },
+      {
+        "label": "Acrobat foley 5",
+        "start": 8,
+        "end": 10,
+        "description": "Quick muffled gasp and expulsion of breath under a mask."
+      },
+      {
+        "label": "Acrobat foley 6",
+        "start": 10,
+        "end": 12,
+        "description": "A short muffled effort grunt, dry and strained."
+      },
+      {
+        "label": "Acrobat foley 7",
+        "start": 12,
+        "end": 16.8,
+        "description": "Rapid scared breathing into a cloth mask, up close in a very quiet space."
+      }
+    ]
+  },
+  "Space": {
+    "path": "audio/source/music-42s-aa3de7fa262e.wav",
+    "bytes": 8064044,
+    "seconds": 42,
+    "sections": [
+      {
+        "label": "Air and room 1",
+        "start": 0,
+        "end": 13,
+        "description": "Interior abandoned tower, empty high ceiling, faint deep building resonance, broken window admits far traffic and a breath of cold air."
+      },
+      {
+        "label": "Air and room 2",
+        "start": 13,
+        "end": 28,
+        "description": "Exterior high above the city, strongest open-air wind rushing past concrete, distant city murmur, gentle gusts."
+      },
+      {
+        "label": "Air and room 3",
+        "start": 28,
+        "end": 42,
+        "description": "Inside a destroyed room, soft dusty air and falling grit, quiet settling creaks, faint wind, sparse glass ticks, lots of space."
+      }
+    ]
+  },
+  "Wind": {
+    "path": "audio/source/music-28.5s-0bbdca6997f4.wav",
+    "bytes": 5472044,
+    "seconds": 28.5,
+    "sections": [
+      {
+        "start": 0,
+        "end": 6,
+        "label": "Slipstream 1",
+        "description": "Two huge rushing waves of slipstream roaring past the mic, initially soft, then huge. An open-air dive at terminal velocity, broadband wind thunder and air pressure."
+      },
+      {
+        "start": 6,
+        "end": 12.5,
+        "label": "Slipstream 2",
+        "description": "Fast, sweeping, wide airy pass-bys on a constant bed of rolling wind coming around a skyscraper, wind accelerating, a vivid whistling swoop as something massive flashes by."
+      },
+      {
+        "start": 12.5,
+        "end": 16,
+        "label": "Slipstream 3",
+        "description": "One loud solid pressurized line thrower burst, long descending wire zip and cable snaps taut with hard low springy impact. Short tail then quiet."
+      },
+      {
+        "start": 16,
+        "end": 19,
+        "label": "Slipstream 4",
+        "description": "A different launch with a hollow pneumatic punch and a long rising hiss, whip pan from left to right, wet sticky thwack then quiet."
+      },
+      {
+        "start": 19,
+        "end": 22,
+        "label": "Slipstream 5",
+        "description": "Double grappling gun launch right and left. Two punchy rapid air pops and very fast rope travel whistle snapping sharply to a stop with a tight twang."
+      },
+      {
+        "start": 22,
+        "end": 25,
+        "label": "Slipstream 6",
+        "description": "Very powerful and heavy swoosh past the mic with trailing cable flapping, faint cloth and sub-bass rush. Let it decay naturally."
+      },
+      {
+        "start": 25,
+        "end": 28.5,
+        "label": "Slipstream 7",
+        "description": "Large bundle of tensioned thick industrial cords chattering and straining, with fibers snapping in fast succession; final taut whip cracks and decays in the open air."
+      }
+    ]
+  }
+}

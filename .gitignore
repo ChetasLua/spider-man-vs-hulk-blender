@@ -1,0 +1,11 @@
+studio/Stages/*.blend
+audio/*.wav
+release/
+frames/
+out/
+work/
+__pycache__/
+*.pyc
+*.blend1
+*.part
+.DS_Store

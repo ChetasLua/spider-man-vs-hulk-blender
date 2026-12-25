@@ -1,0 +1,4301 @@
+{
+ "scene": "S01   |   Standoff in the penthouse",
+ "frames": [
+  [
+   1,
+   1,
+   131,
+   85
+  ]
+ ],
+ "counts": {
+  "ARMATURE": 2,
+  "MESH": 142,
+  "CURVES": 1,
+  "LIGHT": 25,
+  "EMPTY": 23,
+  "CAMERA": 4
+ },
+ "exposure": -0.14000000059604645,
+ "transform": "AgX",
+ "look": "AgX - Medium High Contrast",
+ "shutter": [
+  true,
+  0.38999998569488525
+ ],
+ "gate": 1608,
+ "lamps": [
+  [
+   "P03 • F01 • filament",
+   "POINT",
+   13.984,
+   [
+    0.924,
+    0.235,
+    0.04
+   ],
+   [
+    -1.34,
+    4.84,
+    1.63
+   ],
+   0.099,
+   false
+  ],
+  [
+   "P03 • F01 • pool",
+   "SPOT",
+   5.513,
+   [
+    0.981,
+    0.419,
+    0.115
+   ],
+   [
+    -1.34,
+    4.84,
+    1.5
+   ],
+   0.048,
+   false
+  ],
+  [
+   "P03 • F01 • pool.001",
+   "SPOT",
+   6.484,
+   [
+    0.986,
+    0.419,
+    0.114
+   ],
+   [
+    -1.34,
+    4.84,
+    1.75
+   ],
+   0.048,
+   false
+  ],
+  [
+   "P03 • F02 • filament",
+   "POINT",
+   7.669,
+   [
+    0.964,
+    0.229,
+    0.041
+   ],
+   [
+    1.61,
+    4.84,
+    1.63
+   ],
+   0.099,
+   false
+  ],
+  [
+   "P03 • F02 • pool",
+   "SPOT",
+   6.483,
+   [
+    0.989,
+    0.418,
+    0.114
+   ],
+   [
+    1.61,
+    4.84,
+    1.5
+   ],
+   0.048,
+   false
+  ],
+  [
+   "P03 • F02 • pool.001",
+   "SPOT",
+   6.815,
+   [
+    0.993,
+    0.418,
+    0.114
+   ],
+   [
+    1.61,
+    4.84,
+    1.75
+   ],
+   0.048,
+   false
+  ],
+  [
+   "P03 • Projector • cool spill",
+   "POINT",
+   16.567,
+   [
+    0.371,
+    0.736,
+    0.833
+   ],
+   [
+    0.09,
+    4.06,
+    3.05
+   ],
+   0.154,
+   false
+  ],
+  [
+   "P03 • Projector • lens spot",
+   "SPOT",
+   17.134,
+   [
+    0.658,
+    0.999,
+    0.908
+   ],
+   [
+    0.09,
+    4.07,
+    3.09
+   ],
+   0.025,
+   false
+  ],
+  [
+   "P03 • Tipped lamp • gold",
+   "POINT",
+   3.542,
+   [
+    0.988,
+    0.313,
+    0.054
+   ],
+   [
+    2.13,
+    1.48,
+    0.71
+   ],
+   0.138,
+   false
+  ],
+  [
+   "P03 • Key • east window",
+   "AREA",
+   146.136,
+   [
+    0.883,
+    0.83,
+    1.0
+   ],
+   [
+    2.48,
+    0.5,
+    2.35
+   ],
+   1.68,
+   false
+  ],
+  [
+   "P03 • Window • back light",
+   "AREA",
+   24.801,
+   [
+    0.39,
+    0.649,
+    1.0
+   ],
+   [
+    2.43,
+    3.87,
+    2.48
+   ],
+   1.79,
+   false
+  ],
+  [
+   "P03 • Cool wrap • high",
+   "AREA",
+   60.5,
+   [
+    0.483,
+    0.7,
+    0.899
+   ],
+   [
+    1.29,
+    1.67,
+    3.38
+   ],
+   2.63,
+   false
+  ],
+  [
+   "P03 • Low frontal return",
+   "AREA",
+   13.261,
+   [
+    0.349,
+    0.554,
+    0.865
+   ],
+   [
+    -0.18,
+    -3.44,
+    1.92
+   ],
+   3.97,
+   false
+  ],
+  [
+   "P03 • Cloud over aperture • high frontal",
+   "AREA",
+   9.411,
+   [
+    0.485,
+    0.632,
+    1.0
+   ],
+   [
+    1.49,
+    -2.79,
+    3.15
+   ],
+   2.06,
+   false
+  ],
+  [
+   "P03 • Floor bounce • warm",
+   "AREA",
+   4.055,
+   [
+    0.705,
+    0.829,
+    0.924
+   ],
+   [
+    -1.81,
+    -1.88,
+    0.22
+   ],
+   2.28,
+   false
+  ],
+  [
+   "P03 • Monitor return",
+   "AREA",
+   6.703,
+   [
+    0.209,
+    0.519,
+    0.927
+   ],
+   [
+    -2.21,
+    1.31,
+    1.16
+   ],
+   0.96,
+   false
+  ],
+  [
+   "P03 • Proscenium • cyan edge",
+   "AREA",
+   4.371,
+   [
+    0.272,
+    0.676,
+    1.0
+   ],
+   [
+    -0.03,
+    3.06,
+    2.72
+   ],
+   0.437,
+   false
+  ],
+  [
+   "P03 • Specular pool • battens",
+   "AREA",
+   1.785,
+   [
+    0.199,
+    0.507,
+    0.658
+   ],
+   [
+    0.04,
+    3.69,
+    1.04
+   ],
+   0.577,
+   false
+  ],
+  [
+   "P03 • Reflected screen • west wall",
+   "AREA",
+   0.686,
+   [
+    0.454,
+    0.56,
+    0.579
+   ],
+   [
+    -3.16,
+    2.41,
+    1.43
+   ],
+   0.478,
+   false
+  ],
+  [
+   "P03 • Monitor • fracture",
+   "AREA",
+   1.082,
+   [
+    0.29,
+    0.701,
+    0.984
+   ],
+   [
+    -1.71,
+    2.82,
+    1.28
+   ],
+   0.23,
+   false
+  ],
+  [
+   "P03 • Desk practical • 2400K",
+   "POINT",
+   2.341,
+   [
+    1.0,
+    0.365,
+    0.098
+   ],
+   [
+    -2.27,
+    1.53,
+    0.87
+   ],
+   0.062,
+   false
+  ],
+  [
+   "P03 • Scope • local glow",
+   "AREA",
+   1.271,
+   [
+    0.234,
+    0.699,
+    1.0
+   ],
+   [
+    1.78,
+    -2.8,
+    1.23
+   ],
+   0.551,
+   false
+  ],
+  [
+   "R3 | 01 • Window across ribcage",
+   "AREA",
+   46.876,
+   [
+    0.974,
+    0.844,
+    0.598
+   ],
+   [
+    3.2,
+    -0.79,
+    3.08
+   ],
+   1.039,
+   false
+  ],
+  [
+   "R3 | 01 • Cool cut on suit",
+   "AREA",
+   3.101,
+   [
+    0.521,
+    0.754,
+    1.0
+   ],
+   [
+    -1.13,
+    0.37,
+    2.41
+   ],
+   0.282,
+   false
+  ],
+  [
+   "R3 | 01 • Gallery rain",
+   "AREA",
+   7.031,
+   [
+    0.661,
+    0.794,
+    1.0
+   ],
+   [
+    0.42,
+    1.33,
+    3.05
+   ],
+   0.426,
+   false
+  ]
+ ],
+ "lightgroups": [],
+ "effects": [
+  [
+   "COMPOSITE",
+   "Composite",
+   ""
+  ],
+  [
+   "R_LAYERS",
+   "Render Layers",
+   ""
+  ],
+  [
+   "REROUTE",
+   "Reroute",
+   ""
+  ],
+  [
+   "VIEWER",
+   "Viewer",
+   ""
+  ],
+  [
+   "MIX_RGB",
+   "R2 | White balance",
+   "White point / RGB gain"
+  ],
+  [
+   "EXPOSURE",
+   "R2 | Iris trim",
+   "Exposure / stops"
+  ],
+  [
+   "GAMMA",
+   "R2 | Toe",
+   "Toe / 18% pivot"
+  ],
+  [
+   "BLUR",
+   "R3 | Low diffusion",
+   "1/8 pearlescent • lens scattering"
+  ],
+  [
+   "MIX_RGB",
+   "R3 | Diffusion fraction",
+   "Retain a sharp optical core"
+  ]
+ ],
+ "world": [
+  [
+   "BACKGROUND",
+   "Background"
+  ],
+  [
+   "OUTPUT_WORLD",
+   "World Output"
+  ]
+ ],
+ "collections": [
+  [
+   "01   /   Spider-Man",
+   1
+  ],
+  [
+   "02   /   Hulk",
+   1
+  ],
+  [
+   "03   /   Penthouse",
+   0
+  ],
+  [
+   "08   /   Witness cameras",
+   4
+  ],
+  [
+   "12  /  The practical unit • solids and light",
+   7
+  ],
+  [
+   "13  /  Optical bench • AC marks",
+   1
+  ],
+  [
+   "31   /   Structure and finishes",
+   11
+  ],
+  [
+   "32   /   Divided windows • east exposure",
+   12
+  ],
+  [
+   "33   /   Furniture and apparatus",
+   15
+  ],
+  [
+   "34   /   Upended seating",
+   33
+  ],
+  [
+   "35   /   Failure and debris field",
+   13
+  ],
+  [
+   "36   /   Practicals and atmospheric light",
+   30
+  ],
+  [
+   "37   /   Motivated cinema lighting",
+   11
+  ],
+  [
+   "38   /   Signal suite and floor marks",
+   9
+  ],
+  [
+   "Detail • Hulk",
+   22
+  ],
+  [
+   "Detail • Spider-Man",
+   11
+  ],
+  [
+   "Sculpted surfaces • Hulk",
+   11
+  ],
+  [
+   "Sculpted surfaces • Spider-Man",
+   5
+  ]
+ ],
+ "mats": [
+  "H  /  Copper button",
+  "H  /  Torn umber • trousers",
+  "H  /  Unraveled edge",
+  "H  /  Welt",
+  "H2   /   Ash   •   live tissue",
+  "H2   /   Enamel   •   live tissue",
+  "H2   /   Face   •   live tissue",
+  "H2   /   Fold   •   live tissue",
+  "H2   /   Iris   •   live tissue",
+  "H2   /   Lash   •   live tissue",
+  "H2   /   Lip   •   live tissue",
+  "H2   /   Lock   •   live tissue",
+  "H2   /   Mouth   •   live tissue",
+  "H2   /   Nail   •   live tissue",
+  "H2   /   Pupil   •   live tissue",
+  "H2   /   Root   •   live tissue",
+  "H2   /   Sclera   •   live tissue",
+  "H2   /   Scruff   •   live tissue",
+  "H2   /   Skin   •   live tissue",
+  "H2   /   Vein   •   live tissue",
+  "P03   •   Alloy",
+  "P03   •   Anodized",
+  "P03   •   Bent zinc",
+  "P03   •   Black glass",
+  "P03   •   Brick",
+  "P03   •   Burnished chair",
+  "P03   •   Cable",
+  "P03   •   Ceiling",
+  "P03   •   Clear glass",
+  "P03   •   Cloud facade",
+  "P03   •   Cold horizon",
+  "P03   •   Cool haze",
+  "P03   •   Corona",
+  "P03   •   Crystal fracture",
+  "P03   •   Dark leather",
+  "P03   •   Deep steel",
+  "P03   •   Dust linen",
+  "P03   •   Filament",
+  "P03   •   Frame",
+  "P03   •   Frost",
+  "P03   •   Gas discharge",
+  "P03   •   Graph slate",
+  "P03   •   Graphite",
+  "P03   •   Green LED",
+  "P03   •   Grey polymer",
+  "P03   •   Grout",
+  "P03   •   Ivory polymer",
+  "P03   •   Lamp gold",
+  "P03   •   LCD blue",
+  "P03   •   LCD dark",
+  "P03   •   Lens aureole",
+  "P03   •   Light field",
+  "P03   •   Linen 0",
+  "P03   •   Linen 1",
+  "P03   •   Linen 2",
+  "P03   •   Linen 3",
+  "P03   •   Loft dust",
+  "P03   •   Manila",
+  "P03   •   Marble",
+  "P03   •   Nickel",
+  "P03   •   Oak dark",
+  "P03   •   Oak floor",
+  "P03   •   Oak pale",
+  "P03   •   Old brass",
+  "P03   •   Panel blue",
+  "P03   •   Paper",
+  "P03   •   Partition glass",
+  "P03   •   Pearl facade",
+  "P03   •   Phosphor",
+  "P03   •   Rubber",
+  "P03   •   Rubble",
+  "P03   •   Scope",
+  "P03   •   Scraped oak",
+  "P03   •   Shade seam",
+  "P03   •   Shadow",
+  "P03   •   Shaft",
+  "P03   •   Signal",
+  "P03   •   Smoked shard",
+  "P03   •   Strip blue",
+  "P03   •   Tipped lamp fabric",
+  "P03   •   Tipped lamp liner",
+  "P03   •   Trace fog",
+  "P03   •   Walnut ribs",
+  "P03   •   Warm glass",
+  "P03   •   Warm halo",
+  "P03   •   Warm LED",
+  "P03   •   Weathered plaster",
+  "P03   •   Wenge",
+  "P03   •   Window bars",
+  "R2 · S / Anodised reservoir",
+  "R2 · S / Chest insignia",
+  "R2 · S / Cowl",
+  "R2 · S / Dorsal insignia",
+  "R2 · S / Elastomer",
+  "R2 · S / Glove",
+  "R2 · S / Moulded receiver",
+  "R2 · S / Nested vanes",
+  "R2 · S / Optical grille",
+  "R2 · S / Panel welt",
+  "R2 · S / Pewter web",
+  "R2 · S / Structural knit",
+  "R2 · S / Structural knit.001",
+  "R3   /   Oyster lime",
+  "R3   /   Refracted pin",
+  "R3   /   Silver dust",
+  "R3   /   Slate",
+  "Titan  /  salt at the temples"
+ ],
+ "rigs": {
+  "RIG • Spider-Man": [
+   "Pelvis",
+   "Spine",
+   "Chest",
+   "Neck",
+   "Head",
+   "Clavicle.R",
+   "UpperArm.R",
+   "Forearm.R",
+   "Hand.R",
+   "Index.01.R",
+   "Index.02.R",
+   "Index.03.R",
+   "Middle.01.R",
+   "Middle.02.R",
+   "Middle.03.R",
+   "Ring.01.R",
+   "Ring.02.R",
+   "Ring.03.R",
+   "Little.01.R",
+   "Little.02.R",
+   "Little.03.R",
+   "Thumb.01.R",
+   "Thumb.02.R",
+   "Thumb.03.R",
+   "Clavicle.L",
+   "UpperArm.L",
+   "Forearm.L",
+   "Hand.L",
+   "Index.01.L",
+   "Index.02.L",
+   "Index.03.L",
+   "Middle.01.L",
+   "Middle.02.L",
+   "Middle.03.L",
+   "Ring.01.L",
+   "Ring.02.L",
+   "Ring.03.L",
+   "Little.01.L",
+   "Little.02.L",
+   "Little.03.L",
+   "Thumb.01.L",
+   "Thumb.02.L",
+   "Thumb.03.L",
+   "Thigh.R",
+   "Shin.R",
+   "Foot.R",
+   "Thigh.L",
+   "Shin.L",
+   "Foot.L"
+  ],
+  "RIG • Hulk": [
+   "Pelvis",
+   "Spine",
+   "Chest",
+   "Neck",
+   "Head",
+   "Clavicle.R",
+   "UpperArm.R",
+   "Forearm.R",
+   "Hand.R",
+   "Index.01.R",
+   "Index.02.R",
+   "Index.03.R",
+   "Middle.01.R",
+   "Middle.02.R",
+   "Middle.03.R",
+   "Ring.01.R",
+   "Ring.02.R",
+   "Ring.03.R",
+   "Little.01.R",
+   "Little.02.R",
+   "Little.03.R",
+   "Thumb.01.R",
+   "Thumb.02.R",
+   "Thumb.03.R",
+   "Clavicle.L",
+   "UpperArm.L",
+   "Forearm.L",
+   "Hand.L",
+   "Index.01.L",
+   "Index.02.L",
+   "Index.03.L",
+   "Middle.01.L",
+   "Middle.02.L",
+   "Middle.03.L",
+   "Ring.01.L",
+   "Ring.02.L",
+   "Ring.03.L",
+   "Little.01.L",
+   "Little.02.L",
+   "Little.03.L",
+   "Thumb.01.L",
+   "Thumb.02.L",
+   "Thumb.03.L",
+   "Thigh.R",
+   "Shin.R",
+   "Foot.R",
+   "Thigh.L",
+   "Shin.L",
+   "Foot.L"
+  ]
+ },
+ "mesh": [
+  [
+   "S  /  Seamless athletic form",
+   "Sculpted surfaces • Spider-Man",
+   90578,
+   [
+    0.0,
+    0.0,
+    0.0
+   ],
+   [
+    0.723,
+    0.651,
+    1.602
+   ],
+   [
+    "R2 · S / Structural knit",
+    "R2 · S / Structural knit.001"
+   ],
+   false
+  ],
+  [
+   "S  /  Suit • raised radial web",
+   "Sculpted surfaces • Spider-Man",
+   77476,
+   [
+    0.0,
+    0.0,
+    0.0
+   ],
+   [
+    0.703,
+    0.655,
+    1.579
+   ],
+   [
+    "R2 · S / Pewter web"
+   ],
+   false
+  ],
+  [
+   "S  /  Glove.R",
+   "Sculpted surfaces • Spider-Man",
+   33294,
+   [
+    0.0,
+    0.0,
+    0.0
+   ],
+   [
+    0.139,
+    0.12,
+    0.21
+   ],
+   [
+    "R2 · S / Glove"
+   ],
+   false
+  ],
+  [
+   "S  /  Glove.L",
+   "Sculpted surfaces • Spider-Man",
+   33294,
+   [
+    0.0,
+    0.0,
+    0.0
+   ],
+   [
+    0.13,
+    0.165,
+    0.204
+   ],
+   [
+    "R2 · S / Glove"
+   ],
+   false
+  ],
+  [
+   "S  /  Mask • form",
+   "Sculpted surfaces • Spider-Man",
+   13004,
+   [
+    0.0,
+    0.0,
+    0.0
+   ],
+   [
+    0.261,
+    0.19,
+    0.222
+   ],
+   [
+    "R2 · S / Cowl"
+   ],
+   false
+  ],
+  [
+   "S  /  Suit • fitted panel welts",
+   "Detail • Spider-Man",
+   10326,
+   [
+    0.0,
+    0.0,
+    0.0
+   ],
+   [
+    0.575,
+    0.587,
+    1.111
+   ],
+   [
+    "R2 · S / Panel welt"
+   ],
+   false
+  ],
+  [
+   "S  /  Crest • chest",
+   "Detail • Spider-Man",
+   4080,
+   [
+    0.0,
+    0.0,
+    0.0
+   ],
+   [
+    0.075,
+    0.147,
+    0.188
+   ],
+   [
+    "R2 · S / Chest insignia"
+   ],
+   false
+  ],
+  [
+   "S  /  Crest • back",
+   "Detail • Spider-Man",
+   4080,
+   [
+    0.0,
+    0.0,
+    0.0
+   ],
+   [
+    0.069,
+    0.167,
+    0.234
+   ],
+   [
+    "R2 · S / Dorsal insignia"
+   ],
+   false
+  ],
+  [
+   "S  /  Web shooters • receiver",
+   "Detail • Spider-Man",
+   4056,
+   [
+    0.0,
+    0.0,
+    0.0
+   ],
+   [
+    0.692,
+    0.599,
+    1.033
+   ],
+   [
+    "R2 · S / Moulded receiver"
+   ],
+   false
+  ],
+  [
+   "S  /  Web shooters • cartridges",
+   "Detail • Spider-Man",
+   896,
+   [
+    0.0,
+    0.0,
+    0.0
+   ],
+   [
+    0.392,
+    0.396,
+    0.1
+   ],
+   [
+    "R2 · S / Anodised reservoir"
+   ],
+   false
+  ],
+  [
+   "S  /  Glove web.R",
+   "Detail • Spider-Man",
+   1290,
+   [
+    0.0,
+    0.0,
+    0.0
+   ],
+   [
+    0.113,
+    0.091,
+    0.103
+   ],
+   [
+    "R2 · S / Pewter web"
+   ],
+   false
+  ],
+  [
+   "S  /  Glove web.L",
+   "Detail • Spider-Man",
+   1290,
+   [
+    0.0,
+    0.0,
+    0.0
+   ],
+   [
+    0.109,
+    0.121,
+    0.118
+   ],
+   [
+    "R2 · S / Pewter web"
+   ],
+   false
+  ],
+  [
+   "S  /  Mask • radial seam relief",
+   "Detail • Spider-Man",
+   33312,
+   [
+    0.0,
+    0.0,
+    0.0
+   ],
+   [
+    0.261,
+    0.191,
+    0.217
+   ],
+   [
+    "R2 · S / Pewter web"
+   ],
+   false
+  ],
+  [
+   "S  /  Eyes • deep rolled bezel",
+   "Detail • Spider-Man",
+   3500,
+   [
+    0.0,
+    0.0,
+    0.0
+   ],
+   [
+    0.105,
+    0.053,
+    0.071
+   ],
+   [
+    "R2 · S / Nested vanes",
+    "R2 · S / Elastomer"
+   ],
+   false
+  ],
+  [
+   "S  /  Eyes • inner stepped trim",
+   "Detail • Spider-Man",
+   3500,
+   [
+    0.0,
+    0.0,
+    0.0
+   ],
+   [
+    0.079,
+    0.083,
+    0.07
+   ],
+   [
+    "R2 · S / Nested vanes",
+    "R2 · S / Elastomer"
+   ],
+   false
+  ],
+  [
+   "S  /  Eyes • curved diffusion shell",
+   "Detail • Spider-Man",
+   4752,
+   [
+    0.0,
+    0.0,
+    0.0
+   ],
+   [
+    0.073,
+    0.132,
+    0.04
+   ],
+   [
+    "R2 · S / Optical grille"
+   ],
+   false
+  ],
+  [
+   "H  /  Anatomy • sculpted musculature",
+   "Sculpted surfaces • Hulk",
+   137552,
+   [
+    0.0,
+    0.0,
+    0.0
+   ],
+   [
+    1.766,
+    0.967,
+    2.547
+   ],
+   [
+    "H2   /   Skin   •   live tissue"
+   ],
+   false
+  ],
+  [
+   "H  /  Torn corduroy • continuous shell",
+   "Sculpted surfaces • Hulk",
+   55296,
+   [
+    0.0,
+    0.0,
+    0.0
+   ],
+   [
+    0.97,
+    0.797,
+    1.027
+   ],
+   [
+    "H  /  Torn umber • trousers"
+   ],
+   false
+  ],
+  [
+   "H  /  Sculpted hand.R",
+   "Sculpted surfaces • Hulk",
+   34090,
+   [
+    0.0,
+    0.0,
+    0.0
+   ],
+   [
+    0.298,
+    0.386,
+    0.302
+   ],
+   [
+    "H2   /   Skin   •   live tissue"
+   ],
+   false
+  ],
+  [
+   "H  /  Sculpted hand.L",
+   "Sculpted surfaces • Hulk",
+   34090,
+   [
+    0.0,
+    0.0,
+    0.0
+   ],
+   [
+    0.327,
+    0.326,
+    0.506
+   ],
+   [
+    "H2   /   Skin   •   live tissue"
+   ],
+   false
+  ],
+  [
+   "H  /  Face • knitted brow and heavy jaw",
+   "Sculpted surfaces • Hulk",
+   134444,
+   [
+    0.0,
+    0.0,
+    0.0
+   ],
+   [
+    0.402,
+    0.385,
+    0.516
+   ],
+   [
+    "H2   /   Face   •   live tissue"
+   ],
+   false
+  ],
+  [
+   "H  /  Hair • curls",
+   "Sculpted surfaces • Hulk",
+   38178,
+   [
+    0.0,
+    0.0,
+    0.0
+   ],
+   [
+    0.408,
+    0.384,
+    0.344
+   ],
+   [
+    "H2   /   Lock   •   live tissue"
+   ],
+   false
+  ],
+  [
+   "H  /  Hair • flyaways",
+   "Sculpted surfaces • Hulk",
+   102384,
+   [
+    0.0,
+    0.0,
+    0.0
+   ],
+   [
+    0.424,
+    0.409,
+    0.362
+   ],
+   [
+    "H2   /   Lock   •   live tissue"
+   ],
+   false
+  ],
+  [
+   "H  /  Stubble • jaw and sideburns",
+   "Sculpted surfaces • Hulk",
+   22956,
+   [
+    0.0,
+    0.0,
+    0.0
+   ],
+   [
+    0.276,
+    0.306,
+    0.215
+   ],
+   [
+    "H2   /   Scruff   •   live tissue"
+   ],
+   false
+  ],
+  [
+   "H2   /   Groom • follow-through fibres",
+   "Sculpted surfaces • Hulk",
+   76356,
+   [
+    0.0,
+    0.0,
+    0.0
+   ],
+   [
+    0.428,
+    0.4,
+    0.357
+   ],
+   [
+    "H2   /   Lock   •   live tissue"
+   ],
+   false
+  ],
+  [
+   "Titan  /  bilateral auricular cartilage",
+   "Sculpted surfaces • Hulk",
+   13632,
+   [
+    0.0,
+    0.0,
+    0.0
+   ],
+   [
+    0.263,
+    0.33,
+    0.15
+   ],
+   [
+    "H2   /   Face   •   live tissue"
+   ],
+   false
+  ],
+  [
+   "Titan  /  combed crown and temple fibres",
+   "Sculpted surfaces • Hulk",
+   -1,
+   [
+    1.756,
+    0.135,
+    0.097
+   ],
+   [
+    0.419,
+    0.453,
+    0.411
+   ],
+   [
+    "Titan  /  salt at the temples"
+   ],
+   false
+  ],
+  [
+   "H  /  Veins • deltoid and radial relief",
+   "Detail • Hulk",
+   5400,
+   [
+    0.0,
+    0.0,
+    0.0
+   ],
+   [
+    1.763,
+    0.628,
+    0.994
+   ],
+   [
+    "H2   /   Vein   •   live tissue"
+   ],
+   false
+  ],
+  [
+   "H  /  Waistband • double fold",
+   "Detail • Hulk",
+   1044,
+   [
+    0.0,
+    0.0,
+    0.0
+   ],
+   [
+    0.714,
+    0.562,
+    0.134
+   ],
+   [
+    "H  /  Torn umber • trousers"
+   ],
+   false
+  ],
+  [
+   "H  /  Belt loops and side welts",
+   "Detail • Hulk",
+   968,
+   [
+    0.0,
+    0.0,
+    0.0
+   ],
+   [
+    0.834,
+    0.582,
+    0.662
+   ],
+   [
+    "H  /  Welt"
+   ],
+   false
+  ],
+  [
+   "H  /  Fly and topstitching",
+   "Detail • Hulk",
+   2556,
+   [
+    0.0,
+    0.0,
+    0.0
+   ],
+   [
+    0.713,
+    0.559,
+    0.296
+   ],
+   [
+    "H  /  Unraveled edge"
+   ],
+   false
+  ],
+  [
+   "H  /  Oxidized waist stud",
+   "Detail • Hulk",
+   171,
+   [
+    0.0,
+    0.0,
+    0.0
+   ],
+   [
+    0.028,
+    0.013,
+    0.027
+   ],
+   [
+    "H  /  Copper button"
+   ],
+   false
+  ],
+  [
+   "H  /  Frayed tears • threads",
+   "Detail • Hulk",
+   2900,
+   [
+    0.0,
+    0.0,
+    0.0
+   ],
+   [
+    0.901,
+    0.384,
+    0.413
+   ],
+   [
+    "H  /  Unraveled edge"
+   ],
+   false
+  ],
+  [
+   "H  /  Toenails • polished high points",
+   "Detail • Hulk",
+   1440,
+   [
+    0.0,
+    0.0,
+    0.0
+   ],
+   [
+    1.066,
+    0.543,
+    0.027
+   ],
+   [
+    "H2   /   Nail   •   live tissue"
+   ],
+   false
+  ],
+  [
+   "H  /  Nails.R",
+   "Detail • Hulk",
+   640,
+   [
+    0.0,
+    0.0,
+    0.0
+   ],
+   [
+    0.104,
+    0.171,
+    0.234
+   ],
+   [
+    "H2   /   Nail   •   live tissue"
+   ],
+   false
+  ],
+  [
+   "H  /  Nails.L",
+   "Detail • Hulk",
+   640,
+   [
+    0.0,
+    0.0,
+    0.0
+   ],
+   [
+    0.174,
+    0.303,
+    0.189
+   ],
+   [
+    "H2   /   Nail   •   live tissue"
+   ],
+   false
+  ],
+  [
+   "H  /  Eyes • sclera",
+   "Detail • Hulk",
+   2736,
+   [
+    0.0,
+    0.0,
+    0.0
+   ],
+   [
+    0.114,
+    0.16,
+    0.033
+   ],
+   [
+    "H2   /   Sclera   •   live tissue"
+   ],
+   false
+  ],
+  [
+   "H  /  Eyes • limbal rings",
+   "Detail • Hulk",
+   544,
+   [
+    0.0,
+    0.0,
+    0.0
+   ],
+   [
+    0.082,
+    0.125,
+    0.025
+   ],
+   [
+    "H2   /   Lash   •   live tissue"
+   ],
+   false
+  ],
+  [
+   "H  /  Eyes • irises",
+   "Detail • Hulk",
+   544,
+   [
+    0.0,
+    0.0,
+    0.0
+   ],
+   [
+    0.081,
+    0.122,
+    0.023
+   ],
+   [
+    "H2   /   Iris   •   live tissue"
+   ],
+   false
+  ],
+  [
+   "H  /  Eyes • pupils",
+   "Detail • Hulk",
+   544,
+   [
+    0.0,
+    0.0,
+    0.0
+   ],
+   [
+    0.078,
+    0.117,
+    0.019
+   ],
+   [
+    "H2   /   Pupil   •   live tissue"
+   ],
+   false
+  ],
+  [
+   "H  /  Eyes • lower lid",
+   "Detail • Hulk",
+   1152,
+   [
+    0.0,
+    0.0,
+    0.0
+   ],
+   [
+    0.147,
+    0.198,
+    0.044
+   ],
+   [
+    "H2   /   Face   •   live tissue"
+   ],
+   false
+  ],
+  [
+   "H  /  Eyes • lash lines",
+   "Detail • Hulk",
+   864,
+   [
+    0.0,
+    0.0,
+    0.0
+   ],
+   [
+    0.114,
+    0.16,
+    0.034
+   ],
+   [
+    "H2   /   Lash   •   live tissue"
+   ],
+   false
+  ],
+  [
+   "H  /  Brow • bristles",
+   "Detail • Hulk",
+   6510,
+   [
+    0.0,
+    0.0,
+    0.0
+   ],
+   [
+    0.155,
+    0.212,
+    0.056
+   ],
+   [
+    "H2   /   Scruff   •   live tissue"
+   ],
+   false
+  ],
+  [
+   "H  /  Face • recess detail",
+   "Detail • Hulk",
+   736,
+   [
+    0.0,
+    0.0,
+    0.0
+   ],
+   [
+    0.124,
+    0.152,
+    0.229
+   ],
+   [
+    "H2   /   Fold   •   live tissue"
+   ],
+   false
+  ],
+  [
+   "H  /  Mouth • recessed grimace",
+   "Detail • Hulk",
+   1770,
+   [
+    0.0,
+    0.0,
+    0.0
+   ],
+   [
+    0.094,
+    0.129,
+    0.039
+   ],
+   [
+    "H2   /   Mouth   •   live tissue"
+   ],
+   false
+  ],
+  [
+   "H  /  Mouth • sculpted lips",
+   "Detail • Hulk",
+   2020,
+   [
+    0.0,
+    0.0,
+    0.0
+   ],
+   [
+    0.103,
+    0.142,
+    0.052
+   ],
+   [
+    "H2   /   Lip   •   live tissue"
+   ],
+   false
+  ],
+  [
+   "H  /  Mouth • individual teeth",
+   "Detail • Hulk",
+   3200,
+   [
+    0.0,
+    0.0,
+    0.0
+   ],
+   [
+    0.083,
+    0.104,
+    0.038
+   ],
+   [
+    "H2   /   Enamel   •   live tissue"
+   ],
+   false
+  ],
+  [
+   "H  /  Hair • sculpted bed",
+   "Detail • Hulk",
+   5040,
+   [
+    0.0,
+    0.0,
+    0.0
+   ],
+   [
+    0.364,
+    0.351,
+    0.298
+   ],
+   [
+    "H2   /   Root   •   live tissue"
+   ],
+   false
+  ],
+  [
+   "H  /  Hair • temple ash",
+   "Detail • Hulk",
+   4482,
+   [
+    0.0,
+    0.0,
+    0.0
+   ],
+   [
+    0.396,
+    0.375,
+    0.334
+   ],
+   [
+    "H2   /   Ash   •   live tissue"
+   ],
+   false
+  ],
+  [
+   "A01   /   Smoked oak • grazing reflections",
+   "31   /   Structure and finishes",
+   3144,
+   [
+    -1.764,
+    -0.15,
+    -0.031
+   ],
+   [
+    9.07,
+    15.452,
+    0.062
+   ],
+   [
+    "P03   •   Oak dark",
+    "P03   •   Oak floor",
+    "P03   •   Oak pale"
+   ],
+   false
+  ],
+  [
+   "A02   /   West plaster • torn reveal",
+   "31   /   Structure and finishes",
+   100,
+   [
+    -4.097,
+    5.335,
+    1.699
+   ],
+   [
+    4.59,
+    0.31,
+    3.434
+   ],
+   [
+    "P03   •   Weathered plaster",
+    "P03   •   Rubble",
+    "P03   •   Shadow"
+   ],
+   false
+  ],
+  [
+   "A03   /   Exposed masonry and fragments",
+   "31   /   Structure and finishes",
+   504,
+   [
+    -4.016,
+    5.28,
+    1.791
+   ],
+   [
+    1.536,
+    0.265,
+    1.834
+   ],
+   [
+    "P03   •   Brick",
+    "P03   •   Grout"
+   ],
+   false
+  ],
+  [
+   "A04   /   Spalled plaster and buckling",
+   "31   /   Structure and finishes",
+   2055,
+   [
+    -4.46,
+    5.084,
+    1.886
+   ],
+   [
+    2.912,
+    0.192,
+    2.572
+   ],
+   [
+    "P03   •   Wenge",
+    "P03   •   Rubble",
+    "P03   •   Grout"
+   ],
+   false
+  ],
+  [
+   "A05   /   World-time pair • hand-set dials",
+   "31   /   Structure and finishes",
+   2776,
+   [
+    -5.256,
+    5.121,
+    2.253
+   ],
+   [
+    0.644,
+    0.066,
+    0.29
+   ],
+   [
+    "P03   •   Frame",
+    "P03   •   Paper",
+    "P03   •   Old brass",
+    "P03   •   Graphite",
+    "P03   •   Lamp gold"
+   ],
+   false
+  ],
+  [
+   "A06   /   East recess • shadowed substrate",
+   "31   /   Structure and finishes",
+   32,
+   [
+    -0.1,
+    -0.576,
+    2.335
+   ],
+   [
+    13.2,
+    11.838,
+    4.73
+   ],
+   [
+    "P03   •   Shadow",
+    "P03   •   Weathered plaster"
+   ],
+   false
+  ],
+  [
+   "A07   /   Vertical walnut fins • 59 battens",
+   "31   /   Structure and finishes",
+   472,
+   [
+    0.183,
+    5.163,
+    1.7
+   ],
+   [
+    4.086,
+    0.05,
+    3.4
+   ],
+   [
+    "P03   •   Walnut ribs"
+   ],
+   false
+  ],
+  [
+   "A08   /   Wainscot & crown • chamfered",
+   "31   /   Structure and finishes",
+   192,
+   [
+    -1.813,
+    5.058,
+    1.679
+   ],
+   [
+    9.046,
+    0.253,
+    3.359
+   ],
+   [
+    "P03   •   Wenge",
+    "P03   •   Marble",
+    "P03   •   Ceiling"
+   ],
+   false
+  ],
+  [
+   "A09   /   Sloped coffers • plaster ceiling",
+   "31   /   Structure and finishes",
+   4,
+   [
+    -1.78,
+    -0.505,
+    4.034
+   ],
+   [
+    9.06,
+    11.71,
+    1.429
+   ],
+   [
+    "P03   •   Ceiling"
+   ],
+   false
+  ],
+  [
+   "A10   /   Recessed ceiling trim",
+   "31   /   Structure and finishes",
+   792,
+   [
+    -1.828,
+    -0.294,
+    3.958
+   ],
+   [
+    8.67,
+    10.838,
+    1.412
+   ],
+   [
+    "P03   •   Ceiling",
+    "P03   •   Marble",
+    "P03   •   Wenge"
+   ],
+   false
+  ],
+  [
+   "A11   /   Recessed ceiling pucks",
+   "31   /   Structure and finishes",
+   1296,
+   [
+    -1.525,
+    0.699,
+    3.879
+   ],
+   [
+    6.454,
+    6.503,
+    0.807
+   ],
+   [
+    "P03   •   Anodized",
+    "P03   •   Ceiling",
+    "P03   •   Gas discharge"
+   ],
+   false
+  ],
+  [
+   "B01   /   Limestone piers & reveals",
+   "32   /   Divided windows • east exposure",
+   144,
+   [
+    2.714,
+    -0.505,
+    2.05
+   ],
+   [
+    0.341,
+    11.97,
+    5.968
+   ],
+   [
+    "P03   •   Weathered plaster",
+    "P03   •   Wenge"
+   ],
+   false
+  ],
+  [
+   "B02   /   Blackened steel mullions",
+   "32   /   Divided windows • east exposure",
+   576,
+   [
+    2.649,
+    0.466,
+    1.901
+   ],
+   [
+    0.336,
+    9.146,
+    3.799
+   ],
+   [
+    "P03   •   Wenge",
+    "P03   •   Frame",
+    "P03   •   Anodized",
+    "P03   •   Old brass",
+    "P03   •   Alloy",
+    "P03   •   Nickel",
+    "P03   •   Window bars"
+   ],
+   false
+  ],
+  [
+   "B10   /   Linen strips • bay 1",
+   "32   /   Divided windows • east exposure",
+   3885,
+   [
+    2.533,
+    3.79,
+    1.79
+   ],
+   [
+    0.074,
+    2.236,
+    3.133
+   ],
+   [
+    "P03   •   Linen 0",
+    "P03   •   Dust linen",
+    "P03   •   Linen 1",
+    "P03   •   Linen 2"
+   ],
+   false
+  ],
+  [
+   "B20   /   Ceiling runner & carriers • bay 1",
+   "32   /   Divided windows • east exposure",
+   420,
+   [
+    2.551,
+    3.81,
+    3.251
+   ],
+   [
+    0.025,
+    2.146,
+    0.324
+   ],
+   [
+    "P03   •   Window bars",
+    "P03   •   Ivory polymer"
+   ],
+   false
+  ],
+  [
+   "B11   /   Linen strips • bay 2",
+   "32   /   Divided windows • east exposure",
+   4255,
+   [
+    2.524,
+    0.341,
+    2.033
+   ],
+   [
+    0.107,
+    2.372,
+    3.019
+   ],
+   [
+    "P03   •   Linen 1",
+    "P03   •   Dust linen",
+    "P03   •   Linen 0",
+    "P03   •   Linen 2",
+    "P03   •   Linen 3"
+   ],
+   false
+  ],
+  [
+   "B21   /   Ceiling runner & carriers • bay 2",
+   "32   /   Divided windows • east exposure",
+   460,
+   [
+    2.551,
+    0.431,
+    3.544
+   ],
+   [
+    0.025,
+    2.151,
+    0.109
+   ],
+   [
+    "P03   •   Window bars",
+    "P03   •   Ivory polymer"
+   ],
+   false
+  ],
+  [
+   "B12   /   Linen strips • bay 3",
+   "32   /   Divided windows • east exposure",
+   4255,
+   [
+    2.539,
+    -2.743,
+    2.1
+   ],
+   [
+    0.064,
+    2.557,
+    3.007
+   ],
+   [
+    "P03   •   Linen 0",
+    "P03   •   Dust linen",
+    "P03   •   Linen 1",
+    "P03   •   Linen 2"
+   ],
+   false
+  ],
+  [
+   "B22   /   Ceiling runner & carriers • bay 3",
+   "32   /   Divided windows • east exposure",
+   460,
+   [
+    2.551,
+    -2.72,
+    3.603
+   ],
+   [
+    0.025,
+    2.464,
+    0.114
+   ],
+   [
+    "P03   •   Window bars",
+    "P03   •   Ivory polymer"
+   ],
+   false
+  ],
+  [
+   "B03   /   Star fracture • perimeter glass",
+   "32   /   Divided windows • east exposure",
+   224,
+   [
+    2.638,
+    0.465,
+    1.91
+   ],
+   [
+    0.062,
+    9.0,
+    3.508
+   ],
+   [
+    "P03   •   Clear glass"
+   ],
+   false
+  ],
+  [
+   "B04   /   Hairline fissures",
+   "32   /   Divided windows • east exposure",
+   1872,
+   [
+    2.639,
+    0.43,
+    2.035
+   ],
+   [
+    0.066,
+    2.314,
+    3.129
+   ],
+   [
+    "P03   •   Crystal fracture"
+   ],
+   false
+  ],
+  [
+   "B30   /   Daylight vault",
+   "32   /   Divided windows • east exposure",
+   8,
+   [
+    16.7,
+    16.0,
+    3.8
+   ],
+   [
+    0.031,
+    94.0,
+    46.0
+   ],
+   [
+    "P03   •   Cold horizon"
+   ],
+   false
+  ],
+  [
+   "B31   /   Haze-softened neighboring rooftops",
+   "32   /   Divided windows • east exposure",
+   2000,
+   [
+    11.366,
+    18.69,
+    -2.277
+   ],
+   [
+    7.53,
+    60.252,
+    11.425
+   ],
+   [
+    "P03   •   Cloud facade",
+    "P03   •   Pearl facade"
+   ],
+   false
+  ],
+  [
+   "F01   /   Brushed frame",
+   "36   /   Practicals and atmospheric light",
+   392,
+   [
+    -1.337,
+    4.991,
+    1.629
+   ],
+   [
+    0.242,
+    0.182,
+    0.315
+   ],
+   [
+    "P03   •   Frame",
+    "P03   •   Old brass",
+    "P03   •   Lamp gold"
+   ],
+   false
+  ],
+  [
+   "F01   /   Amber cast glass",
+   "36   /   Practicals and atmospheric light",
+   396,
+   [
+    -1.337,
+    4.971,
+    1.629
+   ],
+   [
+    0.18,
+    0.048,
+    0.236
+   ],
+   [
+    "P03   •   Warm glass",
+    "P03   •   Lamp gold",
+    "P03   •   Shade seam"
+   ],
+   false
+  ],
+  [
+   "F01 • warmth",
+   "36   /   Practicals and atmospheric light",
+   362,
+   [
+    -1.337,
+    4.858,
+    1.629
+   ],
+   [
+    0.88,
+    0.48,
+    0.788
+   ],
+   [
+    "P03   •   Warm halo"
+   ],
+   false
+  ],
+  [
+   "F02   /   Brushed frame",
+   "36   /   Practicals and atmospheric light",
+   392,
+   [
+    1.612,
+    4.991,
+    1.629
+   ],
+   [
+    0.242,
+    0.182,
+    0.315
+   ],
+   [
+    "P03   •   Frame",
+    "P03   •   Old brass",
+    "P03   •   Lamp gold"
+   ],
+   false
+  ],
+  [
+   "F02   /   Amber cast glass",
+   "36   /   Practicals and atmospheric light",
+   396,
+   [
+    1.612,
+    4.971,
+    1.629
+   ],
+   [
+    0.18,
+    0.048,
+    0.236
+   ],
+   [
+    "P03   •   Warm glass",
+    "P03   •   Lamp gold",
+    "P03   •   Shade seam"
+   ],
+   false
+  ],
+  [
+   "F02 • warmth",
+   "36   /   Practicals and atmospheric light",
+   362,
+   [
+    1.612,
+    4.858,
+    1.629
+   ],
+   [
+    0.88,
+    0.48,
+    0.788
+   ],
+   [
+    "P03   •   Warm halo"
+   ],
+   false
+  ],
+  [
+   "F03   /   Ceiling projector • barrel and gimbal",
+   "36   /   Practicals and atmospheric light",
+   104,
+   [
+    0.089,
+    4.286,
+    3.247
+   ],
+   [
+    0.258,
+    0.299,
+    0.406
+   ],
+   [
+    "P03   •   Anodized",
+    "P03   •   Alloy",
+    "P03   •   Signal",
+    "P03   •   Filament"
+   ],
+   false
+  ],
+  [
+   "F04   /   Cyan air • large lobe",
+   "36   /   Practicals and atmospheric light",
+   362,
+   [
+    0.089,
+    3.47,
+    2.948
+   ],
+   [
+    5.02,
+    4.24,
+    3.54
+   ],
+   [
+    "P03   •   Light field"
+   ],
+   false
+  ],
+  [
+   "F05   /   Cyan air • lamp halo",
+   "36   /   Practicals and atmospheric light",
+   362,
+   [
+    0.089,
+    3.82,
+    3.113
+   ],
+   [
+    2.35,
+    1.34,
+    1.368
+   ],
+   [
+    "P03   •   Lens aureole"
+   ],
+   false
+  ],
+  [
+   "F06   /   Lens beam through dust",
+   "36   /   Practicals and atmospheric light",
+   64,
+   [
+    0.089,
+    4.144,
+    3.088
+   ],
+   [
+    0.494,
+    0.494,
+    4.888
+   ],
+   [
+    "P03   •   Shaft"
+   ],
+   false
+  ],
+  [
+   "F10   /   Rear air • desaturated teal",
+   "36   /   Practicals and atmospheric light",
+   362,
+   [
+    -1.33,
+    2.615,
+    2.12
+   ],
+   [
+    12.3,
+    5.27,
+    6.86
+   ],
+   [
+    "P03   •   Cool haze"
+   ],
+   false
+  ],
+  [
+   "F11   /   Lens air • very light scattering",
+   "36   /   Practicals and atmospheric light",
+   362,
+   [
+    -0.94,
+    -1.63,
+    1.79
+   ],
+   [
+    10.48,
+    2.98,
+    6.48
+   ],
+   [
+    "P03   •   Trace fog"
+   ],
+   false
+  ],
+  [
+   "F12   /   Spill into the aisle",
+   "36   /   Practicals and atmospheric light",
+   362,
+   [
+    0.327,
+    -0.721,
+    2.371
+   ],
+   [
+    3.024,
+    1.128,
+    1.982
+   ],
+   [
+    "P03   •   Frost"
+   ],
+   false
+  ],
+  [
+   "F13   /   Halo across cornice",
+   "36   /   Practicals and atmospheric light",
+   362,
+   [
+    -0.271,
+    1.885,
+    3.081
+   ],
+   [
+    4.926,
+    2.134,
+    2.426
+   ],
+   [
+    "P03   •   Corona"
+   ],
+   false
+  ],
+  [
+   "F07   /   Tipped silk shade",
+   "36   /   Practicals and atmospheric light",
+   1524,
+   [
+    2.28,
+    1.577,
+    0.711
+   ],
+   [
+    0.426,
+    0.42,
+    0.393
+   ],
+   [
+    "P03   •   Tipped lamp fabric",
+    "P03   •   Shade seam",
+    "P03   •   Tipped lamp liner",
+    "P03   •   Old brass"
+   ],
+   false
+  ],
+  [
+   "F08   /   Gilded table lamp • porcelain and flex",
+   "36   /   Practicals and atmospheric light",
+   3480,
+   [
+    2.462,
+    1.724,
+    0.395
+   ],
+   [
+    0.414,
+    1.12,
+    0.769
+   ],
+   [
+    "P03   •   Old brass",
+    "P03   •   Lamp gold",
+    "P03   •   Ivory polymer",
+    "P03   •   Alloy",
+    "P03   •   Rubber",
+    "P03   •   Nickel",
+    "P03   •   Cable"
+   ],
+   false
+  ],
+  [
+   "F09   /   Tipped lamp • warm air",
+   "36   /   Practicals and atmospheric light",
+   362,
+   [
+    2.184,
+    1.513,
+    0.716
+   ],
+   [
+    0.66,
+    0.73,
+    0.64
+   ],
+   [
+    "P03   •   Warm halo"
+   ],
+   false
+  ],
+  [
+   "P03   /   Porcelain lamp",
+   "36   /   Practicals and atmospheric light",
+   -1,
+   [
+    2.279,
+    1.578,
+    0.716
+   ],
+   [
+    0.0,
+    0.0,
+    0.0
+   ],
+   [],
+   false
+  ],
+  [
+   "P03   /   Projector and beam",
+   "36   /   Practicals and atmospheric light",
+   -1,
+   [
+    0.089,
+    4.28,
+    3.088
+   ],
+   [
+    0.0,
+    0.0,
+    0.0
+   ],
+   [],
+   false
+  ],
+  [
+   "P03   /   Sconce 01",
+   "36   /   Practicals and atmospheric light",
+   -1,
+   [
+    -1.337,
+    5.048,
+    1.629
+   ],
+   [
+    0.0,
+    0.0,
+    0.0
+   ],
+   [],
+   false
+  ],
+  [
+   "P03   /   Sconce 02",
+   "36   /   Practicals and atmospheric light",
+   -1,
+   [
+    1.612,
+    5.048,
+    1.629
+   ],
+   [
+    0.0,
+    0.0,
+    0.0
+   ],
+   [],
+   false
+  ],
+  [
+   "C01   /   Black sill console and polished apron",
+   "33   /   Furniture and apparatus",
+   120,
+   [
+    2.268,
+    0.497,
+    0.45
+   ],
+   [
+    0.785,
+    4.034,
+    0.9
+   ],
+   [
+    "P03   •   Black glass",
+    "P03   •   Wenge",
+    "P03   •   Frame",
+    "P03   •   Old brass",
+    "P03   •   Anodized"
+   ],
+   false
+  ],
+  [
+   "C02   /   Walnut writing desk • two deep pedestals",
+   "33   /   Furniture and apparatus",
+   136,
+   [
+    -2.787,
+    1.917,
+    0.359
+   ],
+   [
+    1.671,
+    0.902,
+    0.696
+   ],
+   [
+    "P03   •   Wenge",
+    "P03   •   Black glass",
+    "P03   •   Frame",
+    "P03   •   Old brass",
+    "P03   •   Walnut ribs"
+   ],
+   false
+  ],
+  [
+   "C03   /   Hinge arms, peripherals, desk light",
+   "33   /   Furniture and apparatus",
+   1300,
+   [
+    -2.849,
+    1.741,
+    0.805
+   ],
+   [
+    1.357,
+    0.417,
+    0.2
+   ],
+   [
+    "P03   •   Graphite",
+    "P03   •   Rubber",
+    "P03   •   Anodized",
+    "P03   •   Manila",
+    "P03   •   Wenge",
+    "P03   •   Grey polymer",
+    "P03   •   Dark leather",
+    "P03   •   Old brass"
+   ],
+   false
+  ],
+  [
+   "C04   /   Workstation display • live relief",
+   "33   /   Furniture and apparatus",
+   1704,
+   [
+    -2.661,
+    2.052,
+    1.015
+   ],
+   [
+    0.881,
+    0.224,
+    0.637
+   ],
+   [
+    "P03   •   Anodized",
+    "P03   •   Black glass",
+    "P03   •   Alloy",
+    "P03   •   Graphite",
+    "P03   •   Green LED",
+    "P03   •   LCD blue",
+    "P03   •   Strip blue",
+    "P03   •   Panel blue"
+   ],
+   false
+  ],
+  [
+   "C05   /   Workstation display • live relief",
+   "33   /   Furniture and apparatus",
+   88,
+   [
+    -3.23,
+    1.875,
+    0.975
+   ],
+   [
+    0.541,
+    0.313,
+    0.612
+   ],
+   [
+    "P03   •   Anodized",
+    "P03   •   Black glass",
+    "P03   •   Alloy",
+    "P03   •   Graphite",
+    "P03   •   Green LED",
+    "P03   •   LCD dark"
+   ],
+   false
+  ],
+  [
+   "C06   /   Twisted vitrines • ribbed cabinet",
+   "33   /   Furniture and apparatus",
+   96,
+   [
+    -4.289,
+    3.329,
+    0.962
+   ],
+   [
+    1.089,
+    0.652,
+    1.933
+   ],
+   [
+    "P03   •   Wenge",
+    "P03   •   Anodized",
+    "P03   •   Black glass"
+   ],
+   false
+  ],
+  [
+   "C07   /   Steel archive • bent doors",
+   "33   /   Furniture and apparatus",
+   256,
+   [
+    -3.887,
+    4.216,
+    1.032
+   ],
+   [
+    1.739,
+    1.031,
+    2.065
+   ],
+   [
+    "P03   •   Deep steel",
+    "P03   •   Shadow",
+    "P03   •   Grey polymer",
+    "P03   •   Alloy",
+    "P03   •   Anodized"
+   ],
+   false
+  ],
+  [
+   "C08   /   Files & equipment cases",
+   "33   /   Furniture and apparatus",
+   384,
+   [
+    -4.338,
+    3.386,
+    0.855
+   ],
+   [
+    0.679,
+    0.33,
+    1.489
+   ],
+   [
+    "P03   •   Wenge",
+    "P03   •   Paper",
+    "P03   •   Graphite",
+    "P03   •   Old brass",
+    "P03   •   Frame",
+    "P03   •   Grey polymer"
+   ],
+   false
+  ],
+  [
+   "C09   /   Survey tripod • telescopic legs",
+   "33   /   Furniture and apparatus",
+   516,
+   [
+    -1.377,
+    2.739,
+    0.49
+   ],
+   [
+    0.554,
+    0.595,
+    0.979
+   ],
+   [
+    "P03   •   Nickel",
+    "P03   •   Alloy",
+    "P03   •   Graphite",
+    "P03   •   Rubber",
+    "P03   •   Anodized",
+    "P03   •   Deep steel"
+   ],
+   false
+  ],
+  [
+   "C10   /   Cinema body • matte box and rails",
+   "33   /   Furniture and apparatus",
+   432,
+   [
+    -1.44,
+    2.7,
+    1.065
+   ],
+   [
+    0.155,
+    0.179,
+    0.167
+   ],
+   [
+    "P03   •   Deep steel",
+    "P03   •   Anodized",
+    "P03   •   Graphite",
+    "P03   •   Frame",
+    "P03   •   Black glass",
+    "P03   •   Alloy",
+    "P03   •   Warm LED"
+   ],
+   false
+  ],
+  [
+   "P03   /   Cinema tripod",
+   "33   /   Furniture and apparatus",
+   -1,
+   [
+    -1.377,
+    2.739,
+    0.0
+   ],
+   [
+    0.0,
+    0.0,
+    0.0
+   ],
+   [],
+   false
+  ],
+  [
+   "P03   /   Desk suite",
+   "33   /   Furniture and apparatus",
+   -1,
+   [
+    -2.787,
+    1.917,
+    0.0
+   ],
+   [
+    0.0,
+    0.0,
+    0.0
+   ],
+   [],
+   false
+  ],
+  [
+   "P03   /   Vitrine and glass",
+   "33   /   Furniture and apparatus",
+   -1,
+   [
+    -4.289,
+    3.329,
+    0.0
+   ],
+   [
+    0.0,
+    0.0,
+    0.0
+   ],
+   [],
+   false
+  ],
+  [
+   "P03   /   Sill console",
+   "33   /   Furniture and apparatus",
+   -1,
+   [
+    2.268,
+    0.497,
+    0.0
+   ],
+   [
+    0.0,
+    0.0,
+    0.0
+   ],
+   [],
+   false
+  ],
+  [
+   "C200   /   Bent shell",
+   "34   /   Upended seating",
+   238,
+   [
+    -1.336,
+    4.04,
+    0.611
+   ],
+   [
+    0.547,
+    0.559,
+    0.425
+   ],
+   [
+    "P03   •   Burnished chair"
+   ],
+   false
+  ],
+  [
+   "C300   /   Tubular legs",
+   "34   /   Upended seating",
+   716,
+   [
+    -1.33,
+    4.036,
+    0.413
+   ],
+   [
+    0.542,
+    0.549,
+    0.826
+   ],
+   [
+    "P03   •   Nickel",
+    "P03   •   Rubber",
+    "P03   •   Deep steel",
+    "P03   •   Alloy",
+    "P03   •   Old brass"
+   ],
+   false
+  ],
+  [
+   "C201   /   Bent shell",
+   "34   /   Upended seating",
+   238,
+   [
+    -0.026,
+    4.097,
+    0.611
+   ],
+   [
+    0.504,
+    0.533,
+    0.425
+   ],
+   [
+    "P03   •   Burnished chair"
+   ],
+   false
+  ],
+  [
+   "C301   /   Tubular legs",
+   "34   /   Upended seating",
+   716,
+   [
+    -0.032,
+    4.094,
+    0.413
+   ],
+   [
+    0.499,
+    0.522,
+    0.826
+   ],
+   [
+    "P03   •   Nickel",
+    "P03   •   Rubber",
+    "P03   •   Deep steel",
+    "P03   •   Alloy",
+    "P03   •   Old brass"
+   ],
+   false
+  ],
+  [
+   "C202   /   Bent shell",
+   "34   /   Upended seating",
+   238,
+   [
+    0.099,
+    1.92,
+    0.408
+   ],
+   [
+    0.586,
+    0.582,
+    0.428
+   ],
+   [
+    "P03   •   Ivory polymer"
+   ],
+   false
+  ],
+  [
+   "C302   /   Tubular legs",
+   "34   /   Upended seating",
+   716,
+   [
+    0.099,
+    1.924,
+    0.312
+   ],
+   [
+    0.583,
+    0.579,
+    0.624
+   ],
+   [
+    "P03   •   Nickel",
+    "P03   •   Rubber",
+    "P03   •   Deep steel",
+    "P03   •   Alloy",
+    "P03   •   Old brass",
+    "P03   •   Anodized"
+   ],
+   false
+  ],
+  [
+   "C203   /   Bent shell",
+   "34   /   Upended seating",
+   238,
+   [
+    -0.284,
+    2.077,
+    0.254
+   ],
+   [
+    0.449,
+    0.51,
+    0.501
+   ],
+   [
+    "P03   •   Burnished chair"
+   ],
+   false
+  ],
+  [
+   "C303   /   Tubular legs",
+   "34   /   Upended seating",
+   716,
+   [
+    -0.485,
+    2.084,
+    0.255
+   ],
+   [
+    0.856,
+    0.481,
+    0.508
+   ],
+   [
+    "P03   •   Nickel",
+    "P03   •   Rubber",
+    "P03   •   Deep steel",
+    "P03   •   Alloy",
+    "P03   •   Old brass"
+   ],
+   false
+  ],
+  [
+   "C204   /   Bent shell",
+   "34   /   Upended seating",
+   238,
+   [
+    1.622,
+    3.222,
+    0.611
+   ],
+   [
+    0.67,
+    0.671,
+    0.425
+   ],
+   [
+    "P03   •   Grey polymer"
+   ],
+   false
+  ],
+  [
+   "C304   /   Tubular legs",
+   "34   /   Upended seating",
+   716,
+   [
+    1.621,
+    3.221,
+    0.413
+   ],
+   [
+    0.673,
+    0.674,
+    0.826
+   ],
+   [
+    "P03   •   Nickel",
+    "P03   •   Rubber",
+    "P03   •   Deep steel",
+    "P03   •   Alloy",
+    "P03   •   Old brass",
+    "P03   •   Anodized"
+   ],
+   false
+  ],
+  [
+   "C205   /   Bent shell",
+   "34   /   Upended seating",
+   238,
+   [
+    2.1,
+    2.872,
+    0.611
+   ],
+   [
+    0.596,
+    0.601,
+    0.425
+   ],
+   [
+    "P03   •   Grey polymer"
+   ],
+   false
+  ],
+  [
+   "C305   /   Tubular legs",
+   "34   /   Upended seating",
+   716,
+   [
+    2.097,
+    2.871,
+    0.413
+   ],
+   [
+    0.594,
+    0.6,
+    0.826
+   ],
+   [
+    "P03   •   Nickel",
+    "P03   •   Rubber",
+    "P03   •   Deep steel",
+    "P03   •   Alloy",
+    "P03   •   Old brass",
+    "P03   •   Anodized"
+   ],
+   false
+  ],
+  [
+   "C206   /   Bent shell",
+   "34   /   Upended seating",
+   238,
+   [
+    -1.046,
+    1.56,
+    0.287
+   ],
+   [
+    0.649,
+    0.371,
+    0.519
+   ],
+   [
+    "P03   •   Grey polymer"
+   ],
+   false
+  ],
+  [
+   "C306   /   Tubular legs",
+   "34   /   Upended seating",
+   716,
+   [
+    -1.217,
+    1.748,
+    0.277
+   ],
+   [
+    0.987,
+    0.571,
+    0.553
+   ],
+   [
+    "P03   •   Nickel",
+    "P03   •   Rubber",
+    "P03   •   Deep steel",
+    "P03   •   Alloy",
+    "P03   •   Old brass",
+    "P03   •   Anodized"
+   ],
+   false
+  ],
+  [
+   "C207   /   Bent shell",
+   "34   /   Upended seating",
+   238,
+   [
+    1.365,
+    1.805,
+    0.259
+   ],
+   [
+    0.599,
+    0.397,
+    0.508
+   ],
+   [
+    "P03   •   Grey polymer"
+   ],
+   false
+  ],
+  [
+   "C307   /   Tubular legs",
+   "34   /   Upended seating",
+   716,
+   [
+    1.177,
+    1.962,
+    0.261
+   ],
+   [
+    0.973,
+    0.528,
+    0.521
+   ],
+   [
+    "P03   •   Nickel",
+    "P03   •   Rubber",
+    "P03   •   Deep steel",
+    "P03   •   Alloy",
+    "P03   •   Old brass",
+    "P03   •   Anodized"
+   ],
+   false
+  ],
+  [
+   "C208   /   Bent shell",
+   "34   /   Upended seating",
+   238,
+   [
+    1.432,
+    2.37,
+    0.611
+   ],
+   [
+    0.672,
+    0.673,
+    0.425
+   ],
+   [
+    "P03   •   Ivory polymer"
+   ],
+   false
+  ],
+  [
+   "C308   /   Tubular legs",
+   "34   /   Upended seating",
+   716,
+   [
+    1.431,
+    2.369,
+    0.413
+   ],
+   [
+    0.675,
+    0.676,
+    0.826
+   ],
+   [
+    "P03   •   Nickel",
+    "P03   •   Rubber",
+    "P03   •   Deep steel",
+    "P03   •   Alloy",
+    "P03   •   Old brass",
+    "P03   •   Anodized"
+   ],
+   false
+  ],
+  [
+   "C209   /   Bent shell",
+   "34   /   Upended seating",
+   238,
+   [
+    1.976,
+    -1.996,
+    0.611
+   ],
+   [
+    0.572,
+    0.564,
+    0.425
+   ],
+   [
+    "P03   •   Grey polymer"
+   ],
+   false
+  ],
+  [
+   "C309   /   Tubular legs",
+   "34   /   Upended seating",
+   716,
+   [
+    1.978,
+    -2.001,
+    0.413
+   ],
+   [
+    0.567,
+    0.561,
+    0.826
+   ],
+   [
+    "P03   •   Nickel",
+    "P03   •   Rubber",
+    "P03   •   Deep steel",
+    "P03   •   Alloy",
+    "P03   •   Old brass",
+    "P03   •   Anodized"
+   ],
+   false
+  ],
+  [
+   "C210   /   Bent shell",
+   "34   /   Upended seating",
+   238,
+   [
+    1.401,
+    -2.004,
+    0.611
+   ],
+   [
+    0.561,
+    0.57,
+    0.425
+   ],
+   [
+    "P03   •   Grey polymer"
+   ],
+   false
+  ],
+  [
+   "C310   /   Tubular legs",
+   "34   /   Upended seating",
+   716,
+   [
+    1.406,
+    -2.006,
+    0.413
+   ],
+   [
+    0.558,
+    0.564,
+    0.826
+   ],
+   [
+    "P03   •   Nickel",
+    "P03   •   Rubber",
+    "P03   •   Deep steel",
+    "P03   •   Alloy",
+    "P03   •   Old brass",
+    "P03   •   Anodized"
+   ],
+   false
+  ],
+  [
+   "P03   /   Chair 01",
+   "34   /   Upended seating",
+   -1,
+   [
+    -1.334,
+    4.04,
+    0.0
+   ],
+   [
+    0.0,
+    0.0,
+    0.0
+   ],
+   [],
+   false
+  ],
+  [
+   "P03   /   Chair 02",
+   "34   /   Upended seating",
+   -1,
+   [
+    -0.028,
+    4.097,
+    0.0
+   ],
+   [
+    0.0,
+    0.0,
+    0.0
+   ],
+   [],
+   false
+  ],
+  [
+   "P03   /   Chair 03",
+   "34   /   Upended seating",
+   -1,
+   [
+    0.099,
+    1.921,
+    0.0
+   ],
+   [
+    0.0,
+    0.0,
+    0.0
+   ],
+   [],
+   false
+  ],
+  [
+   "P03   /   Chair 04",
+   "34   /   Upended seating",
+   -1,
+   [
+    -0.485,
+    2.077,
+    0.0
+   ],
+   [
+    0.0,
+    0.0,
+    0.0
+   ],
+   [],
+   false
+  ],
+  [
+   "P03   /   Chair 05",
+   "34   /   Upended seating",
+   -1,
+   [
+    1.621,
+    3.221,
+    0.0
+   ],
+   [
+    0.0,
+    0.0,
+    0.0
+   ],
+   [],
+   false
+  ],
+  [
+   "P03   /   Chair 06",
+   "34   /   Upended seating",
+   -1,
+   [
+    2.098,
+    2.872,
+    0.0
+   ],
+   [
+    0.0,
+    0.0,
+    0.0
+   ],
+   [],
+   false
+  ],
+  [
+   "P03   /   Chair 07",
+   "34   /   Upended seating",
+   -1,
+   [
+    -1.216,
+    1.704,
+    0.0
+   ],
+   [
+    0.0,
+    0.0,
+    0.0
+   ],
+   [],
+   false
+  ],
+  [
+   "P03   /   Chair 08",
+   "34   /   Upended seating",
+   -1,
+   [
+    1.178,
+    1.916,
+    0.0
+   ],
+   [
+    0.0,
+    0.0,
+    0.0
+   ],
+   [],
+   false
+  ],
+  [
+   "P03   /   Chair 09",
+   "34   /   Upended seating",
+   -1,
+   [
+    1.431,
+    2.369,
+    0.0
+   ],
+   [
+    0.0,
+    0.0,
+    0.0
+   ],
+   [],
+   false
+  ],
+  [
+   "P03   /   Chair 10",
+   "34   /   Upended seating",
+   -1,
+   [
+    1.976,
+    -1.998,
+    0.0
+   ],
+   [
+    0.0,
+    0.0,
+    0.0
+   ],
+   [],
+   false
+  ],
+  [
+   "P03   /   Chair 11",
+   "34   /   Upended seating",
+   -1,
+   [
+    1.403,
+    -2.004,
+    0.0
+   ],
+   [
+    0.0,
+    0.0,
+    0.0
+   ],
+   [],
+   false
+  ],
+  [
+   "D01   /   Partition • extruded bronze posts",
+   "35   /   Failure and debris field",
+   128,
+   [
+    -2.258,
+    3.284,
+    1.901
+   ],
+   [
+    0.677,
+    3.405,
+    3.805
+   ],
+   [
+    "P03   •   Frame",
+    "P03   •   Deep steel",
+    "P03   •   Anodized",
+    "P03   •   Wenge"
+   ],
+   false
+  ],
+  [
+   "D02   /   Stainless inlays, rails & bent stiles",
+   "35   /   Failure and debris field",
+   72,
+   [
+    -2.09,
+    3.267,
+    1.899
+   ],
+   [
+    0.34,
+    3.355,
+    3.774
+   ],
+   [
+    "P03   •   Old brass",
+    "P03   •   Anodized",
+    "P03   •   Alloy"
+   ],
+   false
+  ],
+  [
+   "D03   /   Fractured smoke-glass partition • upper lites",
+   "35   /   Failure and debris field",
+   124,
+   [
+    -2.102,
+    3.291,
+    1.922
+   ],
+   [
+    0.269,
+    3.306,
+    3.7
+   ],
+   [
+    "P03   •   Partition glass"
+   ],
+   false
+  ],
+  [
+   "D04   /   Crack branches and chipped edges",
+   "35   /   Failure and debris field",
+   1112,
+   [
+    -2.139,
+    2.458,
+    1.371
+   ],
+   [
+    0.198,
+    1.723,
+    2.658
+   ],
+   [
+    "P03   •   Crystal fracture"
+   ],
+   false
+  ],
+  [
+   "D05   /   126 displaced Venetian blades",
+   "35   /   Failure and debris field",
+   12495,
+   [
+    -2.122,
+    3.288,
+    1.401
+   ],
+   [
+    0.303,
+    3.218,
+    2.543
+   ],
+   [
+    "P03   •   Frame",
+    "P03   •   Alloy",
+    "P03   •   Anodized"
+   ],
+   false
+  ],
+  [
+   "D06   /   Pull chains & ladder cords",
+   "35   /   Failure and debris field",
+   160,
+   [
+    -2.056,
+    3.265,
+    1.431
+   ],
+   [
+    0.18,
+    2.859,
+    2.503
+   ],
+   [
+    "P03   •   Cable",
+    "P03   •   Grey polymer",
+    "P03   •   Nickel"
+   ],
+   false
+  ],
+  [
+   "D07   /   Buckled mullions • collapsed glazing",
+   "35   /   Failure and debris field",
+   120,
+   [
+    0.041,
+    2.327,
+    0.44
+   ],
+   [
+    4.327,
+    1.952,
+    0.819
+   ],
+   [
+    "P03   •   Frame",
+    "P03   •   Old brass",
+    "P03   •   Nickel",
+    "P03   •   Anodized",
+    "P03   •   Alloy",
+    "P03   •   Deep steel"
+   ],
+   false
+  ],
+  [
+   "D08   /   Loose blind blades • splayed fan",
+   "35   /   Failure and debris field",
+   340,
+   [
+    1.058,
+    2.481,
+    0.485
+   ],
+   [
+    1.736,
+    1.458,
+    0.611
+   ],
+   [
+    "P03   •   Anodized",
+    "P03   •   Bent zinc",
+    "P03   •   Alloy",
+    "P03   •   Frame",
+    "P03   •   Deep steel"
+   ],
+   false
+  ],
+  [
+   "D09   /   Safety-glass splinters • console",
+   "35   /   Failure and debris field",
+   2742,
+   [
+    2.275,
+    0.737,
+    0.662
+   ],
+   [
+    0.733,
+    2.691,
+    0.286
+   ],
+   [
+    "P03   •   Smoked shard",
+    "P03   •   Crystal fracture"
+   ],
+   false
+  ],
+  [
+   "D10   /   Broken plaster, paper and safety glass",
+   "35   /   Failure and debris field",
+   3628,
+   [
+    -1.512,
+    0.882,
+    0.035
+   ],
+   [
+    7.802,
+    7.636,
+    0.068
+   ],
+   [
+    "P03   •   Smoked shard",
+    "P03   •   Crystal fracture",
+    "P03   •   Brick",
+    "P03   •   Rubble",
+    "P03   •   Weathered plaster",
+    "P03   •   Grout",
+    "P03   •   Paper",
+    "P03   •   Manila"
+   ],
+   false
+  ],
+  [
+   "D11   /   Vitrine impact • star and splinters",
+   "35   /   Failure and debris field",
+   760,
+   [
+    -4.362,
+    3.1,
+    0.963
+   ],
+   [
+    0.762,
+    0.006,
+    1.556
+   ],
+   [
+    "P03   •   Partition glass",
+    "P03   •   Crystal fracture"
+   ],
+   false
+  ],
+  [
+   "P03   /   Broken partition",
+   "35   /   Failure and debris field",
+   -1,
+   [
+    -2.258,
+    3.284,
+    0.0
+   ],
+   [
+    0.0,
+    0.0,
+    0.0
+   ],
+   [],
+   false
+  ],
+  [
+   "P03   /   Collapsed section",
+   "35   /   Failure and debris field",
+   -1,
+   [
+    0.041,
+    2.327,
+    0.0
+   ],
+   [
+    0.0,
+    0.0,
+    0.0
+   ],
+   [],
+   false
+  ],
+  [
+   "E01   /   Instrument cabinet • polished fascia",
+   "38   /   Signal suite and floor marks",
+   1120,
+   [
+    1.986,
+    -3.245,
+    0.502
+   ],
+   [
+    0.85,
+    1.361,
+    0.983
+   ],
+   [
+    "P03   •   Black glass",
+    "P03   •   Frame",
+    "P03   •   Anodized",
+    "P03   •   Deep steel",
+    "P03   •   Bent zinc",
+    "P03   •   Green LED",
+    "P03   •   Warm LED",
+    "P03   •   Rubber"
+   ],
+   false
+  ],
+  [
+   "E03   /   Scope • editable trace 1",
+   "38   /   Signal suite and floor marks",
+   2344,
+   [
+    2.011,
+    -2.838,
+    1.226
+   ],
+   [
+    0.226,
+    0.739,
+    0.505
+   ],
+   [
+    "P03   •   Anodized",
+    "P03   •   Black glass",
+    "P03   •   Scope",
+    "P03   •   Graph slate",
+    "P03   •   Phosphor",
+    "P03   •   Green LED"
+   ],
+   false
+  ],
+  [
+   "E04   /   Scope • editable trace 2",
+   "38   /   Signal suite and floor marks",
+   336,
+   [
+    1.925,
+    -3.533,
+    1.268
+   ],
+   [
+    0.268,
+    0.69,
+    0.497
+   ],
+   [
+    "P03   •   Anodized",
+    "P03   •   Black glass",
+    "P03   •   LCD dark",
+    "P03   •   Strip blue",
+    "P03   •   Phosphor",
+    "P03   •   Green LED",
+    "P03   •   LCD blue",
+    "P03   •   Panel blue"
+   ],
+   false
+  ],
+  [
+   "E05   /   Scope • editable trace 3",
+   "38   /   Signal suite and floor marks",
+   336,
+   [
+    2.212,
+    -2.96,
+    1.691
+   ],
+   [
+    0.102,
+    0.801,
+    0.45
+   ],
+   [
+    "P03   •   Anodized",
+    "P03   •   Black glass",
+    "P03   •   LCD dark",
+    "P03   •   Strip blue",
+    "P03   •   Phosphor",
+    "P03   •   Green LED",
+    "P03   •   LCD blue",
+    "P03   •   Panel blue"
+   ],
+   false
+  ],
+  [
+   "E02   /   Counterbalanced monitor arms",
+   "38   /   Signal suite and floor marks",
+   534,
+   [
+    2.071,
+    -3.41,
+    0.883
+   ],
+   [
+    0.801,
+    1.331,
+    1.756
+   ],
+   [
+    "P03   •   Anodized",
+    "P03   •   Alloy",
+    "P03   •   Rubber",
+    "P03   •   Frame",
+    "P03   •   Cable"
+   ],
+   false
+  ],
+  [
+   "E06   /   Impact score • bruised oak and bright flakes",
+   "38   /   Signal suite and floor marks",
+   1245,
+   [
+    -0.087,
+    -0.131,
+    0.001
+   ],
+   [
+    4.756,
+    2.705,
+    0.001
+   ],
+   [
+    "P03   •   Loft dust",
+    "P03   •   Crystal fracture",
+    "P03   •   Bent zinc",
+    "P03   •   Scraped oak"
+   ],
+   false
+  ],
+  [
+   "E07   /   Shale, wood, fragments of the frame",
+   "38   /   Signal suite and floor marks",
+   1204,
+   [
+    0.453,
+    -2.068,
+    0.026
+   ],
+   [
+    3.163,
+    1.009,
+    0.055
+   ],
+   [
+    "P03   •   Smoked shard",
+    "P03   •   Crystal fracture",
+    "P03   •   Rubble",
+    "P03   •   Loft dust",
+    "P03   •   Scraped oak",
+    "P03   •   Grout",
+    "P03   •   Deep steel",
+    "P03   •   Wenge"
+   ],
+   false
+  ],
+  [
+   "P03   /   Signals console",
+   "38   /   Signal suite and floor marks",
+   -1,
+   [
+    2.016,
+    -3.272,
+    0.0
+   ],
+   [
+    0.0,
+    0.0,
+    0.0
+   ],
+   [],
+   false
+  ],
+  [
+   "R3 | 01  •  Suspension 0",
+   "12  /  The practical unit • solids and light",
+   348,
+   [
+    0.0,
+    0.0,
+    0.0
+   ],
+   [
+    6.171,
+    3.428,
+    4.159
+   ],
+   [
+    "R3   /   Oyster lime",
+    "R3   /   Slate",
+    "R3   /   Refracted pin",
+    "R3   /   Silver dust"
+   ],
+   false
+  ],
+  [
+   "R3 | 01  •  Suspension 1",
+   "12  /  The practical unit • solids and light",
+   348,
+   [
+    0.0,
+    0.0,
+    0.0
+   ],
+   [
+    5.666,
+    4.457,
+    5.072
+   ],
+   [
+    "R3   /   Oyster lime",
+    "R3   /   Refracted pin",
+    "R3   /   Silver dust",
+    "R3   /   Slate"
+   ],
+   false
+  ],
+  [
+   "R3 | 01  •  Suspension 2",
+   "12  /  The practical unit • solids and light",
+   348,
+   [
+    0.0,
+    0.0,
+    0.0
+   ],
+   [
+    5.925,
+    3.823,
+    3.807
+   ],
+   [
+    "R3   /   Silver dust",
+    "R3   /   Oyster lime",
+    "R3   /   Refracted pin",
+    "R3   /   Slate"
+   ],
+   false
+  ],
+  [
+   "R3 | 01  •  Suspension 3",
+   "12  /  The practical unit • solids and light",
+   348,
+   [
+    0.0,
+    0.0,
+    0.0
+   ],
+   [
+    4.851,
+    3.69,
+    4.288
+   ],
+   [
+    "R3   /   Oyster lime",
+    "R3   /   Silver dust",
+    "R3   /   Refracted pin",
+    "R3   /   Slate"
+   ],
+   false
+  ],
+  [
+   "R3 | 1st AC  •  W • Matched aperture",
+   "13  /  Optical bench • AC marks",
+   -1,
+   [
+    0.92,
+    -0.088,
+    2.541
+   ],
+   [
+    0.0,
+    0.0,
+    0.0
+   ],
+   [],
+   false
+  ]
+ ],
+ "camera": [
+  [
+   17,
+   "W • Matched aperture",
+   [
+    0.0,
+    -5.21,
+    1.918
+   ],
+   [
+    1.571,
+    0.004,
+    0.0
+   ],
+   32.57,
+   [
+    -0.007,
+    -0.005
+   ],
+   true,
+   2.65,
+   10.0,
+   "R3 | 1st AC  •  W • Matched aperture",
+   -0.14,
+   0.39,
+   {
+    "RIG • Spider-Man": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "RIG • Hulk": [
+     0.0,
+     0.0,
+     0.0
+    ]
+   }
+  ],
+  [
+   56,
+   "W • Matched aperture",
+   [
+    0.0,
+    -5.21,
+    1.918
+   ],
+   [
+    1.571,
+    0.001,
+    0.0
+   ],
+   32.32,
+   [
+    -0.006,
+    -0.006
+   ],
+   true,
+   2.65,
+   10.0,
+   "R3 | 1st AC  •  W • Matched aperture",
+   -0.14,
+   0.39,
+   {
+    "RIG • Spider-Man": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "RIG • Hulk": [
+     0.0,
+     0.0,
+     0.0
+    ]
+   }
+  ],
+  [
+   85,
+   "W • Matched aperture",
+   [
+    0.0,
+    -5.21,
+    1.918
+   ],
+   [
+    1.571,
+    -0.0,
+    0.0
+   ],
+   32.3,
+   [
+    -0.006,
+    -0.006
+   ],
+   true,
+   2.65,
+   10.0,
+   "R3 | 1st AC  •  W • Matched aperture",
+   -0.14,
+   0.39,
+   {
+    "RIG • Spider-Man": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "RIG • Hulk": [
+     0.0,
+     0.0,
+     0.0
+    ]
+   }
+  ],
+  [
+   108,
+   "W • Matched aperture",
+   [
+    0.0,
+    -5.21,
+    1.918
+   ],
+   [
+    1.571,
+    0.001,
+    0.0
+   ],
+   32.43,
+   [
+    -0.007,
+    -0.005
+   ],
+   true,
+   2.65,
+   10.0,
+   "R3 | 1st AC  •  W • Matched aperture",
+   -0.14,
+   0.39,
+   {
+    "RIG • Spider-Man": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "RIG • Hulk": [
+     0.0,
+     0.0,
+     0.0
+    ]
+   }
+  ]
+ ]
+}

@@ -1,0 +1,2452 @@
+{
+ "scene": "69   |   In the glass • physical",
+ "frames": [
+  [
+   69,
+   3348,
+   3453,
+   3435
+  ]
+ ],
+ "counts": {
+  "MESH": 78,
+  "EMPTY": 29,
+  "LIGHT": 10,
+  "CAMERA": 1
+ },
+ "exposure": -0.1599999964237213,
+ "transform": "AgX",
+ "look": "AgX - Medium High Contrast",
+ "shutter": [
+  true,
+  0.3499999940395355
+ ],
+ "gate": 2160,
+ "lamps": [
+  [
+   "69   |   Cloud wash",
+   "AREA",
+   3.849,
+   [
+    0.68,
+    0.851,
+    1.0
+   ],
+   [
+    -0.38,
+    -0.59,
+    0.1
+   ],
+   0.422,
+   false
+  ],
+  [
+   "69   |   Cool reveal",
+   "AREA",
+   0.262,
+   [
+    0.796,
+    0.891,
+    1.0
+   ],
+   [
+    0.29,
+    -0.3,
+    0.25
+   ],
+   0.338,
+   false
+  ],
+  [
+   "69   |   Warm rim",
+   "AREA",
+   0.172,
+   [
+    0.591,
+    0.751,
+    0.937
+   ],
+   [
+    0.21,
+    -0.02,
+    -0.41
+   ],
+   0.29,
+   false
+  ],
+  [
+   "69   |   Face • cold side",
+   "AREA",
+   1.873,
+   [
+    0.784,
+    0.791,
+    1.0
+   ],
+   [
+    -0.2,
+    -1.77,
+    0.28
+   ],
+   0.316,
+   false
+  ],
+  [
+   "69   |   Face • soft frontal",
+   "AREA",
+   0.138,
+   [
+    0.901,
+    0.917,
+    1.0
+   ],
+   [
+    0.17,
+    -1.63,
+    -0.04
+   ],
+   0.447,
+   false
+  ],
+  [
+   "69   |   Face • rim",
+   "AREA",
+   0.322,
+   [
+    0.672,
+    0.74,
+    1.0
+   ],
+   [
+    0.25,
+    -2.3,
+    0.32
+   ],
+   0.254,
+   false
+  ],
+  [
+   "69   |   Exterior spill",
+   "AREA",
+   1.174,
+   [
+    0.454,
+    0.818,
+    0.856
+   ],
+   [
+    -0.32,
+    -2.03,
+    -0.08
+   ],
+   0.318,
+   false
+  ],
+  [
+   "A2 · B · Return • shuttered brow",
+   "AREA",
+   1.53,
+   [
+    0.93,
+    0.819,
+    0.896
+   ],
+   [
+    -0.16,
+    -1.96,
+    0.2
+   ],
+   0.053,
+   false
+  ],
+  [
+   "A2 · B · Silica • raking sun",
+   "AREA",
+   2.655,
+   [
+    0.725,
+    0.928,
+    1.0
+   ],
+   [
+    -0.34,
+    0.02,
+    0.09
+   ],
+   0.32,
+   false
+  ],
+  [
+   "R3 | 69 • Curtain • reserve",
+   "AREA",
+   0.17,
+   [
+    0.721,
+    0.846,
+    1.0
+   ],
+   [
+    0.83,
+    3.04,
+    0.41
+   ],
+   0.326,
+   false
+  ]
+ ],
+ "lightgroups": [],
+ "effects": [
+  [
+   "COMPOSITE",
+   "Composite",
+   ""
+  ],
+  [
+   "R_LAYERS",
+   "Render Layers",
+   ""
+  ],
+  [
+   "REROUTE",
+   "Reroute",
+   ""
+  ],
+  [
+   "VIEWER",
+   "Viewer",
+   ""
+  ],
+  [
+   "MIX_RGB",
+   "R2 | White balance",
+   "White point / RGB gain"
+  ],
+  [
+   "EXPOSURE",
+   "R2 | Iris trim",
+   "Exposure / stops"
+  ],
+  [
+   "GAMMA",
+   "R2 | Toe",
+   "Toe / 18% pivot"
+  ],
+  [
+   "BLUR",
+   "R3 | Low diffusion",
+   "1/8 pearlescent • lens scattering"
+  ],
+  [
+   "MIX_RGB",
+   "R3 | Diffusion fraction",
+   "Retain a sharp optical core"
+  ]
+ ],
+ "world": [
+  [
+   "BACKGROUND",
+   "Background"
+  ],
+  [
+   "OUTPUT_WORLD",
+   "World Output"
+  ]
+ ],
+ "collections": [
+  [
+   "12  /  The practical unit • solids and light",
+   1
+  ],
+  [
+   "13  /  Optical bench • AC marks",
+   0
+  ],
+  [
+   "82   •   Linked performance",
+   37
+  ],
+  [
+   "82   •   Physical surface instances",
+   72
+  ],
+  [
+   "R2 / End • material and optical corrections",
+   8
+  ]
+ ],
+ "mats": [
+  "69   /   Black pewter",
+  "69   /   Chipped plaster",
+  "69   /   Cold building",
+  "69   /   Cracked edge",
+  "69   /   Crease",
+  "69   /   Diffuser",
+  "69   /   Exposed steel",
+  "69   /   Glove",
+  "69   /   Groove",
+  "69   /   Grout",
+  "69   /   Masonry",
+  "69   /   Palm",
+  "69   /   Palm seam",
+  "69   /   Pressure vein",
+  "69   /   Rail",
+  "69   /   Rib",
+  "69   /   Scarlet knit",
+  "69   /   Silver • true ray mirror",
+  "69   /   Window bronze",
+  "A2 · B · bruise",
+  "A2 · B · Burnt umber",
+  "A2 · B · carbon",
+  "A2 · B · dust in return",
+  "A2 · B · exposed silver",
+  "A2 · B · frit",
+  "A2 · B · gypsum",
+  "A2 · B · Lime mortar",
+  "A2 · B · Manganese",
+  "A2 · B · oxide",
+  "A2 · B · quartz dust",
+  "A2 · B · shale",
+  "A2 · B · soot roots",
+  "A2 · B · Split grit",
+  "A2 · B · weathered roots",
+  "H2   /   Ash   •   live tissue",
+  "H2   /   Enamel   •   live tissue",
+  "H2   /   Face   •   live tissue",
+  "H2   /   Iris   •   live tissue",
+  "H2   /   Lash   •   live tissue",
+  "H2   /   Lock   •   live tissue",
+  "H2   /   Pupil   •   live tissue",
+  "H2   /   Root   •   live tissue",
+  "H2   /   Sclera   •   live tissue",
+  "H2   /   Scruff   •   live tissue",
+  "H2   /   Skin   •   live tissue",
+  "H2   /   Tear   •   live tissue",
+  "P   |   69   /   Black pewter",
+  "P   |   69   /   Chipped plaster",
+  "P   |   69   /   Cold building",
+  "P   |   69   /   Cracked edge",
+  "P   |   69   /   Crease",
+  "P   |   69   /   Exposed steel",
+  "P   |   69   /   Glove",
+  "P   |   69   /   Groove",
+  "P   |   69   /   Grout",
+  "P   |   69   /   Masonry",
+  "P   |   69   /   Palm",
+  "P   |   69   /   Palm seam",
+  "P   |   69   /   Pressure vein",
+  "P   |   69   /   Rail",
+  "P   |   69   /   Rib",
+  "P   |   69   /   Silver • true ray mirror",
+  "P   |   69   /   Window bronze",
+  "P   |   S   |   Silk • filaments",
+  "R2 · P   |   69   /   Diffuser",
+  "R2 · P   |   69   /   Scarlet knit",
+  "S   |   Silk • filaments"
+ ],
+ "rigs": {},
+ "mesh": [
+  [
+   "P   |   69   |   Mask • measured quad shell",
+   "82   •   Physical surface instances",
+   13004,
+   [
+    -0.222,
+    0.0,
+    -0.238
+   ],
+   [
+    0.166,
+    0.193,
+    0.165
+   ],
+   [
+    "R2 · P   |   69   /   Scarlet knit"
+   ],
+   false
+  ],
+  [
+   "P   |   69   |   Web • bridge and crown",
+   "82   •   Physical surface instances",
+   17328,
+   [
+    -0.222,
+    0.0,
+    -0.238
+   ],
+   [
+    0.166,
+    0.192,
+    0.166
+   ],
+   [
+    "P   |   69   /   Black pewter"
+   ],
+   false
+  ],
+  [
+   "P   |   69   |   Web • temporal return",
+   "82   •   Physical surface instances",
+   15984,
+   [
+    -0.222,
+    0.0,
+    -0.238
+   ],
+   [
+    0.167,
+    0.176,
+    0.161
+   ],
+   [
+    "P   |   69   /   Black pewter"
+   ],
+   false
+  ],
+  [
+   "P   |   69   |   Far ring • nested vanes",
+   "82   •   Physical surface instances",
+   3500,
+   [
+    -0.222,
+    0.0,
+    -0.238
+   ],
+   [
+    0.038,
+    0.081,
+    0.059
+   ],
+   [
+    "P   |   69   /   Rail",
+    "P   |   69   /   Groove"
+   ],
+   false
+  ],
+  [
+   "P   |   69   |   Near ring • nested vanes",
+   "82   •   Physical surface instances",
+   3500,
+   [
+    -0.222,
+    0.0,
+    -0.238
+   ],
+   [
+    0.078,
+    0.039,
+    0.056
+   ],
+   [
+    "P   |   69   /   Rail",
+    "P   |   69   /   Groove"
+   ],
+   false
+  ],
+  [
+   "P   |   69   |   Far diffuser",
+   "82   •   Physical surface instances",
+   2376,
+   [
+    -0.222,
+    0.0,
+    -0.238
+   ],
+   [
+    0.023,
+    0.053,
+    0.033
+   ],
+   [
+    "R2 · P   |   69   /   Diffuser"
+   ],
+   false
+  ],
+  [
+   "P   |   69   |   Near diffuser",
+   "82   •   Physical surface instances",
+   2376,
+   [
+    -0.222,
+    0.0,
+    -0.238
+   ],
+   [
+    0.05,
+    0.018,
+    0.03
+   ],
+   [
+    "R2 · P   |   69   /   Diffuser"
+   ],
+   false
+  ],
+  [
+   "P   |   69   |   Flexed index • second knuckle",
+   "82   •   Physical surface instances",
+   3080,
+   [
+    -0.222,
+    0.0,
+    -0.238
+   ],
+   [
+    0.245,
+    0.103,
+    0.148
+   ],
+   [
+    "P   |   69   /   Palm"
+   ],
+   false
+  ],
+  [
+   "P   |   69   |   Thumb • layered pressure pad",
+   "82   •   Physical surface instances",
+   6592,
+   [
+    -0.222,
+    0.0,
+    -0.238
+   ],
+   [
+    0.521,
+    0.129,
+    0.402
+   ],
+   [
+    "P   |   69   /   Palm"
+   ],
+   false
+  ],
+  [
+   "P   |   69   |   Dermal folds and raised vessels",
+   "82   •   Physical surface instances",
+   3650,
+   [
+    -0.222,
+    0.0,
+    -0.238
+   ],
+   [
+    0.328,
+    0.072,
+    0.24
+   ],
+   [
+    "P   |   69   /   Crease",
+    "P   |   69   /   Pressure vein"
+   ],
+   false
+  ],
+  [
+   "P   |   69   |   Cuff • compressed against chin",
+   "82   •   Physical surface instances",
+   2944,
+   [
+    -0.222,
+    0.0,
+    -0.238
+   ],
+   [
+    0.093,
+    0.067,
+    0.122
+   ],
+   [
+    "P   |   69   /   Glove"
+   ],
+   false
+  ],
+  [
+   "P   |   69   |   Cuff • black molded courses",
+   "82   •   Physical surface instances",
+   3626,
+   [
+    -0.222,
+    0.0,
+    -0.238
+   ],
+   [
+    0.094,
+    0.069,
+    0.123
+   ],
+   [
+    "P   |   69   /   Palm seam"
+   ],
+   false
+  ],
+  [
+   "P   |   69   |   Clenched glove • curved fingers",
+   "82   •   Physical surface instances",
+   4952,
+   [
+    -0.222,
+    0.0,
+    -0.238
+   ],
+   [
+    0.18,
+    0.084,
+    0.127
+   ],
+   [
+    "P   |   69   /   Glove"
+   ],
+   false
+  ],
+  [
+   "P   |   69   |   Glove • joint trim",
+   "82   •   Physical surface instances",
+   1656,
+   [
+    -0.222,
+    0.0,
+    -0.238
+   ],
+   [
+    0.084,
+    0.028,
+    0.09
+   ],
+   [
+    "P   |   69   /   Palm seam"
+   ],
+   false
+  ],
+  [
+   "P   |   69   |   Limestone • torn upper face",
+   "82   •   Physical surface instances",
+   8685,
+   [
+    0.0,
+    0.0,
+    0.0
+   ],
+   [
+    1.287,
+    0.316,
+    0.848
+   ],
+   [
+    "P   |   69   /   Chipped plaster"
+   ],
+   false
+  ],
+  [
+   "P   |   69   |   Spalling • broken silica and gypsum",
+   "82   •   Physical surface instances",
+   4514,
+   [
+    0.0,
+    0.0,
+    0.0
+   ],
+   [
+    0.858,
+    0.272,
+    0.514
+   ],
+   [
+    "P   |   69   /   Grout",
+    "P   |   69   /   Chipped plaster"
+   ],
+   false
+  ],
+  [
+   "P   |   69   |   Buckled rebar • charcoal impact groove",
+   "82   •   Physical surface instances",
+   1948,
+   [
+    0.0,
+    0.0,
+    0.0
+   ],
+   [
+    0.521,
+    0.048,
+    0.194
+   ],
+   [
+    "P   |   69   /   Exposed steel",
+    "P   |   69   /   Grout"
+   ],
+   false
+  ],
+  [
+   "P   |   69   |   Bent rods and wire • break",
+   "82   •   Physical surface instances",
+   430,
+   [
+    0.0,
+    0.0,
+    0.0
+   ],
+   [
+    0.349,
+    0.016,
+    0.268
+   ],
+   [
+    "P   |   69   /   Exposed steel"
+   ],
+   false
+  ],
+  [
+   "P   |   69   |   Pier • masonry, shear lines and rough mortar",
+   "82   •   Physical surface instances",
+   456,
+   [
+    0.0,
+    0.0,
+    0.0
+   ],
+   [
+    0.563,
+    0.15,
+    0.672
+   ],
+   [
+    "P   |   69   /   Masonry",
+    "P   |   69   /   Grout"
+   ],
+   false
+  ],
+  [
+   "P   |   69   |   Frame • nested channels and gaskets",
+   "82   •   Physical surface instances",
+   352,
+   [
+    0.0,
+    0.0,
+    0.0
+   ],
+   [
+    0.556,
+    0.054,
+    0.514
+   ],
+   [
+    "P   |   69   /   Exposed steel",
+    "P   |   69   /   Window bronze",
+    "P   |   69   /   Grout"
+   ],
+   false
+  ],
+  [
+   "P   |   69   |   Mirror • forty-four silvered fragments",
+   "82   •   Physical surface instances",
+   308,
+   [
+    0.0,
+    0.0,
+    0.0
+   ],
+   [
+    0.526,
+    0.001,
+    0.347
+   ],
+   [
+    "P   |   69   /   Silver • true ray mirror",
+    "P   |   69   /   Cracked edge"
+   ],
+   false
+  ],
+  [
+   "P   |   69   |   Hanging splinter • second reflection",
+   "82   •   Physical surface instances",
+   18,
+   [
+    0.014,
+    -0.0,
+    0.005
+   ],
+   [
+    0.051,
+    0.003,
+    0.067
+   ],
+   [
+    "P   |   69   /   Silver • true ray mirror",
+    "P   |   69   /   Cracked edge"
+   ],
+   false
+  ],
+  [
+   "P   |   69   |   Edge highlights • radial fracture",
+   "82   •   Physical surface instances",
+   405,
+   [
+    0.0,
+    0.0,
+    0.0
+   ],
+   [
+    0.446,
+    0.007,
+    0.138
+   ],
+   [
+    "P   |   69   /   Cracked edge"
+   ],
+   false
+  ],
+  [
+   "P   |   69   |   Opposite building • fluted metal and concret",
+   "82   •   Physical surface instances",
+   352,
+   [
+    0.0,
+    0.0,
+    0.0
+   ],
+   [
+    0.945,
+    0.277,
+    0.622
+   ],
+   [
+    "P   |   69   /   Cold building",
+    "P   |   69   /   Rib"
+   ],
+   false
+  ],
+  [
+   "P   |   •   Sculpt   |   Face   •   201,618 vertices",
+   "82   •   Physical surface instances",
+   201618,
+   [
+    0.072,
+    -2.157,
+    0.034
+   ],
+   [
+    0.122,
+    0.151,
+    0.161
+   ],
+   [
+    "H2   /   Face   •   live tissue"
+   ],
+   false
+  ],
+  [
+   "P   |   •   Pinna   |   R",
+   "82   •   Physical surface instances",
+   7680,
+   [
+    0.072,
+    -2.157,
+    0.034
+   ],
+   [
+    0.023,
+    0.025,
+    0.041
+   ],
+   [
+    "H2   /   Skin   •   live tissue"
+   ],
+   false
+  ],
+  [
+   "P   |   •   Pinna   |   L",
+   "82   •   Physical surface instances",
+   7680,
+   [
+    0.072,
+    -2.157,
+    0.034
+   ],
+   [
+    0.023,
+    0.025,
+    0.041
+   ],
+   [
+    "H2   /   Skin   •   live tissue"
+   ],
+   false
+  ],
+  [
+   "P   |   •   Globe   |   R",
+   "82   •   Physical surface instances",
+   4845,
+   [
+    0.072,
+    -2.157,
+    0.034
+   ],
+   [
+    0.026,
+    0.025,
+    0.024
+   ],
+   [
+    "H2   /   Sclera   •   live tissue"
+   ],
+   false
+  ],
+  [
+   "P   |   •   Iris   |   R",
+   "82   •   Physical surface instances",
+   3944,
+   [
+    0.072,
+    -2.157,
+    0.034
+   ],
+   [
+    0.009,
+    0.001,
+    0.008
+   ],
+   [
+    "H2   /   Iris   •   live tissue"
+   ],
+   false
+  ],
+  [
+   "P   |   •   Pupil   |   R",
+   "82   •   Physical surface instances",
+   3944,
+   [
+    0.072,
+    -2.157,
+    0.034
+   ],
+   [
+    0.004,
+    0.0,
+    0.004
+   ],
+   [
+    "H2   /   Pupil   •   live tissue"
+   ],
+   false
+  ],
+  [
+   "P   |   •   Wet rim   |   R",
+   "82   •   Physical surface instances",
+   582,
+   [
+    0.072,
+    -2.157,
+    0.034
+   ],
+   [
+    0.022,
+    0.009,
+    0.001
+   ],
+   [
+    "H2   /   Tear   •   live tissue"
+   ],
+   false
+  ],
+  [
+   "P   |   •   Lashes   |   R",
+   "82   •   Physical surface instances",
+   1224,
+   [
+    0.072,
+    -2.157,
+    0.034
+   ],
+   [
+    0.022,
+    0.017,
+    0.002
+   ],
+   [
+    "H2   /   Lash   •   live tissue"
+   ],
+   false
+  ],
+  [
+   "P   |   •   Globe   |   L",
+   "82   •   Physical surface instances",
+   4845,
+   [
+    0.072,
+    -2.157,
+    0.034
+   ],
+   [
+    0.024,
+    0.023,
+    0.022
+   ],
+   [
+    "H2   /   Sclera   •   live tissue"
+   ],
+   false
+  ],
+  [
+   "P   |   •   Iris   |   L",
+   "82   •   Physical surface instances",
+   3944,
+   [
+    0.072,
+    -2.157,
+    0.034
+   ],
+   [
+    0.009,
+    0.001,
+    0.008
+   ],
+   [
+    "H2   /   Iris   •   live tissue"
+   ],
+   false
+  ],
+  [
+   "P   |   •   Pupil   |   L",
+   "82   •   Physical surface instances",
+   3944,
+   [
+    0.072,
+    -2.157,
+    0.034
+   ],
+   [
+    0.004,
+    0.0,
+    0.004
+   ],
+   [
+    "H2   /   Pupil   •   live tissue"
+   ],
+   false
+  ],
+  [
+   "P   |   •   Wet rim   |   L",
+   "82   •   Physical surface instances",
+   582,
+   [
+    0.072,
+    -2.157,
+    0.034
+   ],
+   [
+    0.02,
+    0.013,
+    0.002
+   ],
+   [
+    "H2   /   Tear   •   live tissue"
+   ],
+   false
+  ],
+  [
+   "P   |   •   Lashes   |   L",
+   "82   •   Physical surface instances",
+   1224,
+   [
+    0.072,
+    -2.157,
+    0.034
+   ],
+   [
+    0.019,
+    0.011,
+    0.002
+   ],
+   [
+    "H2   /   Lash   •   live tissue"
+   ],
+   false
+  ],
+  [
+   "P   |   •   Lower   |   01",
+   "82   •   Physical surface instances",
+   704,
+   [
+    0.072,
+    -2.157,
+    0.034
+   ],
+   [
+    0.003,
+    0.005,
+    0.009
+   ],
+   [
+    "H2   /   Enamel   •   live tissue"
+   ],
+   false
+  ],
+  [
+   "P   |   •   Lower   |   02",
+   "82   •   Physical surface instances",
+   704,
+   [
+    0.072,
+    -2.157,
+    0.034
+   ],
+   [
+    0.004,
+    0.005,
+    0.009
+   ],
+   [
+    "H2   /   Enamel   •   live tissue"
+   ],
+   false
+  ],
+  [
+   "P   |   •   Lower   |   03",
+   "82   •   Physical surface instances",
+   704,
+   [
+    0.072,
+    -2.157,
+    0.034
+   ],
+   [
+    0.004,
+    0.005,
+    0.009
+   ],
+   [
+    "H2   /   Enamel   •   live tissue"
+   ],
+   false
+  ],
+  [
+   "P   |   •   Lower   |   04",
+   "82   •   Physical surface instances",
+   704,
+   [
+    0.072,
+    -2.157,
+    0.034
+   ],
+   [
+    0.005,
+    0.005,
+    0.008
+   ],
+   [
+    "H2   /   Enamel   •   live tissue"
+   ],
+   false
+  ],
+  [
+   "P   |   •   Lower   |   05",
+   "82   •   Physical surface instances",
+   704,
+   [
+    0.072,
+    -2.157,
+    0.034
+   ],
+   [
+    0.005,
+    0.005,
+    0.009
+   ],
+   [
+    "H2   /   Enamel   •   live tissue"
+   ],
+   false
+  ],
+  [
+   "P   |   •   Lower   |   06",
+   "82   •   Physical surface instances",
+   704,
+   [
+    0.072,
+    -2.157,
+    0.034
+   ],
+   [
+    0.006,
+    0.005,
+    0.008
+   ],
+   [
+    "H2   /   Enamel   •   live tissue"
+   ],
+   false
+  ],
+  [
+   "P   |   •   Lower   |   07",
+   "82   •   Physical surface instances",
+   704,
+   [
+    0.072,
+    -2.157,
+    0.034
+   ],
+   [
+    0.005,
+    0.005,
+    0.009
+   ],
+   [
+    "H2   /   Enamel   •   live tissue"
+   ],
+   false
+  ],
+  [
+   "P   |   •   Lower   |   08",
+   "82   •   Physical surface instances",
+   704,
+   [
+    0.072,
+    -2.157,
+    0.034
+   ],
+   [
+    0.005,
+    0.005,
+    0.009
+   ],
+   [
+    "H2   /   Enamel   •   live tissue"
+   ],
+   false
+  ],
+  [
+   "P   |   •   Lower   |   09",
+   "82   •   Physical surface instances",
+   704,
+   [
+    0.072,
+    -2.157,
+    0.034
+   ],
+   [
+    0.004,
+    0.005,
+    0.009
+   ],
+   [
+    "H2   /   Enamel   •   live tissue"
+   ],
+   false
+  ],
+  [
+   "P   |   •   Lower   |   10",
+   "82   •   Physical surface instances",
+   704,
+   [
+    0.072,
+    -2.157,
+    0.034
+   ],
+   [
+    0.004,
+    0.005,
+    0.009
+   ],
+   [
+    "H2   /   Enamel   •   live tissue"
+   ],
+   false
+  ],
+  [
+   "P   |   •   Lower   |   11",
+   "82   •   Physical surface instances",
+   704,
+   [
+    0.072,
+    -2.157,
+    0.034
+   ],
+   [
+    0.004,
+    0.006,
+    0.009
+   ],
+   [
+    "H2   /   Enamel   •   live tissue"
+   ],
+   false
+  ],
+  [
+   "P   |   •   Lower   |   12",
+   "82   •   Physical surface instances",
+   704,
+   [
+    0.072,
+    -2.157,
+    0.034
+   ],
+   [
+    0.003,
+    0.006,
+    0.008
+   ],
+   [
+    "H2   /   Enamel   •   live tissue"
+   ],
+   false
+  ],
+  [
+   "P   |   •   Upper   |   01",
+   "82   •   Physical surface instances",
+   704,
+   [
+    0.072,
+    -2.157,
+    0.034
+   ],
+   [
+    0.004,
+    0.006,
+    0.008
+   ],
+   [
+    "H2   /   Enamel   •   live tissue"
+   ],
+   false
+  ],
+  [
+   "P   |   •   Upper   |   02",
+   "82   •   Physical surface instances",
+   704,
+   [
+    0.072,
+    -2.157,
+    0.034
+   ],
+   [
+    0.004,
+    0.006,
+    0.009
+   ],
+   [
+    "H2   /   Enamel   •   live tissue"
+   ],
+   false
+  ],
+  [
+   "P   |   •   Upper   |   03",
+   "82   •   Physical surface instances",
+   704,
+   [
+    0.072,
+    -2.157,
+    0.034
+   ],
+   [
+    0.004,
+    0.005,
+    0.008
+   ],
+   [
+    "H2   /   Enamel   •   live tissue"
+   ],
+   false
+  ],
+  [
+   "P   |   •   Upper   |   04",
+   "82   •   Physical surface instances",
+   704,
+   [
+    0.072,
+    -2.157,
+    0.034
+   ],
+   [
+    0.004,
+    0.005,
+    0.008
+   ],
+   [
+    "H2   /   Enamel   •   live tissue"
+   ],
+   false
+  ],
+  [
+   "P   |   •   Upper   |   05",
+   "82   •   Physical surface instances",
+   704,
+   [
+    0.072,
+    -2.157,
+    0.034
+   ],
+   [
+    0.005,
+    0.005,
+    0.008
+   ],
+   [
+    "H2   /   Enamel   •   live tissue"
+   ],
+   false
+  ],
+  [
+   "P   |   •   Upper   |   06",
+   "82   •   Physical surface instances",
+   704,
+   [
+    0.072,
+    -2.157,
+    0.034
+   ],
+   [
+    0.006,
+    0.005,
+    0.008
+   ],
+   [
+    "H2   /   Enamel   •   live tissue"
+   ],
+   false
+  ],
+  [
+   "P   |   •   Upper   |   07",
+   "82   •   Physical surface instances",
+   704,
+   [
+    0.072,
+    -2.157,
+    0.034
+   ],
+   [
+    0.006,
+    0.005,
+    0.008
+   ],
+   [
+    "H2   /   Enamel   •   live tissue"
+   ],
+   false
+  ],
+  [
+   "P   |   •   Upper   |   08",
+   "82   •   Physical surface instances",
+   704,
+   [
+    0.072,
+    -2.157,
+    0.034
+   ],
+   [
+    0.005,
+    0.005,
+    0.008
+   ],
+   [
+    "H2   /   Enamel   •   live tissue"
+   ],
+   false
+  ],
+  [
+   "P   |   •   Upper   |   09",
+   "82   •   Physical surface instances",
+   704,
+   [
+    0.072,
+    -2.157,
+    0.034
+   ],
+   [
+    0.004,
+    0.005,
+    0.008
+   ],
+   [
+    "H2   /   Enamel   •   live tissue"
+   ],
+   false
+  ],
+  [
+   "P   |   •   Upper   |   10",
+   "82   •   Physical surface instances",
+   704,
+   [
+    0.072,
+    -2.157,
+    0.034
+   ],
+   [
+    0.004,
+    0.006,
+    0.008
+   ],
+   [
+    "H2   /   Enamel   •   live tissue"
+   ],
+   false
+  ],
+  [
+   "P   |   •   Upper   |   11",
+   "82   •   Physical surface instances",
+   704,
+   [
+    0.072,
+    -2.157,
+    0.034
+   ],
+   [
+    0.004,
+    0.006,
+    0.008
+   ],
+   [
+    "H2   /   Enamel   •   live tissue"
+   ],
+   false
+  ],
+  [
+   "P   |   •   Pectoral   |   trapezius & deltoids",
+   "82   •   Physical surface instances",
+   53694,
+   [
+    0.072,
+    -2.157,
+    0.034
+   ],
+   [
+    0.417,
+    0.203,
+    0.231
+   ],
+   [
+    "H2   /   Skin   •   live tissue"
+   ],
+   false
+  ],
+  [
+   "P   |   •   Nape   |   sternocleidomastoid",
+   "82   •   Physical surface instances",
+   22987,
+   [
+    0.072,
+    -2.157,
+    0.034
+   ],
+   [
+    0.177,
+    0.142,
+    0.158
+   ],
+   [
+    "H2   /   Skin   •   live tissue"
+   ],
+   false
+  ],
+  [
+   "P   |   •   Silk   |   Frayed shoulder threads",
+   "82   •   Physical surface instances",
+   12960,
+   [
+    0.072,
+    -2.157,
+    0.034
+   ],
+   [
+    0.274,
+    0.087,
+    0.077
+   ],
+   [
+    "P   |   S   |   Silk • filaments"
+   ],
+   false
+  ],
+  [
+   "P   |   •   Groom   |   Crown",
+   "82   •   Physical surface instances",
+   10528,
+   [
+    0.072,
+    -2.157,
+    0.034
+   ],
+   [
+    0.131,
+    0.135,
+    0.11
+   ],
+   [
+    "H2   /   Root   •   live tissue"
+   ],
+   false
+  ],
+  [
+   "P   |   •   Groom   |   Main",
+   "82   •   Physical surface instances",
+   74520,
+   [
+    0.072,
+    -2.157,
+    0.034
+   ],
+   [
+    0.138,
+    0.142,
+    0.116
+   ],
+   [
+    "H2   /   Lock   •   live tissue"
+   ],
+   false
+  ],
+  [
+   "P   |   •   Groom   |   Veils",
+   "82   •   Physical surface instances",
+   68800,
+   [
+    0.072,
+    -2.157,
+    0.034
+   ],
+   [
+    0.142,
+    0.145,
+    0.12
+   ],
+   [
+    "H2   /   Lock   •   live tissue"
+   ],
+   false
+  ],
+  [
+   "P   |   •   Groom   |   Flyaway",
+   "82   •   Physical surface instances",
+   47040,
+   [
+    0.072,
+    -2.157,
+    0.034
+   ],
+   [
+    0.143,
+    0.146,
+    0.12
+   ],
+   [
+    "H2   /   Lock   •   live tissue"
+   ],
+   false
+  ],
+  [
+   "P   |   •   Groom   |   Silvers",
+   "82   •   Physical surface instances",
+   19740,
+   [
+    0.072,
+    -2.157,
+    0.034
+   ],
+   [
+    0.144,
+    0.088,
+    0.096
+   ],
+   [
+    "H2   /   Ash   •   live tissue"
+   ],
+   false
+  ],
+  [
+   "P   |   •   Groom   |   Forelocks",
+   "82   •   Physical surface instances",
+   19800,
+   [
+    0.072,
+    -2.157,
+    0.034
+   ],
+   [
+    0.121,
+    0.046,
+    0.05
+   ],
+   [
+    "H2   /   Lock   •   live tissue"
+   ],
+   false
+  ],
+  [
+   "P   |   •   Brow   |   R",
+   "82   •   Physical surface instances",
+   13698,
+   [
+    0.072,
+    -2.157,
+    0.034
+   ],
+   [
+    0.045,
+    0.045,
+    0.014
+   ],
+   [
+    "H2   /   Scruff   •   live tissue"
+   ],
+   false
+  ],
+  [
+   "P   |   •   Brow   |   L",
+   "82   •   Physical surface instances",
+   13698,
+   [
+    0.072,
+    -2.157,
+    0.034
+   ],
+   [
+    0.036,
+    0.06,
+    0.014
+   ],
+   [
+    "H2   /   Scruff   •   live tissue"
+   ],
+   false
+  ],
+  [
+   "P   |   •   Shadow   |   stubble",
+   "82   •   Physical surface instances",
+   25830,
+   [
+    0.072,
+    -2.157,
+    0.034
+   ],
+   [
+    0.1,
+    0.035,
+    0.073
+   ],
+   [
+    "H2   /   Scruff   •   live tissue"
+   ],
+   false
+  ],
+  [
+   "69   CTRL   |   Stage",
+   "82   •   Linked performance",
+   -1,
+   [
+    0.0,
+    0.0,
+    0.0
+   ],
+   [
+    0.0,
+    0.0,
+    0.0
+   ],
+   [],
+   false
+  ],
+  [
+   "69   CTRL   |   Cowl",
+   "82   •   Linked performance",
+   -1,
+   [
+    -0.129,
+    -0.006,
+    -0.208
+   ],
+   [
+    0.0,
+    0.0,
+    0.0
+   ],
+   [],
+   false
+  ],
+  [
+   "69   CTRL   |   Jaw",
+   "82   •   Linked performance",
+   -1,
+   [
+    -0.136,
+    -0.034,
+    -0.244
+   ],
+   [
+    0.0,
+    0.0,
+    0.0
+   ],
+   [],
+   false
+  ],
+  [
+   "69   CTRL   |   Far eyepiece",
+   "82   •   Linked performance",
+   -1,
+   [
+    -0.185,
+    -0.037,
+    -0.18
+   ],
+   [
+    0.0,
+    0.0,
+    0.0
+   ],
+   [],
+   false
+  ],
+  [
+   "69   CTRL   |   Near eyepiece",
+   "82   •   Linked performance",
+   -1,
+   [
+    -0.11,
+    -0.075,
+    -0.207
+   ],
+   [
+    0.0,
+    0.0,
+    0.0
+   ],
+   [],
+   false
+  ],
+  [
+   "69   CTRL   |   Pressure",
+   "82   •   Linked performance",
+   -1,
+   [
+    -0.282,
+    -0.11,
+    -0.191
+   ],
+   [
+    0.0,
+    0.0,
+    0.0
+   ],
+   [],
+   false
+  ],
+  [
+   "69   CTRL   |   Lower glove",
+   "82   •   Linked performance",
+   -1,
+   [
+    -0.128,
+    -0.122,
+    -0.319
+   ],
+   [
+    0.0,
+    0.0,
+    0.0
+   ],
+   [],
+   false
+  ],
+  [
+   "69   CTRL   |   Clenched glove",
+   "82   •   Linked performance",
+   -1,
+   [
+    -0.436,
+    -0.097,
+    -0.274
+   ],
+   [
+    0.0,
+    0.0,
+    0.0
+   ],
+   [],
+   false
+  ],
+  [
+   "69   CTRL   |   Broken parapet",
+   "82   •   Linked performance",
+   -1,
+   [
+    -0.099,
+    0.243,
+    -0.06
+   ],
+   [
+    0.0,
+    0.0,
+    0.0
+   ],
+   [],
+   false
+  ],
+  [
+   "69   CTRL   |   Steel casement",
+   "82   •   Linked performance",
+   -1,
+   [
+    -0.173,
+    0.501,
+    0.042
+   ],
+   [
+    0.0,
+    0.0,
+    0.0
+   ],
+   [],
+   false
+  ],
+  [
+   "69   CTRL   |   Reflected giant",
+   "82   •   Linked performance",
+   -1,
+   [
+    0.072,
+    -2.157,
+    0.034
+   ],
+   [
+    0.0,
+    0.0,
+    0.0
+   ],
+   [],
+   false
+  ],
+  [
+   "69   Sensor   |   Active aperture",
+   "82   •   Linked performance",
+   -1,
+   [
+    0.015,
+    0.0,
+    0.005
+   ],
+   [
+    0.0,
+    0.0,
+    0.0
+   ],
+   [],
+   false
+  ],
+  [
+   "69   /   Palm and cowl compensation",
+   "82   •   Linked performance",
+   -1,
+   [
+    -0.222,
+    0.0,
+    -0.238
+   ],
+   [
+    0.0,
+    0.0,
+    0.0
+   ],
+   [],
+   false
+  ],
+  [
+   "69   Pivot   |   Cowl",
+   "82   •   Linked performance",
+   -1,
+   [
+    -0.222,
+    0.0,
+    -0.238
+   ],
+   [
+    0.0,
+    0.0,
+    0.0
+   ],
+   [],
+   false
+  ],
+  [
+   "69   Pivot   |   Far eyepiece",
+   "82   •   Linked performance",
+   -1,
+   [
+    -0.222,
+    0.0,
+    -0.238
+   ],
+   [
+    0.0,
+    0.0,
+    0.0
+   ],
+   [],
+   false
+  ],
+  [
+   "69   Pivot   |   Near eyepiece",
+   "82   •   Linked performance",
+   -1,
+   [
+    -0.222,
+    0.0,
+    -0.238
+   ],
+   [
+    0.0,
+    0.0,
+    0.0
+   ],
+   [],
+   false
+  ],
+  [
+   "69   Pivot   |   Pressure",
+   "82   •   Linked performance",
+   -1,
+   [
+    -0.222,
+    0.0,
+    -0.238
+   ],
+   [
+    0.0,
+    0.0,
+    0.0
+   ],
+   [],
+   false
+  ],
+  [
+   "69   Pivot   |   Lower glove",
+   "82   •   Linked performance",
+   -1,
+   [
+    -0.222,
+    0.0,
+    -0.238
+   ],
+   [
+    0.0,
+    0.0,
+    0.0
+   ],
+   [],
+   false
+  ],
+  [
+   "69   Pivot   |   Clenched glove",
+   "82   •   Linked performance",
+   -1,
+   [
+    -0.222,
+    0.0,
+    -0.238
+   ],
+   [
+    0.0,
+    0.0,
+    0.0
+   ],
+   [],
+   false
+  ],
+  [
+   "69   Pivot   |   Broken parapet",
+   "82   •   Linked performance",
+   -1,
+   [
+    0.0,
+    0.0,
+    0.0
+   ],
+   [
+    0.0,
+    0.0,
+    0.0
+   ],
+   [],
+   false
+  ],
+  [
+   "69   Pivot   |   Steel casement",
+   "82   •   Linked performance",
+   -1,
+   [
+    0.0,
+    0.0,
+    0.0
+   ],
+   [
+    0.0,
+    0.0,
+    0.0
+   ],
+   [],
+   false
+  ],
+  [
+   "69   /   Reflected actor • damped motion",
+   "82   •   Linked performance",
+   -1,
+   [
+    0.063,
+    -2.157,
+    0.031
+   ],
+   [
+    0.0,
+    0.0,
+    0.0
+   ],
+   [],
+   false
+  ],
+  [
+   "00 | Base tracking",
+   "82   •   Linked performance",
+   -1,
+   [
+    0.072,
+    -2.157,
+    0.034
+   ],
+   [
+    0.0,
+    0.0,
+    0.0
+   ],
+   [],
+   false
+  ],
+  [
+   "01 | Performance • face",
+   "82   •   Linked performance",
+   -1,
+   [
+    0.072,
+    -2.157,
+    0.034
+   ],
+   [
+    0.0,
+    0.0,
+    0.0
+   ],
+   [],
+   false
+  ],
+  [
+   "02 | Posture • traps",
+   "82   •   Linked performance",
+   -1,
+   [
+    0.072,
+    -2.157,
+    0.034
+   ],
+   [
+    0.0,
+    0.0,
+    0.0
+   ],
+   [],
+   false
+  ],
+  [
+   "03 | Mandible • lower",
+   "82   •   Linked performance",
+   -1,
+   [
+    0.072,
+    -2.157,
+    0.034
+   ],
+   [
+    0.0,
+    0.0,
+    0.0
+   ],
+   [],
+   false
+  ],
+  [
+   "04 | Maxilla • upper",
+   "82   •   Linked performance",
+   -1,
+   [
+    0.072,
+    -2.157,
+    0.034
+   ],
+   [
+    0.0,
+    0.0,
+    0.0
+   ],
+   [],
+   false
+  ],
+  [
+   "Gaze | R",
+   "82   •   Linked performance",
+   -1,
+   [
+    0.091,
+    -2.173,
+    0.037
+   ],
+   [
+    0.0,
+    0.0,
+    0.0
+   ],
+   [],
+   false
+  ],
+  [
+   "Gaze | L",
+   "82   •   Linked performance",
+   -1,
+   [
+    0.041,
+    -2.169,
+    0.03
+   ],
+   [
+    0.0,
+    0.0,
+    0.0
+   ],
+   [],
+   false
+  ],
+  [
+   "A2 · B • short forelocks at the brow",
+   "R2 / End • material and optical corrections",
+   12016,
+   [
+    0.072,
+    -2.157,
+    0.034
+   ],
+   [
+    0.1,
+    0.024,
+    0.031
+   ],
+   [
+    "A2 · B · soot roots",
+    "A2 · B · weathered roots"
+   ],
+   false
+  ],
+  [
+   "A2 · B • cracked west jamb and spalls",
+   "R2 / End • material and optical corrections",
+   4684,
+   [
+    0.0,
+    0.0,
+    0.0
+   ],
+   [
+    0.155,
+    0.067,
+    0.426
+   ],
+   [
+    "A2 · B · Lime mortar",
+    "A2 · B · Burnt umber",
+    "A2 · B · Split grit",
+    "A2 · B · Manganese"
+   ],
+   false
+  ],
+  [
+   "A2 · B · dust in return",
+   "R2 / End • material and optical corrections",
+   476,
+   [
+    0.164,
+    -1.859,
+    0.019
+   ],
+   [
+    0.486,
+    0.401,
+    0.34
+   ],
+   [
+    "A2 · B · dust in return"
+   ],
+   false
+  ],
+  [
+   "A2 · B • parapet erosion and concrete spalls",
+   "R2 / End • material and optical corrections",
+   16778,
+   [
+    0.0,
+    0.0,
+    0.0
+   ],
+   [
+    0.661,
+    0.245,
+    0.201
+   ],
+   [
+    "A2 · B · shale",
+    "A2 · B · gypsum",
+    "A2 · B · carbon",
+    "A2 · B · quartz dust"
+   ],
+   false
+  ],
+  [
+   "A2 · B • delaminated reinforcing rod",
+   "R2 / End • material and optical corrections",
+   5860,
+   [
+    0.0,
+    0.0,
+    0.0
+   ],
+   [
+    0.522,
+    0.047,
+    0.193
+   ],
+   [
+    "A2 · B · quartz dust",
+    "A2 · B · carbon",
+    "A2 · B · oxide"
+   ],
+   false
+  ],
+  [
+   "A2 · B • concentric fracture and branched silver",
+   "R2 / End • material and optical corrections",
+   11710,
+   [
+    0.0,
+    0.0,
+    0.0
+   ],
+   [
+    0.454,
+    0.003,
+    0.207
+   ],
+   [
+    "A2 · B · frit",
+    "A2 · B · bruise",
+    "A2 · B · exposed silver"
+   ],
+   false
+  ]
+ ],
+ "camera": [
+  [
+   3361,
+   "82   A   |   Focus pull",
+   [
+    -0.268,
+    -1.422,
+    -0.229
+   ],
+   [
+    1.571,
+    -0.181,
+    0.0
+   ],
+   50.0,
+   [
+    0.002,
+    0.0
+   ],
+   true,
+   30.8,
+   1.295,
+   null,
+   -0.16,
+   0.35,
+   {}
+  ],
+  [
+   3393,
+   "82   A   |   Focus pull",
+   [
+    -0.168,
+    -1.422,
+    -0.147
+   ],
+   [
+    1.571,
+    -0.091,
+    -0.0
+   ],
+   50.0,
+   [
+    0.002,
+    0.0
+   ],
+   true,
+   30.8,
+   1.309,
+   null,
+   -0.16,
+   0.35,
+   {}
+  ],
+  [
+   3416,
+   "82   A   |   Focus pull",
+   [
+    -0.046,
+    -1.422,
+    -0.033
+   ],
+   [
+    1.571,
+    -0.021,
+    0.0
+   ],
+   50.0,
+   [
+    0.002,
+    0.0
+   ],
+   true,
+   46.56,
+   2.009,
+   null,
+   -0.16,
+   0.35,
+   {}
+  ],
+  [
+   3435,
+   "82   A   |   Focus pull",
+   [
+    0.015,
+    -1.422,
+    0.005
+   ],
+   [
+    1.571,
+    0.006,
+    0.0
+   ],
+   50.0,
+   [
+    0.002,
+    0.0
+   ],
+   true,
+   68.8,
+   4.335,
+   null,
+   -0.16,
+   0.35,
+   {}
+  ]
+ ]
+}

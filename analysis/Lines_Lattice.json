@@ -1,0 +1,860 @@
+[
+ {
+  "frame": 1714,
+  "hand": {
+   "Forearm.R": [
+    -5.6118,
+    -0.1669,
+    5.6647,
+    1.5086,
+    0.428,
+    -5.6647
+   ],
+   "Hand.R": [
+    -5.4435,
+    -0.213,
+    5.8642,
+    1.445,
+    0.4113,
+    -5.8642
+   ],
+   "Index.01.R": [
+    -5.3898,
+    -0.199,
+    5.9448,
+    1.423,
+    0.4182,
+    -5.9448
+   ],
+   "Index.02.R": [
+    -5.3599,
+    -0.1897,
+    5.9645,
+    1.4149,
+    0.4223,
+    -5.9645
+   ],
+   "Index.03.R": [
+    -5.335,
+    -0.1782,
+    5.9684,
+    1.41,
+    0.427,
+    -5.9684
+   ],
+   "Middle.01.R": [
+    -5.3832,
+    -0.2199,
+    5.9413,
+    1.4224,
+    0.4095,
+    -5.9413
+   ],
+   "Middle.02.R": [
+    -5.3481,
+    -0.2168,
+    5.9599,
+    1.4136,
+    0.4111,
+    -5.9599
+   ],
+   "Middle.03.R": [
+    -5.3192,
+    -0.2091,
+    5.9607,
+    1.4085,
+    0.4143,
+    -5.9607
+   ],
+   "Ring.01.R": [
+    -5.3811,
+    -0.2396,
+    5.9325,
+    1.4234,
+    0.4013,
+    -5.9325
+   ],
+   "Ring.02.R": [
+    -5.3472,
+    -0.2435,
+    5.9473,
+    1.4153,
+    0.4,
+    -5.9473
+   ],
+   "Ring.03.R": [
+    -5.3194,
+    -0.2415,
+    5.9461,
+    1.4107,
+    0.4008,
+    -5.9461
+   ],
+   "Thumb.01.R": [
+    -5.4201,
+    -0.1859,
+    5.8943,
+    1.4362,
+    0.423,
+    -5.8943
+   ],
+   "Thumb.02.R": [
+    -5.3956,
+    -0.158,
+    5.9081,
+    1.4297,
+    0.4347,
+    -5.9081
+   ],
+   "Thumb.03.R": [
+    -5.3762,
+    -0.1479,
+    5.9242,
+    1.4239,
+    0.439,
+    -5.9242
+   ]
+  },
+  "silks": [
+   [
+    "Arrest.001",
+    "CURVE",
+    false,
+    1,
+    0.00506,
+    "Silk    /    stretched"
+   ],
+   [
+    "Arrest.002",
+    "CURVE",
+    false,
+    1,
+    0.00417,
+    "Silk    /    stretched"
+   ],
+   [
+    "Arrest.003",
+    "CURVE",
+    false,
+    1,
+    0.00296,
+    "Silk    /    stretched"
+   ],
+   [
+    "Arrest.004",
+    "CURVE",
+    false,
+    1,
+    0.00405,
+    "Silk    /    stretched"
+   ],
+   [
+    "Arrest.005",
+    "CURVE",
+    false,
+    1,
+    0.00526,
+    "Silk    /    stretched"
+   ],
+   [
+    "Climb.001",
+    "CURVE",
+    false,
+    1,
+    0.00339,
+    "Silk    /    stretched"
+   ],
+   [
+    "Climb.002",
+    "CURVE",
+    false,
+    1,
+    0.00685,
+    "Silk    /    stretched"
+   ],
+   [
+    "Climb.003",
+    "CURVE",
+    false,
+    1,
+    0.00708,
+    "Silk    /    stretched"
+   ],
+   [
+    "Climb.004",
+    "CURVE",
+    false,
+    1,
+    0.00679,
+    "Silk    /    stretched"
+   ],
+   [
+    "Climb.005",
+    "CURVE",
+    false,
+    1,
+    0.00643,
+    "Silk    /    stretched"
+   ],
+   [
+    "Knot / Deltoid 0 / 01",
+    "CURVE",
+    false,
+    1,
+    0.00193,
+    "A2 · Salt on the lace"
+   ],
+   [
+    "Knot / Deltoid 0 / 02",
+    "CURVE",
+    false,
+    1,
+    0.00077,
+    "A2 · Salt on the lace"
+   ],
+   [
+    "Knot / Deltoid 1 / 01",
+    "CURVE",
+    false,
+    1,
+    0.00112,
+    "A2 · Salt on the lace"
+   ],
+   [
+    "Knot / Deltoid 1 / 02",
+    "CURVE",
+    false,
+    1,
+    0.00045,
+    "A2 · Salt on the lace"
+   ],
+   [
+    "Lariat    /   Arrest.001",
+    "CURVE",
+    false,
+    1,
+    0.00374,
+    "Silk    /    stretched"
+   ],
+   [
+    "Lariat    /   Arrest.002",
+    "CURVE",
+    false,
+    1,
+    0.00693,
+    "Silk    /    stretched"
+   ],
+   [
+    "Lariat    /   Arrest.003",
+    "CURVE",
+    false,
+    1,
+    0.00591,
+    "Silk    /    stretched"
+   ],
+   [
+    "Lariat    /   Climb.001",
+    "CURVE",
+    false,
+    1,
+    0.00751,
+    "Silk    /    stretched"
+   ],
+   [
+    "Lariat    /   Climb.002",
+    "CURVE",
+    false,
+    1,
+    0.00967,
+    "Silk    /    stretched"
+   ],
+   [
+    "Lariat    /   Climb.003",
+    "CURVE",
+    false,
+    1,
+    0.01041,
+    "Silk    /    stretched"
+   ],
+   [
+    "Lariat    /   Level.001",
+    "CURVE",
+    false,
+    1,
+    0.00782,
+    "Silk    /    stretched"
+   ],
+   [
+    "Lariat    /   Level.002",
+    "CURVE",
+    false,
+    1,
+    0.01029,
+    "Silk    /    stretched"
+   ],
+   [
+    "Lariat    /   Level.003",
+    "CURVE",
+    false,
+    1,
+    0.00585,
+    "Silk    /    stretched"
+   ],
+   [
+    "Level.001",
+    "CURVE",
+    false,
+    1,
+    0.00674,
+    "Silk    /    stretched"
+   ],
+   [
+    "Level.002",
+    "CURVE",
+    false,
+    1,
+    0.00421,
+    "Silk    /    stretched"
+   ],
+   [
+    "Level.003",
+    "CURVE",
+    false,
+    1,
+    0.00397,
+    "Silk    /    stretched"
+   ],
+   [
+    "Level.004",
+    "CURVE",
+    false,
+    1,
+    0.00416,
+    "Silk    /    stretched"
+   ],
+   [
+    "Level.005",
+    "CURVE",
+    false,
+    1,
+    0.00572,
+    "Silk    /    stretched"
+   ],
+   [
+    "Tension   /   arms.001",
+    "CURVE",
+    false,
+    1,
+    0.00979,
+    "Silk    /    stretched"
+   ],
+   [
+    "Tension   /   arms.002",
+    "CURVE",
+    false,
+    1,
+    0.00414,
+    "Silk    /    stretched"
+   ],
+   [
+    "Tension   /   arms.003",
+    "CURVE",
+    false,
+    1,
+    0.01032,
+    "Silk    /    stretched"
+   ],
+   [
+    "Tension   /   arms.004",
+    "CURVE",
+    false,
+    1,
+    0.00422,
+    "Silk    /    stretched"
+   ]
+  ],
+  "sparks": [
+   [
+    "50 | Emitter • branching arc",
+    "MESH",
+    false,
+    {}
+   ],
+   [
+    "50 | Emitter • spatter",
+    "MESH",
+    false,
+    {}
+   ],
+   [
+    "GX • corona 1",
+    "LIGHT",
+    true,
+    {
+     "hide_render": 1,
+     "hide_viewport": 1
+    }
+   ],
+   [
+    "GX • corona 2",
+    "LIGHT",
+    true,
+    {
+     "hide_render": 1,
+     "hide_viewport": 1
+    }
+   ]
+  ],
+  "glow": [
+   [
+    "GX 12 / status phosphor",
+    {}
+   ],
+   [
+    "GX 13 / discharge contacts",
+    {}
+   ],
+   [
+    "GX 14 / ionized air",
+    {}
+   ],
+   [
+    "GX 15 / hot fleck",
+    {}
+   ],
+   [
+    "White anodised trim",
+    {}
+   ]
+  ]
+ },
+ {
+  "frame": 1838,
+  "hand": {
+   "Forearm.R": [
+    -3.6732,
+    -0.2464,
+    7.7005,
+    1.3073,
+    0.37,
+    -7.7005
+   ],
+   "Hand.R": [
+    -3.4143,
+    -0.2748,
+    7.7493,
+    1.2457,
+    0.356,
+    -7.7493
+   ],
+   "Index.01.R": [
+    -3.3245,
+    -0.2578,
+    7.7844,
+    1.2228,
+    0.3655,
+    -7.7844
+   ],
+   "Index.02.R": [
+    -3.2899,
+    -0.2449,
+    7.7856,
+    1.2152,
+    0.3722,
+    -7.7856
+   ],
+   "Index.03.R": [
+    -3.268,
+    -0.2296,
+    7.7781,
+    1.2111,
+    0.3801,
+    -7.7781
+   ],
+   "Middle.01.R": [
+    -3.3192,
+    -0.2763,
+    7.7733,
+    1.2227,
+    0.3556,
+    -7.7733
+   ],
+   "Middle.02.R": [
+    -3.2803,
+    -0.2681,
+    7.7694,
+    1.2146,
+    0.3598,
+    -7.7694
+   ],
+   "Middle.03.R": [
+    -3.2565,
+    -0.2554,
+    7.7566,
+    1.2106,
+    0.3662,
+    -7.7566
+   ],
+   "Ring.01.R": [
+    -3.3207,
+    -0.2939,
+    7.7608,
+    1.2242,
+    0.3462,
+    -7.7608
+   ],
+   "Ring.02.R": [
+    -3.2843,
+    -0.2925,
+    7.753,
+    1.217,
+    0.3468,
+    -7.753
+   ],
+   "Ring.03.R": [
+    -3.262,
+    -0.2852,
+    7.7379,
+    1.2135,
+    0.3503,
+    -7.7379
+   ],
+   "Thumb.01.R": [
+    -3.3806,
+    -0.2464,
+    7.7652,
+    1.2368,
+    0.3711,
+    -7.7652
+   ],
+   "Thumb.02.R": [
+    -3.3563,
+    -0.2153,
+    7.7682,
+    1.2313,
+    0.3874,
+    -7.7682
+   ],
+   "Thumb.03.R": [
+    -3.3326,
+    -0.2027,
+    7.7723,
+    1.2257,
+    0.3941,
+    -7.7723
+   ]
+  },
+  "silks": [
+   [
+    "Arrest.001",
+    "CURVE",
+    false,
+    1,
+    0.00506,
+    "Silk    /    stretched"
+   ],
+   [
+    "Arrest.002",
+    "CURVE",
+    false,
+    1,
+    0.00417,
+    "Silk    /    stretched"
+   ],
+   [
+    "Arrest.003",
+    "CURVE",
+    false,
+    1,
+    0.00296,
+    "Silk    /    stretched"
+   ],
+   [
+    "Arrest.004",
+    "CURVE",
+    false,
+    1,
+    0.00405,
+    "Silk    /    stretched"
+   ],
+   [
+    "Arrest.005",
+    "CURVE",
+    false,
+    1,
+    0.00526,
+    "Silk    /    stretched"
+   ],
+   [
+    "Climb.001",
+    "CURVE",
+    false,
+    1,
+    0.00339,
+    "Silk    /    stretched"
+   ],
+   [
+    "Climb.002",
+    "CURVE",
+    false,
+    1,
+    0.00685,
+    "Silk    /    stretched"
+   ],
+   [
+    "Climb.003",
+    "CURVE",
+    false,
+    1,
+    0.00708,
+    "Silk    /    stretched"
+   ],
+   [
+    "Climb.004",
+    "CURVE",
+    false,
+    1,
+    0.00679,
+    "Silk    /    stretched"
+   ],
+   [
+    "Climb.005",
+    "CURVE",
+    false,
+    1,
+    0.00643,
+    "Silk    /    stretched"
+   ],
+   [
+    "Knot / Temple purchase / 01",
+    "CURVE",
+    false,
+    1,
+    0.00122,
+    "Knot   /   wet dragline"
+   ],
+   [
+    "Knot / Temple purchase / 02",
+    "CURVE",
+    false,
+    1,
+    0.00049,
+    "Knot   /   wet dragline"
+   ],
+   [
+    "Knot / Temple purchase / 03",
+    "CURVE",
+    false,
+    1,
+    0.00033,
+    "Knot   /   wet dragline"
+   ],
+   [
+    "Lariat    /   Arrest.001",
+    "CURVE",
+    false,
+    1,
+    0.00374,
+    "Silk    /    stretched"
+   ],
+   [
+    "Lariat    /   Arrest.002",
+    "CURVE",
+    false,
+    1,
+    0.00693,
+    "Silk    /    stretched"
+   ],
+   [
+    "Lariat    /   Arrest.003",
+    "CURVE",
+    false,
+    1,
+    0.00591,
+    "Silk    /    stretched"
+   ],
+   [
+    "Lariat    /   Climb.001",
+    "CURVE",
+    false,
+    1,
+    0.00751,
+    "Silk    /    stretched"
+   ],
+   [
+    "Lariat    /   Climb.002",
+    "CURVE",
+    false,
+    1,
+    0.00967,
+    "Silk    /    stretched"
+   ],
+   [
+    "Lariat    /   Climb.003",
+    "CURVE",
+    false,
+    1,
+    0.01041,
+    "Silk    /    stretched"
+   ],
+   [
+    "Lariat    /   Level.001",
+    "CURVE",
+    false,
+    1,
+    0.00782,
+    "Silk    /    stretched"
+   ],
+   [
+    "Lariat    /   Level.002",
+    "CURVE",
+    false,
+    1,
+    0.01029,
+    "Silk    /    stretched"
+   ],
+   [
+    "Lariat    /   Level.003",
+    "CURVE",
+    false,
+    1,
+    0.00585,
+    "Silk    /    stretched"
+   ],
+   [
+    "Level.001",
+    "CURVE",
+    false,
+    1,
+    0.00674,
+    "Silk    /    stretched"
+   ],
+   [
+    "Level.002",
+    "CURVE",
+    false,
+    1,
+    0.00421,
+    "Silk    /    stretched"
+   ],
+   [
+    "Level.003",
+    "CURVE",
+    false,
+    1,
+    0.00397,
+    "Silk    /    stretched"
+   ],
+   [
+    "Level.004",
+    "CURVE",
+    false,
+    1,
+    0.00416,
+    "Silk    /    stretched"
+   ],
+   [
+    "Level.005",
+    "CURVE",
+    false,
+    1,
+    0.00572,
+    "Silk    /    stretched"
+   ],
+   [
+    "Tension   /   arms.001",
+    "CURVE",
+    false,
+    1,
+    0.00979,
+    "Silk    /    stretched"
+   ],
+   [
+    "Tension   /   arms.002",
+    "CURVE",
+    false,
+    1,
+    0.00414,
+    "Silk    /    stretched"
+   ],
+   [
+    "Tension   /   arms.003",
+    "CURVE",
+    false,
+    1,
+    0.01032,
+    "Silk    /    stretched"
+   ],
+   [
+    "Tension   /   arms.004",
+    "CURVE",
+    false,
+    1,
+    0.00422,
+    "Silk    /    stretched"
+   ],
+   [
+    "Tension   /   arms.006",
+    "CURVE",
+    false,
+    1,
+    0.00465,
+    "Silk    /    stretched"
+   ]
+  ],
+  "sparks": [
+   [
+    "50 | Emitter • branching arc",
+    "MESH",
+    false,
+    {}
+   ],
+   [
+    "50 | Emitter • spatter",
+    "MESH",
+    false,
+    {}
+   ],
+   [
+    "GX • corona 1",
+    "LIGHT",
+    true,
+    {
+     "hide_render": 1,
+     "hide_viewport": 1
+    }
+   ],
+   [
+    "GX • corona 2",
+    "LIGHT",
+    true,
+    {
+     "hide_render": 1,
+     "hide_viewport": 1
+    }
+   ]
+  ],
+  "glow": [
+   [
+    "GX 12 / status phosphor",
+    {}
+   ],
+   [
+    "GX 13 / discharge contacts",
+    {}
+   ],
+   [
+    "GX 14 / ionized air",
+    {}
+   ],
+   [
+    "GX 15 / hot fleck",
+    {}
+   ],
+   [
+    "White anodised trim",
+    {}
+   ]
+  ]
+ }
+]

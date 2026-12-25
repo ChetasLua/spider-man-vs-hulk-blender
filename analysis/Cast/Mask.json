@@ -1,0 +1,1095 @@
+{
+ "scene": "40   /   Over the reservoir",
+ "frames": [
+  [
+   40,
+   1959,
+   1984,
+   1969
+  ]
+ ],
+ "counts": {
+  "LIGHT": 20,
+  "EMPTY": 11,
+  "MESH": 18,
+  "CAMERA": 1
+ },
+ "exposure": 0.0,
+ "transform": "Standard",
+ "look": "None",
+ "shutter": [
+  true,
+  0.3269999921321869
+ ],
+ "gate": 1608,
+ "lamps": [
+  [
+   "Silver   /   Blade • behind",
+   "AREA",
+   0.243,
+   [
+    0.592,
+    0.776,
+    1.0
+   ],
+   [
+    -0.27,
+    0.62,
+    0.34
+   ],
+   0.102,
+   false
+  ],
+  [
+   "Silver   /   Reflection • loaded sky",
+   "AREA",
+   0.024,
+   [
+    0.907,
+    0.954,
+    0.912
+   ],
+   [
+    0.24,
+    0.38,
+    0.29
+   ],
+   0.079,
+   false
+  ],
+  [
+   "Storm   /   Window • left",
+   "AREA",
+   1.432,
+   [
+    0.706,
+    0.956,
+    0.96
+   ],
+   [
+    -0.42,
+    0.86,
+    0.19
+   ],
+   0.18,
+   false
+  ],
+  [
+   "Storm   /   Window • right",
+   "AREA",
+   1.167,
+   [
+    1.0,
+    0.938,
+    0.888
+   ],
+   [
+    0.37,
+    0.85,
+    0.34
+   ],
+   0.2,
+   false
+  ],
+  [
+   "Storm   /   Overhead",
+   "AREA",
+   1.003,
+   [
+    0.739,
+    0.941,
+    1.0
+   ],
+   [
+    -0.11,
+    0.65,
+    0.59
+   ],
+   0.683,
+   false
+  ],
+  [
+   "Storm   /   Direct left",
+   "AREA",
+   0.001,
+   [
+    0.773,
+    0.912,
+    0.999
+   ],
+   [
+    -0.44,
+    0.61,
+    0.07
+   ],
+   0.15,
+   false
+  ],
+  [
+   "Storm   /   Direct right",
+   "AREA",
+   0.256,
+   [
+    0.978,
+    0.949,
+    0.885
+   ],
+   [
+    0.41,
+    0.56,
+    0.28
+   ],
+   0.15,
+   false
+  ],
+  [
+   "Storm   /   Tempered left",
+   "AREA",
+   0.185,
+   [
+    0.658,
+    0.786,
+    1.0
+   ],
+   [
+    -0.36,
+    0.42,
+    0.16
+   ],
+   0.35,
+   false
+  ],
+  [
+   "Storm   /   Tempered right",
+   "AREA",
+   0.0,
+   [
+    0.717,
+    0.853,
+    1.0
+   ],
+   [
+    0.28,
+    0.39,
+    0.32
+   ],
+   0.35,
+   false
+  ],
+  [
+   "Storm   /   Overcast",
+   "AREA",
+   0.023,
+   [
+    0.74,
+    0.874,
+    1.0
+   ],
+   [
+    -0.08,
+    0.34,
+    0.51
+   ],
+   0.383,
+   false
+  ],
+  [
+   "Storm   /   Frontal return",
+   "AREA",
+   0.033,
+   [
+    0.747,
+    0.843,
+    0.978
+   ],
+   [
+    -0.02,
+    0.23,
+    0.15
+   ],
+   0.468,
+   false
+  ],
+  [
+   "Storm   /   Left edge",
+   "AREA",
+   0.0,
+   [
+    0.774,
+    0.915,
+    1.0
+   ],
+   [
+    -0.19,
+    0.91,
+    0.21
+   ],
+   0.129,
+   false
+  ],
+  [
+   "Storm   /   Right edge",
+   "AREA",
+   0.0,
+   [
+    0.996,
+    0.933,
+    0.842
+   ],
+   [
+    0.16,
+    0.93,
+    0.3
+   ],
+   0.173,
+   false
+  ],
+  [
+   "Storm   /   Card left",
+   "AREA",
+   0.194,
+   [
+    0.743,
+    0.885,
+    1.0
+   ],
+   [
+    -0.35,
+    0.43,
+    0.08
+   ],
+   0.185,
+   false
+  ],
+  [
+   "Storm   /   Card right",
+   "AREA",
+   0.0,
+   [
+    1.0,
+    0.951,
+    0.886
+   ],
+   [
+    0.3,
+    0.41,
+    0.26
+   ],
+   0.199,
+   false
+  ],
+  [
+   "Storm   /   Top strip",
+   "AREA",
+   0.0,
+   [
+    0.693,
+    0.827,
+    1.0
+   ],
+   [
+    -0.11,
+    0.37,
+    0.34
+   ],
+   0.344,
+   false
+  ],
+  [
+   "Storm   /   Raking softbox",
+   "AREA",
+   0.0,
+   [
+    0.638,
+    0.912,
+    0.999
+   ],
+   [
+    0.14,
+    0.5,
+    0.48
+   ],
+   0.313,
+   false
+  ],
+  [
+   "Storm   /   Horizon",
+   "AREA",
+   0.025,
+   [
+    0.717,
+    0.891,
+    1.0
+   ],
+   [
+    -0.23,
+    0.67,
+    -0.2
+   ],
+   0.197,
+   false
+  ],
+  [
+   "Storm   /   Diffuser return",
+   "AREA",
+   0.031,
+   [
+    0.907,
+    0.987,
+    1.0
+   ],
+   [
+    0.03,
+    0.24,
+    0.2
+   ],
+   0.064,
+   false
+  ],
+  [
+   "R3 | 40 • Dust glancing over suit",
+   "AREA",
+   0.035,
+   [
+    0.711,
+    0.828,
+    1.0
+   ],
+   [
+    0.42,
+    0.61,
+    0.49
+   ],
+   0.164,
+   false
+  ]
+ ],
+ "lightgroups": [],
+ "effects": [
+  [
+   "COMPOSITE",
+   "Composite",
+   ""
+  ],
+  [
+   "R_LAYERS",
+   "Render Layers",
+   ""
+  ],
+  [
+   "REROUTE",
+   "Reroute",
+   ""
+  ],
+  [
+   "VIEWER",
+   "Viewer",
+   ""
+  ],
+  [
+   "MIX_RGB",
+   "R2 | White balance",
+   "White point / RGB gain"
+  ],
+  [
+   "EXPOSURE",
+   "R2 | Iris trim",
+   "Exposure / stops"
+  ],
+  [
+   "GAMMA",
+   "R2 | Toe",
+   "Toe / 18% pivot"
+  ],
+  [
+   "BLUR",
+   "R3 | Low diffusion",
+   "1/8 pearlescent • lens scattering"
+  ],
+  [
+   "MIX_RGB",
+   "R3 | Diffusion fraction",
+   "Retain a sharp optical core"
+  ]
+ ],
+ "world": [
+  [
+   "BACKGROUND",
+   "Background"
+  ],
+  [
+   "OUTPUT_WORLD",
+   "World Output"
+  ]
+ ],
+ "collections": [
+  [
+   "01   |   Artist controls",
+   5
+  ],
+  [
+   "02   |   Cowl & raised tracery",
+   3
+  ],
+  [
+   "03   |   Right optical assembly",
+   2
+  ],
+  [
+   "04   |   Left optical assembly",
+   2
+  ],
+  [
+   "05   |   Cervical & shoulder loft",
+   3
+  ],
+  [
+   "06   |   Principal camera",
+   1
+  ],
+  [
+   "07   |   Storm light",
+   17
+  ],
+  [
+   "08   |   Camera and movement",
+   6
+  ],
+  [
+   "09   |   Manhattan • reservoir and basin",
+   8
+  ],
+  [
+   "12  /  The practical unit • solids and light",
+   1
+  ],
+  [
+   "13  /  Optical bench • AC marks",
+   0
+  ]
+ ],
+ "mats": [
+  "40   /   Occluded sun • autumn squall",
+  "40   /   Rain light and mineral sills",
+  "R2 · Cowl   •   oxblood bias knit",
+  "R2 · Lens   •   diffusing microgrid",
+  "R2 · S / Elastomer",
+  "R2 · S / Nested vanes",
+  "R2 · S / Pewter web",
+  "R2 · Torso   •   oxblood bias knit"
+ ],
+ "rigs": {},
+ "mesh": [
+  [
+   "CTRL  /  stage",
+   "01   |   Artist controls",
+   -1,
+   [
+    -0.003,
+    0.614,
+    0.14
+   ],
+   [
+    0.0,
+    0.0,
+    0.0
+   ],
+   [],
+   false
+  ],
+  [
+   "CTRL  /  neck",
+   "01   |   Artist controls",
+   -1,
+   [
+    0.0,
+    0.64,
+    0.108
+   ],
+   [
+    0.0,
+    0.0,
+    0.0
+   ],
+   [],
+   false
+  ],
+  [
+   "CTRL  /  jaw",
+   "01   |   Artist controls",
+   -1,
+   [
+    0.005,
+    0.61,
+    0.117
+   ],
+   [
+    0.0,
+    0.0,
+    0.0
+   ],
+   [],
+   false
+  ],
+  [
+   "CTRL  /  lens R",
+   "01   |   Artist controls",
+   -1,
+   [
+    -0.024,
+    0.531,
+    0.127
+   ],
+   [
+    0.0,
+    0.0,
+    0.0
+   ],
+   [],
+   false
+  ],
+  [
+   "CTRL  /  lens L",
+   "01   |   Artist controls",
+   -1,
+   [
+    0.056,
+    0.551,
+    0.152
+   ],
+   [
+    0.0,
+    0.0,
+    0.0
+   ],
+   [],
+   false
+  ],
+  [
+   "Cowl  /  fitted shell",
+   "02   |   Cowl & raised tracery",
+   13004,
+   [
+    -0.003,
+    0.614,
+    0.14
+   ],
+   [
+    0.162,
+    0.212,
+    0.221
+   ],
+   [
+    "R2 · Cowl   •   oxblood bias knit"
+   ],
+   false
+  ],
+  [
+   "Emboss  /  frontal motif",
+   "02   |   Cowl & raised tracery",
+   17328,
+   [
+    -0.003,
+    0.614,
+    0.14
+   ],
+   [
+    0.144,
+    0.211,
+    0.217
+   ],
+   [
+    "R2 · S / Pewter web"
+   ],
+   false
+  ],
+  [
+   "Emboss  /  temporal return",
+   "02   |   Cowl & raised tracery",
+   15984,
+   [
+    -0.003,
+    0.614,
+    0.14
+   ],
+   [
+    0.163,
+    0.176,
+    0.194
+   ],
+   [
+    "R2 · S / Pewter web"
+   ],
+   false
+  ],
+  [
+   "Aperture R  /  nested vanes",
+   "03   |   Right optical assembly",
+   3500,
+   [
+    -0.003,
+    0.614,
+    0.14
+   ],
+   [
+    0.06,
+    0.066,
+    0.077
+   ],
+   [
+    "R2 · S / Nested vanes",
+    "R2 · S / Elastomer"
+   ],
+   false
+  ],
+  [
+   "Lens R  /  convex mesh",
+   "03   |   Right optical assembly",
+   2376,
+   [
+    -0.003,
+    0.614,
+    0.14
+   ],
+   [
+    0.043,
+    0.04,
+    0.039
+   ],
+   [
+    "R2 · Lens   •   diffusing microgrid"
+   ],
+   false
+  ],
+  [
+   "Aperture L  /  nested vanes",
+   "04   |   Left optical assembly",
+   3500,
+   [
+    -0.003,
+    0.614,
+    0.14
+   ],
+   [
+    0.06,
+    0.067,
+    0.076
+   ],
+   [
+    "R2 · S / Nested vanes",
+    "R2 · S / Elastomer"
+   ],
+   false
+  ],
+  [
+   "Lens L  /  convex mesh",
+   "04   |   Left optical assembly",
+   2376,
+   [
+    -0.003,
+    0.614,
+    0.14
+   ],
+   [
+    0.043,
+    0.039,
+    0.038
+   ],
+   [
+    "R2 · Lens   •   diffusing microgrid"
+   ],
+   false
+  ],
+  [
+   "Neck & deltoids  /  posed loft",
+   "05   |   Cervical & shoulder loft",
+   5722,
+   [
+    -0.003,
+    0.614,
+    0.14
+   ],
+   [
+    0.513,
+    0.22,
+    0.351
+   ],
+   [
+    "R2 · Torso   •   oxblood bias knit"
+   ],
+   false
+  ],
+  [
+   "Trapezius  /  inlaid courses",
+   "05   |   Cervical & shoulder loft",
+   8820,
+   [
+    -0.003,
+    0.614,
+    0.14
+   ],
+   [
+    0.513,
+    0.221,
+    0.243
+   ],
+   [
+    "R2 · S / Pewter web"
+   ],
+   false
+  ],
+  [
+   "Trapezius  /  inlaid warps",
+   "05   |   Cervical & shoulder loft",
+   6192,
+   [
+    -0.003,
+    0.614,
+    0.14
+   ],
+   [
+    0.514,
+    0.207,
+    0.35
+   ],
+   [
+    "R2 · S / Pewter web"
+   ],
+   false
+  ],
+  [
+   "Shot  /  dolly",
+   "08   |   Camera and movement",
+   -1,
+   [
+    -0.003,
+    0.614,
+    0.14
+   ],
+   [
+    0.0,
+    0.0,
+    0.0
+   ],
+   [],
+   false
+  ],
+  [
+   "Shot  /  cranial solve",
+   "08   |   Camera and movement",
+   -1,
+   [
+    -0.003,
+    0.614,
+    0.14
+   ],
+   [
+    0.0,
+    0.0,
+    0.0
+   ],
+   [],
+   false
+  ],
+  [
+   "Cowl origin",
+   "08   |   Camera and movement",
+   -1,
+   [
+    -0.003,
+    0.614,
+    0.14
+   ],
+   [
+    0.0,
+    0.0,
+    0.0
+   ],
+   [],
+   false
+  ],
+  [
+   "Eyepiece origin R",
+   "08   |   Camera and movement",
+   -1,
+   [
+    -0.003,
+    0.614,
+    0.14
+   ],
+   [
+    0.0,
+    0.0,
+    0.0
+   ],
+   [],
+   false
+  ],
+  [
+   "Eyepiece origin L",
+   "08   |   Camera and movement",
+   -1,
+   [
+    -0.003,
+    0.614,
+    0.14
+   ],
+   [
+    0.0,
+    0.0,
+    0.0
+   ],
+   [],
+   false
+  ],
+  [
+   "Rig   /   Bank and elevation",
+   "08   |   Camera and movement",
+   -1,
+   [
+    0.0,
+    0.0,
+    0.0
+   ],
+   [
+    0.0,
+    0.0,
+    0.0
+   ],
+   [],
+   false
+  ],
+  [
+   "Weather   /   high cloud and rain",
+   "09   |   Manhattan • reservoir and basin",
+   2808,
+   [
+    0.0,
+    0.0,
+    0.0
+   ],
+   [
+    26400.0,
+    26400.0,
+    26400.0
+   ],
+   [
+    "40   /   Occluded sun • autumn squall"
+   ],
+   false
+  ],
+  [
+   "City   /   Financial district",
+   "09   |   Manhattan • reservoir and basin",
+   17032,
+   [
+    0.0,
+    0.0,
+    0.0
+   ],
+   [
+    2925.602,
+    591.764,
+    146.713
+   ],
+   [
+    "40   /   Rain light and mineral sills"
+   ],
+   false
+  ],
+  [
+   "City   /   Masonry ridge",
+   "09   |   Manhattan • reservoir and basin",
+   26496,
+   [
+    0.0,
+    0.0,
+    0.0
+   ],
+   [
+    4064.869,
+    659.457,
+    167.62
+   ],
+   [
+    "40   /   Rain light and mineral sills"
+   ],
+   false
+  ],
+  [
+   "City   /   Uptown",
+   "09   |   Manhattan • reservoir and basin",
+   20016,
+   [
+    0.0,
+    0.0,
+    0.0
+   ],
+   [
+    5838.853,
+    1017.711,
+    180.74
+   ],
+   [
+    "40   /   Rain light and mineral sills"
+   ],
+   false
+  ],
+  [
+   "City   /   Outer islands",
+   "09   |   Manhattan • reservoir and basin",
+   17784,
+   [
+    0.0,
+    0.0,
+    0.0
+   ],
+   [
+    8857.934,
+    1698.185,
+    185.293
+   ],
+   [
+    "40   /   Rain light and mineral sills"
+   ],
+   false
+  ],
+  [
+   "City   /   Horizon",
+   "09   |   Manhattan • reservoir and basin",
+   13440,
+   [
+    0.0,
+    0.0,
+    0.0
+   ],
+   [
+    14759.949,
+    3261.502,
+    192.011
+   ],
+   [
+    "40   /   Rain light and mineral sills"
+   ],
+   false
+  ],
+  [
+   "City   /   hill and sycamores",
+   "09   |   Manhattan • reservoir and basin",
+   26599,
+   [
+    0.0,
+    0.0,
+    0.0
+   ],
+   [
+    10000.0,
+    6800.0,
+    139.053
+   ],
+   [
+    "40   /   Rain light and mineral sills"
+   ],
+   false
+  ],
+  [
+   "City   /   reservoir",
+   "09   |   Manhattan • reservoir and basin",
+   69,
+   [
+    0.0,
+    0.0,
+    0.0
+   ],
+   [
+    393.796,
+    397.897,
+    0.0
+   ],
+   [
+    "40   /   Rain light and mineral sills"
+   ],
+   false
+  ]
+ ],
+ "camera": [
+  [
+   1962,
+   "40   /   Drop • principal",
+   [
+    0.0,
+    0.0,
+    0.0
+   ],
+   [
+    1.687,
+    -0.249,
+    -0.229
+   ],
+   36.48,
+   [
+    0.017,
+    0.031
+   ],
+   true,
+   3.81,
+   0.561,
+   null,
+   0.0,
+   0.327,
+   {}
+  ],
+  [
+   1969,
+   "40   /   Drop • principal",
+   [
+    0.0,
+    0.0,
+    0.0
+   ],
+   [
+    1.786,
+    -0.241,
+    -0.052
+   ],
+   36.48,
+   [
+    0.017,
+    0.031
+   ],
+   true,
+   3.81,
+   0.57,
+   null,
+   0.0,
+   0.327,
+   {}
+  ],
+  [
+   1979,
+   "40   /   Drop • principal",
+   [
+    0.0,
+    0.0,
+    0.0
+   ],
+   [
+    1.689,
+    -0.267,
+    -0.031
+   ],
+   36.48,
+   [
+    -0.002,
+    0.021
+   ],
+   true,
+   3.81,
+   0.511,
+   null,
+   0.0,
+   0.327,
+   {}
+  ]
+ ]
+}

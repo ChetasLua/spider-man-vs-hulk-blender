@@ -1,0 +1,207 @@
+[
+  {
+    "name": "WindowGPU",
+    "first": 1,
+    "last": 131
+  },
+  {
+    "name": "LookUp",
+    "first": 132,
+    "last": 285
+  },
+  {
+    "name": "Slam",
+    "first": 286,
+    "last": 382
+  },
+  {
+    "name": "Ride",
+    "first": 383,
+    "last": 455
+  },
+  {
+    "name": "Recovery",
+    "first": 456,
+    "last": 519
+  },
+  {
+    "name": "Burst_A",
+    "first": 520,
+    "last": 570
+  },
+  {
+    "name": "Burst_B",
+    "first": 571,
+    "last": 622
+  },
+  {
+    "name": "Corridor_A",
+    "first": 623,
+    "last": 672
+  },
+  {
+    "name": "Corridor_B",
+    "first": 673,
+    "last": 738
+  },
+  {
+    "name": "Corridor_C",
+    "first": 739,
+    "last": 786
+  },
+  {
+    "name": "Corridor_D",
+    "first": 787,
+    "last": 839
+  },
+  {
+    "name": "Glance",
+    "first": 840,
+    "last": 874
+  },
+  {
+    "name": "Clap",
+    "first": 875,
+    "last": 924
+  },
+  {
+    "name": "Regency",
+    "first": 925,
+    "last": 1034
+  },
+  {
+    "name": "Detect",
+    "first": 1035,
+    "last": 1074
+  },
+  {
+    "name": "Gauntlet",
+    "first": 1075,
+    "last": 1150
+  },
+  {
+    "name": "Catch",
+    "first": 1151,
+    "last": 1167
+  },
+  {
+    "name": "Breakout",
+    "first": 1168,
+    "last": 1391
+  },
+  {
+    "name": "Inversion",
+    "first": 1392,
+    "last": 1600
+  },
+  {
+    "name": "Lattice",
+    "first": 1601,
+    "last": 1894
+  },
+  {
+    "name": "Arrival",
+    "first": 1895,
+    "last": 1923
+  },
+  {
+    "name": "Relay",
+    "first": 1924,
+    "last": 1958
+  },
+  {
+    "name": "Mask",
+    "first": 1959,
+    "last": 1984
+  },
+  {
+    "name": "Reseat",
+    "first": 1985,
+    "last": 2027
+  },
+  {
+    "name": "Collapse",
+    "first": 2028,
+    "last": 2187
+  },
+  {
+    "name": "Gravity",
+    "first": 2188,
+    "last": 2341
+  },
+  {
+    "name": "Collision",
+    "first": 2342,
+    "last": 2517
+  },
+  {
+    "name": "Tether",
+    "first": 2518,
+    "last": 2566
+  },
+  {
+    "name": "Rush",
+    "first": 2567,
+    "last": 2666
+  },
+  {
+    "name": "Breach",
+    "first": 2667,
+    "last": 2701
+  },
+  {
+    "name": "Strain",
+    "first": 2702,
+    "last": 2746
+  },
+  {
+    "name": "Crush",
+    "first": 2747,
+    "last": 2805
+  },
+  {
+    "name": "Cornered",
+    "first": 2806,
+    "last": 2828
+  },
+  {
+    "name": "Slab",
+    "first": 2829,
+    "last": 2848
+  },
+  {
+    "name": "Counter",
+    "first": 2849,
+    "last": 2918
+  },
+  {
+    "name": "Hammer",
+    "first": 2919,
+    "last": 2954
+  },
+  {
+    "name": "Pressure",
+    "first": 2955,
+    "last": 3131
+  },
+  {
+    "name": "Snarl",
+    "first": 3132,
+    "last": 3187
+  },
+  {
+    "name": "Reflection",
+    "first": 3188,
+    "last": 3268
+  },
+  {
+    "name": "Resolve",
+    "first": 3269,
+    "last": 3347
+  },
+  {
+    "name": "End",
+    "first": 3348,
+    "last": 3453
+  }
+]

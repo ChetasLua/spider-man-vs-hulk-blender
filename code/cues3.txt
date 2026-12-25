@@ -1,0 +1,418 @@
+# Sound edits. Cue numbers are picture frames, first visible sample of contact, F1=0.
+# f / source alias / peak dBFS / pan (-10..10) / speed percent / dB music dip.
+# Intro: bent window hardware, mass, breath.
+13 drag -29 -6 87
+23 dust -27 6 91
+32 foot -15 5 96 1
+35 chips -19 4 101
+57 nose -21 4 97
+70 step -15 3 93
+74 scatter -24 4 115
+84 fabric -25 -5 101
+94 hinge -23 -3 72
+104 kick -14 4 84 1
+106 dirt -23 6 118
+122 pant -25 -5 101
+141 flex -26 -3 96
+153 swift -25 1 77
+169 huff -23 2 107
+200 grit -27 -1 90
+217 lock -25 2 68
+229 exhale -18 2 93
+248 gasp -21 -2 101
+260 brush -19 4 111
+# Rise, grapple, repeated swings into floor.
+266 skim -14 -5 129
+271 slap -11 -2 98 1
+273 fit -17 -2 93
+277 grunt -12 4 96
+284 woosh -13 4 134
+289 rip -14 -1 87
+292 air -13 5 128
+295 slam -4 3 96 4
+295 thump -8 4 109
+297 stones -14 4 124
+300 cough -17 -4 123
+304 drag -18 1 106
+307 bark -13 3 106
+309 skim -12 -5 105
+312 crack -5 -4 95 4
+312 foot -7 -3 88
+314 plaster -15 -4 141
+318 whip -14 4 91
+322 air -11 2 110
+328 grunt -12 1 119
+329 fist -7 3 92 3
+331 dirt -19 -3 121
+341 rattle -21 1 73
+345 rush -15 -1 135
+353 effort -16 -2 101
+365 brush -17 -1 112
+373 swift -14 0 124
+379 slap -11 1 97
+382 fit -18 1 92
+391 thump -10 1 123 2
+393 growl -16 -4 111
+402 kick -15 4 108
+408 fabric -18 -4 95
+418 breath -22 0 104
+439 cuff -17 -2 107
+447 whip -15 -4 129
+450 zip -8 -4 101 3
+453 drag -16 -4 121
+456 glue -12 -1 105
+458 drop -17 -2 96
+465 spool -20 2 138
+473 air -16 -3 95
+479 snap -11 -1 126
+485 rip -17 -2 97
+494 click -9 2 86 1.5
+495 slap -12 2 94
+499 servo -18 2 118
+507 bark -13 6 87
+513 coil -18 2 102
+519 grunt -12 4 115
+530 woosh -13 -3 117
+535 foot -11 4 102
+542 rush -13 -1 124
+547 step -12 2 94
+560 tackle -7 1 104 2
+565 glass -14 4 84
+575 bolt -18 2 129
+579 kick -13 3 97
+589 wall -5 0 84 4
+589 slam -9 -2 96
+592 metal -13 3 122
+601 glass -17 -2 122
+614 rattle -15 -4 106
+621 dust -19 -6 83
+# Corridor
+628 swift -12 2 109
+637 skid -10 1 92 1
+643 web -11 -4 112
+647 nylon -14 2 91
+651 step -12 1 101
+653 zap -12 5 98
+656 zip -10 3 111
+661 splat -14 1 90
+668 duct -14 -4 102
+673 whip -16 5 121
+680 web -12 -2 85
+685 glue -12 0 98
+691 thump -11 2 83
+699 step -12 -3 104
+704 rattle -19 -2 95
+713 skid -11 3 72
+719 chips -16 -2 124
+724 strain -13 -1 101
+728 foot -10 3 97 1
+736 grit -13 -1 89
+744 splat -14 -4 101
+751 step -9 -2 86 1
+753 rubble -15 -4 107
+760 creak -16 3 106
+765 sniff -16 2 102
+770 spool -14 -5 86
+780 punch -14 2 107
+788 roar -7 3 104 3
+796 snapline -9 -2 92
+807 silkbreak -13 5 117
+819 boom -13 1 121
+829 chips -16 5 115
+837 clothstep -18 -3 111
+846 gasp -17 2 102
+857 shoe -15 1 110
+868 brush -13 -2 109
+875 heavy -14 -2 115
+886 snarl -16 -1 111
+892 future -15 1 129
+901 slap -7 -2 81 2
+905 thunder -4 0 110 5
+909 glass -12 4 105
+911 tackle -9 3 97
+914 ski -13 -3 87
+919 rush -10 1 128
+928 metal -14 -1 113
+934 wall -6 -2 111 3
+935 fist -8 0 78
+942 glass -16 -3 134
+951 cough -16 -3 97
+955 sack -10 1 95 2
+958 scatter -15 2 96
+963 collapse -19 -1 118
+977 dirt -18 4 97
+984 smack -13 1 109
+991 drop -19 4 101
+1003 breathe -20 2 111
+1011 ticks -20 4 84
+1019 sigh -27 -4 138
+1035 chirp -21 0 107
+1046 boot -16 2 103
+1049 plaster -23 2 130
+1056 swift -21 -2 87
+1065 scan -15 1 98 1
+1082 charge -18 3 143
+1095 chirp -16 -2 107
+1104 ratchet -19 -2 87
+1114 drag -21 5 104
+1122 zip -9 3 107 2
+1126 splat -14 5 116
+1133 flex -19 -1 126
+1140 spool -13 4 148
+1146 skid -13 5 113
+1149 rise -12 1 95
+1153 cuff -14 -3 84
+1157 snap -9 -1 91 2
+1160 ratchet -13 0 112
+1163 click -13 1 127
+# Window break, charge and aerial run
+1169 glass -6 -2 91 4
+1170 wall -9 1 86
+1172 tackle -8 3 90
+1182 rush -12 1 105
+1191 web -11 -3 88
+1202 grit -19 4 123
+1214 bell -15 3 81
+1217 shard -16 -5 99
+1226 zip -12 3 116
+1237 grunt -14 -2 85
+1243 dive -10 2 116 1
+1255 rush -16 -4 96
+1266 spool -16 3 111
+1275 bark -15 -4 106
+1290 web -11 2 101
+1299 slap -11 3 88
+1305 stone -12 2 127
+1310 drag -13 1 87
+1319 thump -10 2 99 1.5
+1323 plaster -16 3 90
+1339 tackle -11 -2 119
+1342 growl -13 1 115
+1354 glass -13 -2 105
+1369 strap -16 2 85
+1375 grunt -12 3 108
+1381 punch -9 2 93 1
+1387 woosh -11 2 117
+1394 gasp -16 -3 113
+1400 skate -16 4 119
+1411 debris -16 4 106
+1420 bell -19 0 114
+1433 brush -17 -4 89
+1454 huff -16 4 103
+1465 zip -11 -1 96 1
+1477 grab -16 1 91
+1490 spring -15 -1 89
+1505 ratchet -17 -3 101
+1518 dive -11 -2 145
+1526 air -13 -5 115
+1538 snap -12 -2 125
+1544 click -17 -4 115
+1552 web -11 0 95
+1558 spool -16 4 109
+1569 whip -11 4 103
+1584 slap -9 -2 93 2
+1588 growl -12 3 119
+1594 strain -12 1 127
+1604 rush -9 -2 113 2
+1618 glass -11 0 94 2
+1622 shard -14 5 109
+1636 fly -14 -2 88
+1647 punch -14 -3 125
+1658 glass -13 4 110
+1665 zip -10 2 101
+1672 rise -13 -2 108
+1683 dust -17 -2 116
+1692 web -10 3 112
+1700 glue -10 1 88
+1709 grunt -12 -1 111
+1714 stone -12 2 104
+1721 tick -20 -2 92
+1730 swoop -14 0 113
+1744 web -12 3 101
+1752 sounder -15 1 109
+1766 click -16 0 124
+1779 spool -15 3 115
+1784 zip -11 -5 105
+1794 splat -11 -3 111
+1799 zip -13 4 91
+1805 glue -11 1 139
+1812 web -12 4 114
+1818 splat -10 -1 123
+1820 strain -13 -3 123
+1831 roar -9 2 132 3
+1837 snapline -11 -2 124
+1850 glass -13 5 133
+1857 rush -9 -2 133 2
+1865 silkbreak -15 2 114
+1871 zip -10 3 114
+1878 whip -12 -3 87
+1888 glue -12 2 109
+1898 tackle -9 -1 118 2
+1901 bark -12 2 89
+1915 spring -14 2 117
+1923 pant -18 -1 105
+1926 click -12 0 91
+1932 buzz -15 0 94 1
+1940 chirp -17 1 86
+1945 cuff -17 3 89
+1950 smack -15 1 111
+1962 sigh -19 -1 96
+1971 tick -19 0 92
+1980 brush -18 -4 97
+1986 rip -16 -2 106
+1995 ratchet -13 -1 119
+2001 slap -11 0 106
+2006 click -14 -2 93
+2014 buzz -14 0 97 1
+2019 snap -13 1 132
+2024 chirp -19 0 82
+# Masonry loses load, fall and high voltage
+2030 grunt -13 2 105
+2036 strain -12 4 76
+2048 bell -13 4 92
+2058 growl -10 2 98 2
+2065 snapline -9 3 88
+2071 slab -11 2 107 2
+2083 plaster -13 -1 89
+2098 crack -10 4 131
+2102 wall -8 4 99 2
+2110 metal -12 -1 105
+2119 silkbreak -10 3 124
+2129 collapse -5 1 91 4
+2140 glass -15 3 81
+2149 stone -13 -1 89
+2165 slab -12 3 97
+2174 bell -16 5 94
+2185 rise -11 -2 123
+2196 breath -15 -1 124
+2206 swoop -12 2 129
+2222 click -10 1 111 2
+2231 charge -8 2 111 2
+2235 rattle -15 -2 97
+2255 core -12 2 106
+2274 dive -12 -2 125
+2291 current -11 0 82
+2299 grunt -13 3 101
+2306 punch -8 0 89
+2311 boom -5 0 89 4
+2314 bolt -10 1 97
+2316 thunder -9 0 85 3
+2321 glass -14 3 101
+2328 collapse -12 2 118
+2338 roll -15 -3 81
+# Check, tether, return
+2348 woosh -12 2 117
+2357 wall -6 -1 105 3
+2359 thump -9 -2 94
+2367 shard -12 -3 107
+2376 sack -9 -3 106
+2382 zap -13 5 104
+2386 chips -17 1 106
+2394 breath -17 -3 102
+2401 kick -12 2 103
+2411 grunt -12 0 97
+2419 foot -9 -1 97
+2426 thump -10 1 94
+2436 skid -13 -2 79
+2445 step -9 2 108
+2448 chips -14 0 98
+2449 boot -9 -3 86 1
+2455 snarl -12 0 101
+2466 web -10 -4 118
+2475 splat -11 -3 102
+2482 strain -14 -2 128
+2486 step -9 3 88 2
+2491 dust -15 2 108
+2503 spool -13 -2 97
+2512 foot -8 -2 107 2
+2514 stone -14 -3 97
+2521 slab -10 -1 122
+2538 pull -13 -2 104
+2546 collapse -9 0 122 2
+2557 dive -13 4 125
+2566 snap -13 -2 109
+2576 charge -9 -2 152 1
+2583 servo -16 1 90
+2590 cuff -16 -1 118
+2597 zap -12 1 87
+2607 shoe -14 -4 108
+2615 air -15 -2 118
+2625 shoe -13 2 121
+2637 effort -14 0 112
+2641 rise -11 -2 127
+2651 rush -11 3 119
+2661 punch -8 1 106 1
+2668 fist -5 2 99 3
+2670 bolt -9 2 116
+2676 grab -11 2 68
+2687 current -11 2 123
+2696 rattle -15 1 124
+2705 gasp -14 1 95
+2717 sputter -12 -4 121
+2725 hinge -12 -3 98
+2737 zap -13 -4 107
+2748 huff -13 2 85
+2756 crush -9 -2 121 1
+2759 current -9 -2 98
+2768 core -11 1 129
+2776 strain -13 2 104
+2783 arcs -10 -2 108 2
+2793 sparks -11 1 112
+2797 boom -4 -1 118 5
+2798 crack -8 1 89
+2803 swoop -11 0 139
+# Under the slab, last breath
+2810.5 sack -6 -1 87 4
+2812 plaster -11 -2 116
+2815 cough -12 1 92
+2822 sputter -15 4 165
+2830 slab -9 2 119 2
+2836 bark -10 -1 89
+2840 rattle -17 4 131
+2849 air -12 1 88
+2858 slam -5 2 85 4
+2859 wall -9 2 109
+2865 gasp -14 -1 92
+2870 scatter -17 -4 92
+2884 stretch -15 1 74
+2894 strap -17 -1 104
+2904 hit -11 2 99
+2907 plaster -14 2 124
+2917 grunt -11 1 119
+2922 air -11 -2 119
+2927 fist -6 -2 101 3
+2927 crack -8 -2 94
+2932 punch -5 3 95 3
+2933 metal -10 1 134
+2940 wall -13 3 118
+2949 rubble -18 1 100
+2958 slam -9 0 115 2
+2961 cough -15 1 90
+2969 fabric -17 2 97
+2978 creak -15 -1 76
+2997 breath -17 3 102
+3005 grit -20 -5 114
+3012 effort -18 1 87
+3026 woosh -14 -2 87
+3034 hide -14 -2 111
+3044 huff -12 2 85 1
+3054 chips -21 4 82
+3065 pant -18 1 95
+3074 strap -18 -1 91
+3086 snapline -21 0 64
+3099 flex -22 2 91
+3114 gasp -20 3 88
+3124 growl -15 -1 81 1.5
+3144 snarl -12 0 88 1.5
+3167 inhale -18 -1 91
+3188 close -21 2 98
+3217 heartbeatcloth -26 1 91
+3247 breathe -22 0 86
+3277 sigh -18 -1 97 1
+3302 cloth -29 1 75
+3320 dirt -25 4 71
+3341 exhale -21 -1 96
+3360 tick -27 -3 70
+3380 breath -27 1 87
+3406 settle -25 3 89
+3433 hinge -29 0 83

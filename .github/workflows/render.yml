@@ -1,0 +1,46 @@
+name: Render on a clean machine
+
+on:
+  workflow_dispatch:
+    inputs:
+      frames:
+        description: Frames to render
+        default: '1969 2737 3143'
+      scale:
+        description: Percent of 4K
+        default: '25'
+
+permissions:
+  contents: write
+
+jobs:
+  render:
+    runs-on: ubuntu-latest
+    timeout-minutes: 120
+    steps:
+      - uses: actions/checkout@v4
+      - name: Get Blender 4.5.9
+        run: |
+          sudo apt-get update -qq
+          sudo apt-get install -y -qq libxi6 libxxf86vm1 libxfixes3 libxrender1 libxkbcommon0 libsm6 libgl1 libegl1
+          curl -fsSL https://download.blender.org/release/Blender4.5/blender-4.5.9-linux-x64.tar.xz | tar xJ -C "$RUNNER_TEMP"
+          echo "$RUNNER_TEMP/blender-4.5.9-linux-x64" >> "$GITHUB_PATH"
+          pip install -q -r requirements.txt
+      - name: Get one short shot, the stills' stages and the sound
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          gh release download v1.0.0 -D studio/Stages -p Catch.blend -p Mask.blend -p Strain.blend -p Snarl.blend
+          gh release download v1.0.0 -D audio -p '*_print.wav'
+      - name: Render stills
+        run: blender -b --factory-startup -P render.py -- --frames ${{ inputs.frames }} --scale ${{ inputs.scale }} --device cpu
+      - name: Grade stills
+        run: python3 finish.py --stills out/stills
+      - name: Render and finish shot 21 as a movie with sound
+        run: |
+          blender -b --factory-startup -P render.py -- --shots 21 --scale 15 --device cpu
+          python3 finish.py --shots 21 --out out/shot21.mp4
+      - uses: actions/upload-artifact@v4
+        with:
+          name: render
+          path: out
